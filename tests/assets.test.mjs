@@ -27,3 +27,7 @@ test('different readings of 干 and 还 have distinct phonemes and generated aud
     assert.notDeepEqual(fs.readFileSync(new URL('../'+first.src,import.meta.url)),fs.readFileSync(new URL('../'+second.src,import.meta.url)));
   }
 });
+test('dictionary tones for modal 得 and measure-word 个 are not incorrectly neutralized',()=>{
+  assert.match(SPEECH_MANIFEST['得|děi'].phonemes,/ㄉㄟ3/);
+  assert.match(SPEECH_MANIFEST['个|gè'].phonemes,/ㄍㄜ4/);
+});

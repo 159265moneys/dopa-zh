@@ -40,3 +40,5 @@ root: WebAudioでプリレンダー優先再生、語義別のピンインを出
 Xcode clean build成功、iPhone18 Proシミュレーターで起動と画面確認。ネイティブのステータスバー非表示、safe-areaはCSS env()をライブ参照。Core/Storage/Platform/TTS/Recorderの境界を分離。
 
 中国語専用Pages dopa-zhへの公開を準備。原資料と中間data/はGit/build対象外。発音採点API、実機マイク/全件実聴、App Store署名・申請は未実施。
+
+中国語版のPages公開成功を確認。語彙manifestの追跡対象を修正し、配布用Git archiveから1000語/1002音源を読めることも確認。最終53テスト（得/个の声調回帰を追加）。
