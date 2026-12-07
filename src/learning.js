@@ -2,8 +2,8 @@
 export const MODES = Object.freeze({
   'zh-ja': Object.freeze({id:'zh-ja',label:'中国語 → 日本語',kind:'choice',normalSeconds:7,rushSeconds:5}),
   'ja-zh': Object.freeze({id:'ja-zh',label:'日本語 → 中国語',kind:'choice',normalSeconds:7,rushSeconds:5}),
-  assemble: Object.freeze({id:'assemble',label:'漢字組み立て',kind:'assemble',normalSeconds:7,rushSeconds:5}),
-  kana: Object.freeze({id:'kana',label:'ひらがな回答',kind:'kana',normalSeconds:7,rushSeconds:5}),
+  assemble: Object.freeze({id:'assemble',label:'漢字組み立て',kind:'assemble',normalSeconds:15,rushSeconds:10,endlessSeconds:10}),
+  kana: Object.freeze({id:'kana',label:'ひらがな回答',kind:'kana',normalSeconds:7,rushSeconds:5,endlessSeconds:5}),
 });
 
 export function getMode(mode='zh-ja') {

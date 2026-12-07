@@ -46,11 +46,25 @@ test('exams shuffle a complete four-form bag and use one stage for all questions
  }
  assert.equal(seen.size,50);assert.equal(createRecord(g).mode,'mixed');
 });
-test('endless has five-second deadlines with no total timeout, special, RUSH, points or RNG draws on hit',()=>{
+test('main, practice and mixed exams apply the current answer-form deadline in normal and RUSH',()=>{
+ for(const activity of ['main','stage','exam'])for(const initialMode of activity==='exam'?['zh-ja']:Object.keys(MODES))for(const round of [0,1]) {
+  const g=new Game(VOCABULARY,()=>.99);g.start(initialMode,{activity,stageId:1});const forms=new Set();
+  for(let n=0;n<(activity==='exam'?4:1);n++){
+   g.round=round;next(g);forms.add(g.mode);
+   const expected=g.mode==='assemble'?(round?10:15):(round?5:7);
+   assert.equal(g.questionLimit,expected);assert.equal(g.questionLeft,expected);
+   const remaining=g.remaining;g.phase='announcing';g.tick(100);assert.equal(g.remaining,remaining);assert.equal(g.questionLeft,expected);
+   g.phase='answering';assert.equal(g.tick(expected-.001),null);assert.equal(g.phase,'answering');
+   assert.equal(g.tick(g.questionLeft).timeout,true);
+  }
+  if(activity==='exam')assert.deepEqual(forms,new Set(Object.keys(MODES)));
+ }
+});
+test('endless allows 10 seconds for assembly and 5 for kana with no total timeout or chance mechanics',()=>{
  for(const mode of ['assemble','kana']) {
   const g=game(mode,{activity:'endless',level:2}),ids=new Set(STAGES.slice(0,3).flatMap(s=>s.wordIds));
   for(let n=0;n<300;n++){
-   assert.ok(ids.has(g.question.id));assert.equal(g.questionLimit,5);assert.equal(g.remaining,Infinity);assert.equal(g.phase,'answering');
+   assert.ok(ids.has(g.question.id));assert.equal(g.questionLimit,mode==='assemble'?10:5);assert.equal(g.remaining,Infinity);assert.equal(g.phase,'answering');
    assert.equal(g.tick(4.5),null);const rng=g.random;g.random=()=>{throw new Error('Unexpected chance draw');};const r=hit(g);g.random=rng;
    assert.equal(r.points,0);assert.equal(r.special,null);assert.equal(r.entered,false);assert.equal(r.continued,null);assert.equal(g.round,0);assert.equal(g.score,0);
    assert.equal(g.visualRound,Math.min(5,Math.floor((n+1)/50)));
@@ -62,9 +76,9 @@ test('endless has five-second deadlines with no total timeout, special, RUSH, po
  assert.throws(()=>game('zh-ja',{activity:'endless'}),RangeError);
 });
 test('endless first miss or exact timeout ends the run, preserving its record and preventing next questions',()=>{
- for(const timeout of [false,true]) {
-  const g=game('assemble',{activity:'endless',level:0});for(let i=0;i<3;i++){hit(g);next(g);}
-  if(timeout){g.tick(4.999);assert.equal(g.over,false);}
+ for(const mode of ['assemble','kana'])for(const timeout of [false,true]) {
+  const g=game(mode,{activity:'endless',level:0});for(let i=0;i<3;i++){hit(g);next(g);}
+  if(timeout){g.tick((mode==='assemble'?10:5)-.001);assert.equal(g.over,false);}
   const r=timeout?g.tick(g.questionLeft):g.answer('wrong');
   assert.equal(r.ended,true);assert.equal(g.over,true);assert.equal(g.maxCombo,3);assert.equal(g.correct,3);assert.equal(g.answered,4);
   assert.equal(g.answer(g.question.answer),null);assert.equal(g.pause(),false);assert.equal(g.nextQuestion(),null);assert.equal(g.answered,4);

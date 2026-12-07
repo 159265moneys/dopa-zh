@@ -85,14 +85,15 @@ test('related translations never appear as competing answers',()=>{
     hit(g);next(g);
   }
 });
-test('all four learning modes allow 7 seconds normally and 5 seconds in RUSH',()=>{
+test('assembly allows 15/10 seconds while other forms retain 7/5',()=>{
   for(const [mode,config] of Object.entries(MODES)) {
-    assert.equal(config.normalSeconds,7);assert.equal(config.rushSeconds,5);
+    const [normal,rush]=mode==='assemble'?[15,10]:[7,5];
+    assert.equal(config.normalSeconds,normal);assert.equal(config.rushSeconds,rush);
     const g=new Game(WORDS,()=>.99);g.start(mode);next(g);
     assert.equal(g.mode,mode);assert.equal(g.question.mode,mode);assert.equal(g.questionLimit,config.normalSeconds);
-    assert.equal(g.tick(6.9),null);assert.equal(g.phase,'answering');
+    assert.equal(g.tick(normal-.1),null);assert.equal(g.phase,'answering');
     assert.equal(hit(g).correct,true);g.round=1;next(g);assert.equal(g.questionLimit,config.rushSeconds);
-    assert.equal(g.tick(4.9),null);assert.equal(g.phase,'answering');g.tick(g.questionLeft);assert.equal(g.combo,0);assert.equal(g.lastResult.timeout,true);
+    assert.equal(g.tick(rush-.1),null);assert.equal(g.phase,'answering');g.tick(g.questionLeft);assert.equal(g.combo,0);assert.equal(g.lastResult.timeout,true);
     g.reset();assert.equal(g.mode,mode);assert.equal(g.score,0);assert.equal(g.questionLimit,config.normalSeconds);
   }
 });

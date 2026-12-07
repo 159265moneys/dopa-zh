@@ -28,7 +28,7 @@ export class Game {
     const level=activity==='endless'?(options.level??0):null;
     if(activity==='endless'&&!['assemble','kana'].includes(mode))throw new RangeError('Endless requires a writing mode');
     this.words=['stage','exam'].includes(activity)?getStageWords(stageId,this.allWords):activity==='endless'?getUnlockedWords(level,this.allWords):this.allWords;
-    const limit=activity==='endless'?5:config.normalSeconds;
+    const limit=activity==='endless'?config.endlessSeconds:config.normalSeconds;
     Object.assign(this, { mode, initialMode:mode, activity,stageId,level,phase: 'idle', remaining: activity==='endless'?Infinity:GAME_SECONDS, score: 0, combo: 0,
       elapsedSeconds:0,over:false,endReason:null,modeDeck:[],
       maxCombo: 0, correct: 0, answered: 0, round: 0, roundHits: [], bestRound: 0,
@@ -61,7 +61,7 @@ export class Game {
     this.choiceHistory.set(key,[...this.question.choices]);
     this.special = this.activity==='endless'?null:rollSpecial(this.random);
     const config=getMode(this.mode);
-    this.questionLimit = this.activity==='endless'?5:this.round ? config.rushSeconds : config.normalSeconds;
+    this.questionLimit = this.activity==='endless'?config.endlessSeconds:this.round ? config.rushSeconds : config.normalSeconds;
     this.questionLeft = this.questionLimit;
     this.questionNumber++;
     this.phase = this.special ? 'cutin' : 'answering';

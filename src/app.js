@@ -114,7 +114,7 @@ function renderStageDetail() {
 }
 function showEndless() {
   if(running)return;clearScene();lastDestination='endless';const progress=getProgress(profile);
-  $('endless-level').textContent=`Lv.${progress.clearedCount}`;$('endless-words').textContent=`${progress.unlockedCount*50}語`;
+  $('endless-level').textContent=`Lv.${progress.clearedCount}`;$('endless-words').textContent=`${progress.unlockedCount*50}語`;$('endless-limit').textContent=`${MODES[endlessMode].endlessSeconds}秒`;
   $('endless-best').textContent=fmt(selectModeProfile(profile,endlessMode,{activity:'endless',level:progress.clearedCount}).best);
   document.querySelectorAll('[data-endless-mode]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.endlessMode===endlessMode)));
   sprites.mount($('endless-character'),'dragon');screen('endless');
