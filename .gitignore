@@ -1,0 +1,17 @@
+node_modules/
+dist/
+references/*
+!references/README.md
+artifacts/
+.DS_Store
+
+# Source material stays local and is excluded from publication.
+音声投入/*
+!音声投入/README.md
+資料投入/*
+!資料投入/README.md
+.env
+.env.*
+
+.venv/
+音声解析/
