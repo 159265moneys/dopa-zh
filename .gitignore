@@ -23,5 +23,5 @@ ios/App/App/capacitor.config.json
 ios/App/App.xcodeproj/xcuserdata/
 DerivedData/
 # Intermediate corpus review files are local research, not distribution assets.
-data/
+/data/
 .venv*/
