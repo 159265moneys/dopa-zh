@@ -31,15 +31,15 @@ test('10 consecutive hits guarantee RUSH even with all failed entry draws',()=>{
 });
 test('incorrect and timeout reset combo/chance, preserve five-question RUSH evaluation',()=>{
   const g=make();g.combo=7;g.chance=.7;g.round=3;const r=g.answer('wrong');assert.equal(r.correct,false);assert.equal(g.combo,0);assert.equal(g.chance,0);assert.equal(g.round,3);assert.deepEqual(g.roundHits,[false]);
-  next(g);assert.equal(g.questionLimit,3);const t=g.tick(3);assert.equal(t.timeout,true);assert.equal(g.remaining,97);assert.equal(g.mistakes.length,2);
+  next(g);assert.equal(g.questionLimit,5);const t=g.tick(5);assert.equal(t.timeout,true);assert.equal(g.remaining,95);assert.equal(g.mistakes.length,2);
 });
 test('timers only advance while answering; blocked phases freeze both clocks',()=>{
-  const g=make();for(const phase of ['announcing','cutin','feedback','transition','paused','idle','finished']){g.phase=phase;g.tick(20);assert.equal(g.remaining,100);assert.equal(g.questionLeft,5);}
-  g.phase='answering';g.tick(1.25);assert.equal(g.remaining,98.75);assert.equal(g.questionLeft,3.75);
+  const g=make();for(const phase of ['announcing','cutin','feedback','transition','paused','idle','finished']){g.phase=phase;g.tick(20);assert.equal(g.remaining,100);assert.equal(g.questionLeft,7);}
+  g.phase='answering';g.tick(1.25);assert.equal(g.remaining,98.75);assert.equal(g.questionLeft,5.75);
   g.pause();g.tick(20);g.resume();assert.equal(g.phase,'answering');assert.equal(g.remaining,98.75);
 });
 test('prompt-audio phase can pause and resume without charging either timer',()=>{
-  const g=make();g.phase='announcing';assert.equal(g.pause(),true);g.tick(8);assert.equal(g.remaining,100);assert.equal(g.questionLeft,5);g.resume();assert.equal(g.phase,'announcing');
+  const g=make();g.phase='announcing';assert.equal(g.pause(),true);g.tick(8);assert.equal(g.remaining,100);assert.equal(g.questionLeft,7);g.resume();assert.equal(g.phase,'announcing');
 });
 test('all five continuation thresholds, rounds clamp to five',()=>{
   for(let hits=0;hits<=5;hits++)for(const delta of [-.00001,0]) {
@@ -68,10 +68,10 @@ test('double tap cannot score twice; late answer cannot score after time-up',()=
   const h=make();h.remaining=.1;assert.deepEqual(h.tick(1),{type:'end'});assert.equal(hit(h),null);assert.equal(h.score,0);assert.equal(h.remaining,0);
 });
 test('100 active seconds end a full game, excluding feedback',()=>{
-  const g=make();for(let i=0;i<19;i++){g.tick(5);assert.equal(g.phase,'feedback');g.tick(100);next(g);}const r=g.tick(5);assert.equal(r.type,'end');assert.equal(g.phase,'finished');assert.equal(g.remaining,0);
+  const g=make();for(let i=0;i<14;i++){g.tick(7);assert.equal(g.phase,'feedback');g.tick(100);next(g);}assert.equal(g.remaining,2);const r=g.tick(2);assert.equal(r.type,'end');assert.equal(g.phase,'finished');assert.equal(g.remaining,0);
 });
 test('speed bonus rewards quicker answers without changing base points',()=>{
-  const fast=make(),slow=make();slow.tick(4);assert.equal(hit(fast).points,150);assert.equal(hit(slow).points,110);
+  const fast=make(),slow=make();slow.tick(5.6);assert.equal(hit(fast).points,150);assert.equal(hit(slow).points,110);
 });
 test('wrong answers lose 200 points, never below zero',()=>{
   const g=make();g.score=500;const a=g.answer('wrong');assert.equal(a.penalty,200);assert.equal(g.score,300);
@@ -85,12 +85,14 @@ test('related translations never appear as competing answers',()=>{
     hit(g);next(g);
   }
 });
-test('each learning mode uses its own timers and exact answer rules',()=>{
+test('all four learning modes allow 7 seconds normally and 5 seconds in RUSH',()=>{
   for(const [mode,config] of Object.entries(MODES)) {
+    assert.equal(config.normalSeconds,7);assert.equal(config.rushSeconds,5);
     const g=new Game(WORDS,()=>.99);g.start(mode);next(g);
     assert.equal(g.mode,mode);assert.equal(g.question.mode,mode);assert.equal(g.questionLimit,config.normalSeconds);
+    assert.equal(g.tick(6.9),null);assert.equal(g.phase,'answering');
     assert.equal(hit(g).correct,true);g.round=1;next(g);assert.equal(g.questionLimit,config.rushSeconds);
-    g.tick(config.rushSeconds);assert.equal(g.combo,0);assert.equal(g.lastResult.timeout,true);
+    assert.equal(g.tick(4.9),null);assert.equal(g.phase,'answering');g.tick(g.questionLeft);assert.equal(g.combo,0);assert.equal(g.lastResult.timeout,true);
     g.reset();assert.equal(g.mode,mode);assert.equal(g.score,0);assert.equal(g.questionLimit,config.normalSeconds);
   }
 });

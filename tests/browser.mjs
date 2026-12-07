@@ -31,7 +31,7 @@ for(const [name,type] of [['chrome',chromium]]) {
     await page.evaluate(r=>window.__qa.force({round:r,combo:3+r*3}),round);
     await page.screenshot({path:`artifacts/${name}-round-${round}.png`});
     assert.equal(await page.locator('#cabinet').getAttribute('data-round'),String(round));
-    assert.ok((await page.locator('#question-time').textContent()).startsWith('2.')||(await page.locator('#question-time').textContent()).startsWith('3.'));
+    const left=Number(await page.locator('#question-time').textContent());assert.ok(left>0&&left<=5);
   }
   await page.evaluate(()=>window.__qa.cutin('rainbow'));
   await page.screenshot({path:`artifacts/${name}-cutin.png`});
