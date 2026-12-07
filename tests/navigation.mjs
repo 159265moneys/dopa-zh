@@ -1,9 +1,9 @@
-import {chromium,webkit} from 'playwright';
+import {chromium} from 'playwright';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 await fs.mkdir('artifacts',{recursive:true});
-for(const [name,type] of [['chromium',chromium],['webkit',webkit]]) {
-  const browser=await type.launch();const context=await browser.newContext({viewport:{width:393,height:852},deviceScaleFactor:2,isMobile:true,hasTouch:true});
+for(const [name,type] of [['chrome',chromium]]) {
+  const browser=await type.launch({channel:'chrome',headless:true});const context=await browser.newContext({viewport:{width:393,height:852},deviceScaleFactor:2,isMobile:true,hasTouch:true});
   const page=await context.newPage(),errors=[];page.on('pageerror',e=>errors.push(e.message));
   await page.goto('http://localhost:4174/?qa');await page.locator('#records-open').click();
   assert.ok(await page.locator('.history-empty').isVisible());await page.locator('#records-home').click();

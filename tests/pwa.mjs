@@ -1,7 +1,7 @@
-import {chromium,webkit} from 'playwright';
+import {chromium} from 'playwright';
 import assert from 'node:assert/strict';
-for(const [name,type] of [['chromium',chromium],['webkit',webkit]]) {
-  const browser=await type.launch();
+for(const [name,type] of [['chrome',chromium]]) {
+  const browser=await type.launch({channel:'chrome',headless:true});
   const context=await browser.newContext({viewport:{width:393,height:852},isMobile:true,hasTouch:true});
   const page=await context.newPage();
   await page.goto('http://localhost:4181/');

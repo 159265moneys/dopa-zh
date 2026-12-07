@@ -1,0 +1,37 @@
+{
+  "created": "2026-12-07",
+  "language": "Mandarin Chinese",
+  "model": "hexgrad/Kokoro-82M-v1.1-zh",
+  "modelRevision": "01e7505bd6a7a2ac4975463114c3a7650a9f7218",
+  "modelSha256": "b1d8410fa44dfb5c15471fd6c4225ea6b4e9ac7fa03c98e8bea47a9928476e2b",
+  "voice": "zf_001",
+  "voiceSha256": "9bdc9a87e13e9bb1ea3e7803259c2ecbfebaeeb2ff80b5d0c76df1a464c1c962",
+  "modelLicense": "Apache-2.0",
+  "modelUrl": "https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh",
+  "software": {
+    "kokoro": "0.9.4",
+    "misaki": "0.9.4",
+    "torch": "2.15.0",
+    "soundfile": "0.14.0",
+    "pypinyin": "0.55.0"
+  },
+  "generation": "Local text/phoneme synthesis; no purchased audio or user recording used as input or cloned.",
+  "pronunciationControl": "Explicit curated pinyin; lexical tones preserved; only connected third-tone, yi, and bu sandhi applied.",
+  "format": {
+    "codec": "MP3",
+    "sampleRate": 24000,
+    "channels": 1,
+    "bitrate": 64000
+  },
+  "files": 1002,
+  "audioBytes": 9941496,
+  "minDuration": 0.775,
+  "maxDuration": 2.25,
+  "validation": {
+    "decodedAllFiles": true,
+    "manifestCoverageComplete": true,
+    "knownPolyphoneToneChecksPassed": true,
+    "allFilesHumanListeningReviewed": false
+  },
+  "synthesisRevision": "pinyin-control-v2"
+}

@@ -1,0 +1,19 @@
+{
+  "appId": "com.shabutarou.dopachinese",
+  "appName": "ドパ中文",
+  "webDir": "dist",
+  "backgroundColor": "#21103b",
+  "ios": {
+    "contentInset": "never",
+    "scrollEnabled": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 0
+    },
+    "SystemBars": {
+      "hidden": true,
+      "style": "DARK"
+    }
+  }
+}

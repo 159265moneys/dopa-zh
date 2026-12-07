@@ -1,5 +1,5 @@
 {
-  "id": "./", "name": "ドパTOEIC — WORD RUSH", "short_name": "ドパTOEIC",
+  "id": "./", "name": "ドパ中文 — WORD RUSH", "short_name": "ドパ中文",
   "lang": "ja", "start_url": "./", "scope": "./", "display": "standalone",
   "orientation": "portrait", "background_color": "#21103b", "theme_color": "#21103b",
   "icons": [

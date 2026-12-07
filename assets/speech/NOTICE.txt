@@ -1,0 +1,12 @@
+Chinese vocabulary speech assets
+
+Generated locally with hexgrad/Kokoro-82M-v1.1-zh, voice zf_001.
+Model: https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh
+Code: https://github.com/hexgrad/kokoro
+Phoneme frontend: https://github.com/hexgrad/misaki
+The model and software are released under the Apache License 2.0.
+The model card states the Chinese speaker data was permissively granted by LongMaoData.
+
+These files are newly synthesized from lexical text and explicit pronunciation data.
+They do not contain, splice, clone, or transform the purchased textbook recordings.
+No user recording was uploaded to an external synthesis service.

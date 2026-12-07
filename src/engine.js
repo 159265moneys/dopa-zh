@@ -1,3 +1,5 @@
+import {getMode,shuffle,prepareEntry,isPlayableEntry,buildQuestion,isCorrectAnswer} from './learning.js';
+export {shuffle} from './learning.js';
 export const GAME_SECONDS = 100;
 export const ROUND_FACTORS = [0, 1, 1.2, 1.5, 1.7, 2];
 export const CONTINUE_CHANCES = [0, 0, 0, .5, .6, .75];
@@ -10,41 +12,41 @@ export function rollSpecial(random = Math.random) {
   const roll = random();
   return roll < .015 ? 'rainbow' : roll < .055 ? 'gold' : roll < .13 ? 'silver' : null;
 }
-export function shuffle(values, random = Math.random) {
-  const result = [...values];
-  for (let i = result.length - 1; i > 0; i--) {
-    const j = Math.floor(random() * (i + 1));
-    [result[i], result[j]] = [result[j], result[i]];
-  }
-  return result;
-}
 export class Game {
   constructor(words, random = Math.random) {
-    this.words = words;
+    this.words = words.map(prepareEntry);
     this.random = random;
-    this.reset();
+    this.choiceHistory = new Map();
+    this.reset('zh-ja');
   }
-  reset() {
-    Object.assign(this, { phase: 'idle', remaining: GAME_SECONDS, score: 0, combo: 0,
+  reset(mode=this.mode||'zh-ja') {
+    const config=getMode(mode);
+    Object.assign(this, { mode, phase: 'idle', remaining: GAME_SECONDS, score: 0, combo: 0,
       maxCombo: 0, correct: 0, answered: 0, round: 0, roundHits: [], bestRound: 0,
-      question: null, special: null, mistakes: [], deck: [], questionLeft: 5,
-      questionLimit: 5, chance: 0, lastResult: null, questionNumber: 0, lastWord: null });
+      question: null, special: null, mistakes: [], deck: [], questionLeft: config.normalSeconds,
+      questionLimit: config.normalSeconds, chance: 0, lastResult: null, questionNumber: 0, lastWord: null });
   }
-  start() { this.reset(); this.phase = 'transition'; }
+  start(mode='zh-ja') {
+    getMode(mode);
+    if(!this.words.some(entry=>isPlayableEntry(entry,mode)))throw new RangeError(`No reviewed vocabulary for ${mode}`);
+    this.reset(mode); this.phase = 'transition';
+  }
   multiplier() { return this.round ? 2 * ROUND_FACTORS[this.round] : 1; }
   nextQuestion() {
     if (this.remaining <= 0) { this.phase = 'finished'; return null; }
     if (!this.deck.length) {
-      this.deck = shuffle(this.words, this.random);
-      if (this.deck.at(-1).word === this.lastWord) this.deck.unshift(this.deck.pop());
+      this.deck = shuffle(this.words.filter(entry=>isPlayableEntry(entry,this.mode)), this.random);
+      if(!this.deck.length)throw new RangeError(`No reviewed vocabulary for ${this.mode}`);
+      for(let i=0;i<this.deck.length-1&&this.deck.at(-1).hanzi===this.lastWord;i++)this.deck.unshift(this.deck.pop());
     }
     const word = this.deck.pop();
-    this.lastWord = word.word;
-    const distractors = shuffle(this.words.filter(w => w.type === word.type && w.meaning !== word.meaning && (!word.group || w.group !== word.group)), this.random)
-      .slice(0, 3).map(w => w.meaning);
-    this.question = { ...word, choices: shuffle([word.meaning, ...distractors], this.random) };
+    this.lastWord = word.hanzi;
+    const key=`${this.mode}:${word.id}`;
+    this.question = buildQuestion(word,this.mode,this.words,{random:this.random,previousChoices:this.choiceHistory.get(key)||[]});
+    this.choiceHistory.set(key,[...this.question.choices]);
     this.special = rollSpecial(this.random);
-    this.questionLimit = this.round ? 3 : 5;
+    const config=getMode(this.mode);
+    this.questionLimit = this.round ? config.rushSeconds : config.normalSeconds;
     this.questionLeft = this.questionLimit;
     this.questionNumber++;
     this.phase = this.special ? 'cutin' : 'answering';
@@ -63,7 +65,7 @@ export class Game {
   answer(choice) {
     if (this.phase !== 'answering') return null;
     this.phase = 'feedback';
-    const correct = choice === this.question.meaning && this.questionLeft > 0;
+    const correct = isCorrectAnswer(this.question,choice) && this.questionLeft > 0;
     const previousRound = this.round;
     const special = this.special;
     let points = 0, penalty = 0, entered = false, continued = null, continuationChance = 0;
@@ -85,8 +87,11 @@ export class Game {
       this.combo = 0; this.chance = 0;
       penalty = Math.min(200, this.score);
       this.score -= penalty;
-      this.mistakes.push({ word: this.question.word, meaning: this.question.meaning,
-        example: this.question.example, selected: choice });
+      this.mistakes.push({ id:this.question.id, mode:this.mode, word:this.question.hanzi,
+        senseId:this.question.senseId,
+        hanzi:this.question.hanzi,pinyin:this.question.pinyin,meaning:this.question.meanings.join('／'),
+        meanings:[...this.question.meanings],kanaAnswers:[...this.question.kanaAnswers],
+        expected:this.question.answer,example:this.question.example,selected:choice });
     }
     let completedHits = null;
     if (previousRound) {
@@ -110,7 +115,7 @@ export class Game {
     return this.lastResult;
   }
   pause() {
-    if (['answering', 'cutin', 'feedback', 'transition'].includes(this.phase)) {
+    if (['answering', 'announcing', 'cutin', 'feedback', 'transition'].includes(this.phase)) {
       this.resumePhase = this.phase; this.phase = 'paused'; return true;
     }
     return false;

@@ -1,16 +1,18 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {Game,rollSpecial,CONTINUE_CHANCES,ROUND_FACTORS} from '../src/engine.js';
-import {WORDS} from '../src/words.js';
+import {VOCABULARY as WORDS} from '../src/data/vocabulary.js';
+import {MODES,meaningsOverlap} from '../src/learning.js';
 const make=()=>{const g=new Game(WORDS,()=>.99);g.start();g.nextQuestion();g.openQuestion();return g;};
 const next=g=>{g.nextQuestion();g.openQuestion();};
 const hit=g=>g.answer(g.question.meaning);
 test('question bank: unique words, same-part-of-speech choices, no duplicates',()=>{
-  assert.equal(new Set(WORDS.map(w=>w.word)).size,WORDS.length);
+  assert.equal(new Set(WORDS.map(w=>w.id)).size,WORDS.length);
+  assert.equal(new Set(WORDS.map(w=>w.hanzi)).size,WORDS.length,'each written word occupies one deck slot');
   const g=make(),seen=new Set();
   for(let i=0;i<WORDS.length;i++) {
     assert.equal(g.question.choices.length,4);assert.equal(new Set(g.question.choices).size,4);
-    assert.ok(g.question.choices.includes(g.question.meaning));seen.add(g.question.word);hit(g);next(g);
+    assert.ok(g.question.choices.includes(g.question.meaning));seen.add(g.question.id);hit(g);next(g);
   }
   assert.equal(seen.size,WORDS.length);
 });
@@ -32,9 +34,12 @@ test('incorrect and timeout reset combo/chance, preserve five-question RUSH eval
   next(g);assert.equal(g.questionLimit,3);const t=g.tick(3);assert.equal(t.timeout,true);assert.equal(g.remaining,97);assert.equal(g.mistakes.length,2);
 });
 test('timers only advance while answering; blocked phases freeze both clocks',()=>{
-  const g=make();for(const phase of ['cutin','feedback','transition','paused','idle','finished']){g.phase=phase;g.tick(20);assert.equal(g.remaining,100);assert.equal(g.questionLeft,5);}
+  const g=make();for(const phase of ['announcing','cutin','feedback','transition','paused','idle','finished']){g.phase=phase;g.tick(20);assert.equal(g.remaining,100);assert.equal(g.questionLeft,5);}
   g.phase='answering';g.tick(1.25);assert.equal(g.remaining,98.75);assert.equal(g.questionLeft,3.75);
   g.pause();g.tick(20);g.resume();assert.equal(g.phase,'answering');assert.equal(g.remaining,98.75);
+});
+test('prompt-audio phase can pause and resume without charging either timer',()=>{
+  const g=make();g.phase='announcing';assert.equal(g.pause(),true);g.tick(8);assert.equal(g.remaining,100);assert.equal(g.questionLeft,5);g.resume();assert.equal(g.phase,'announcing');
 });
 test('all five continuation thresholds, rounds clamp to five',()=>{
   for(let hits=0;hits<=5;hits++)for(const delta of [-.00001,0]) {
@@ -75,9 +80,32 @@ test('wrong answers lose 200 points, never below zero',()=>{
 });
 test('related translations never appear as competing answers',()=>{
   const g=make();for(let i=0;i<WORDS.length;i++) {
-    for(const choice of g.question.choices) {if(choice!==g.question.meaning)assert.notEqual(WORDS.find(w=>w.meaning===choice)?.group,g.question.group);}
+    const target=WORDS.find(word=>word.id===g.question.id);
+    for(const choice of g.question.choiceWords)if(!choice.correct)assert.equal(meaningsOverlap(target,WORDS.find(word=>word.id===choice.id)),false);
     hit(g);next(g);
   }
+});
+test('each learning mode uses its own timers and exact answer rules',()=>{
+  for(const [mode,config] of Object.entries(MODES)) {
+    const g=new Game(WORDS,()=>.99);g.start(mode);next(g);
+    assert.equal(g.mode,mode);assert.equal(g.question.mode,mode);assert.equal(g.questionLimit,config.normalSeconds);
+    assert.equal(hit(g).correct,true);g.round=1;next(g);assert.equal(g.questionLimit,config.rushSeconds);
+    g.tick(config.rushSeconds);assert.equal(g.combo,0);assert.equal(g.lastResult.timeout,true);
+    g.reset();assert.equal(g.mode,mode);assert.equal(g.score,0);assert.equal(g.questionLimit,config.normalSeconds);
+  }
+});
+test('kana accepts each registered meaning and mistakes retain the Chinese source word',()=>{
+  const g=new Game(WORDS,()=>.99);g.start('kana');next(g);g.question.kanaAnswers=['よむ','みる'];
+  assert.equal(g.answer('みる').correct,true);next(g);const hanzi=g.question.hanzi,pinyin=g.question.pinyin;
+  g.answer('incorrect');assert.equal(g.mistakes[0].word,hanzi);assert.equal(g.mistakes[0].pinyin,pinyin);assert.equal(g.mistakes[0].mode,'kana');
+});
+test('polyphonic words use one deck slot and retain the selected reading in mistakes',()=>{
+  const word=WORDS.find(entry=>entry.hanzi==='干');assert.equal(word.senses.length,2);
+  const g=new Game(WORDS,()=>.99);g.start('ja-zh');g.deck=[word];next(g);
+  assert.equal(g.question.pinyin,'gān');assert.ok(g.question.word.includes('乾いている'));
+  assert.ok(!g.question.word.includes('する'));g.answer('wrong');
+  assert.equal(g.mistakes[0].word,'干');assert.equal(g.mistakes[0].pinyin,'gān');
+  assert.equal(g.mistakes[0].senseId,g.question.senseId);
 });
 test('seeded endurance: 20000 answers keep all state invariants',()=>{
   let seed=1234;const rng=()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/2**32;};
