@@ -18,16 +18,30 @@
   <main id="cabinet" data-round="0" data-energy="0">
     <div class="world" aria-hidden="true"><img class="lantern lantern-left" src="./assets/chinese/lantern.png" alt=""><img class="lantern lantern-right" src="./assets/chinese/lantern.png" alt=""><div class="rays"></div><div class="halftone"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="edge-lights"></div></div>
     <section id="home" class="screen home-screen" aria-label="タイトル画面">
-      <div class="home-top"><button class="icon-button settings-open" aria-label="設定"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 17h16M9 4v6m7 4v6"/></svg></button></div>
+      <div class="home-top"><button id="last-result" class="icon-button" aria-label="前回の結果" disabled><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6"/></svg></button><button class="icon-button settings-open" aria-label="設定"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 17h16M9 4v6m7 4v6"/></svg></button></div>
       <div class="home-title"><img src="./assets/chinese/logo.png" alt="ドパ中文"></div>
       <div class="home-cast" aria-hidden="true"><img class="home-burst" src="./assets/sprites/burst.png" alt=""><div class="character cast-alien"></div><div class="character cast-robot"></div><div class="character cast-fox"></div><img class="sticker star-one" src="./assets/sprites/star.png" alt=""><img class="sticker bolt-one" src="./assets/sprites/lightning.png" alt=""></div>
       <div id="mode-picker" class="mode-picker" aria-label="出題形式"><button data-mode="zh-ja" class="mode-option" aria-pressed="true"><b>中 → 日</b></button><button data-mode="ja-zh" class="mode-option" aria-pressed="false"><b>日 → 中</b></button><button data-mode="assemble" class="mode-option" aria-pressed="false"><b>漢字組立</b></button><button data-mode="kana" class="mode-option" aria-pressed="false"><b>ひらがな</b></button></div><div class="home-study"><button id="vocabulary-open" class="text-button">単語帳</button><button id="practice-open" class="text-button">発音練習</button></div><div class="best-pill"><img src="./assets/sprites/crown.png" alt="最高記録"><b id="home-best">0</b></div>
       <button id="start" class="big-button primary"><span>PLAY!</span><svg viewBox="0 0 24 24"><path d="m8 4 12 8-12 8z"/></svg></button>
-      <nav class="home-bottom" aria-label="ホームメニュー"><button id="records-open" class="nav-button"><svg viewBox="0 0 24 24"><path d="M5 20V11h4v9m3 0V4h4v16m3 0v-6h3v6"/></svg><span>自分の成績</span></button><button id="last-result" class="nav-button" disabled><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6"/></svg><span>前回の結果</span></button></nav>
+
+    </section>
+    <section id="stages" class="screen stages-screen" hidden aria-label="ステージ">
+      <header class="records-header"><h2>ステージ</h2><b id="stage-progress" class="progress-badge">0 / 20</b></header>
+      <div id="stage-grid" class="stage-grid" aria-label="ステージ一覧"></div>
+      <div class="stage-detail"><div class="stage-detail-heading"><h3 id="stage-title">STAGE 01</h3><b id="stage-exam-rank">—</b></div>
+      <div id="stage-mode-picker" class="stage-mode-picker" aria-label="練習の回答形式"></div>
+      <div class="stage-actions"><button id="stage-start" class="big-button practice-start">練習</button><button id="exam-start" class="big-button primary">進級テスト <span aria-hidden="true">↗</span></button></div></div>
+    </section>
+    <section id="endless" class="screen endless-screen" hidden aria-label="エンドレス">
+      <header class="records-header"><h2>エンドレス</h2><b id="endless-level" class="progress-badge">Lv.0</b></header>
+      <div class="endless-art" aria-hidden="true"><span>∞</span><div id="endless-character" class="character cast-dragon"></div></div>
+      <div class="endless-personal"><img src="./assets/sprites/crown.png" alt="最高記録"><strong id="endless-best">0</strong><span>連続正解</span></div>
+      <div id="endless-mode-picker" class="endless-mode-picker" aria-label="エンドレスの回答形式"><button data-endless-mode="assemble" aria-pressed="true"><i aria-hidden="true">字</i><b>漢字組立</b></button><button data-endless-mode="kana" aria-pressed="false"><i aria-hidden="true">あ</i><b>ひらがな</b></button></div>
+      <div class="endless-meta"><span id="endless-words">50語</span><span>5秒</span></div><button id="endless-start" class="big-button primary">PLAY!</button>
     </section>
     <section id="play" class="screen play-screen" hidden aria-label="ゲーム">
       <header class="hud">
-        <div class="score-block"><span class="eyebrow">SCORE</span><strong id="score">000000</strong></div>
+        <div class="score-block"><span id="hud-score-label" class="eyebrow">SCORE</span><strong id="score">000000</strong></div>
         <div class="game-clock" aria-label="残りゲーム時間"><span id="game-time">100.0</span></div>
         <div class="hud-controls"><button id="sound" class="icon-button" aria-label="サウンドをオフ" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4zm13-2q6 5 0 10m-1-7q2 2 0 4"/></svg></button><button id="pause" class="icon-button" aria-label="一時停止"><svg viewBox="0 0 24 24"><path d="M8 5v14m8-14v14"/></svg></button></div>
       </header>
@@ -44,7 +58,7 @@
       </div>
       <div class="status-rail"><div id="chance-track" class="chance-track"><i id="chance-fill"></i></div><div id="round-pips" class="round-pips" hidden></div><b id="status-value">0%</b></div>
       <div class="question-zone">
-        <div class="question-top"><span id="special-label" hidden>×2</span><span id="question-time">7.00</span></div>
+        <div class="question-top"><span id="answer-format" hidden></span><span id="special-label" hidden>×2</span><span id="question-time">7.00</span></div>
         <div class="timer-track"><i id="question-timer"></i></div>
         <div class="word-card"><button id="word-speak" class="word-speaker" aria-label="中国語を聴く"><svg viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4zm13-2q6 5 0 10"/></svg></button><h1 id="word" lang="zh-CN">你好</h1><span id="word-pinyin" class="word-pinyin" lang="zh-Latn">nǐ hǎo</span></div>
       </div>
@@ -54,18 +68,18 @@
     </section>
     <section id="results" class="screen results-screen" hidden aria-label="結果">
       <div class="result-top"><button class="icon-button settings-open" aria-label="設定"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 17h16M9 4v6m7 4v6"/></svg></button></div>
-      <img class="result-title" src="./assets/sprites/result.png" alt="RESULT">
+      <div id="result-context" class="result-context"></div><img class="result-title" src="./assets/sprites/result.png" alt="RESULT">
       <div class="rank-wrap"><img src="./assets/sprites/burst.png" alt=""><strong id="rank">A</strong></div>
       <img id="new-best" class="new-best" src="./assets/sprites/new-best.png" alt="NEW BEST" hidden>
-      <div class="result-score"><span>SCORE</span><strong id="final-score">0</strong><div class="result-best-row"><img src="./assets/sprites/crown.png" alt="最高記録"><small id="result-best">0</small></div></div>
+      <div class="result-score"><span id="result-score-label">SCORE</span><strong id="final-score">0</strong><div class="result-best-row"><img src="./assets/sprites/crown.png" alt="最高記録"><small id="result-best">0</small></div></div>
       <div class="result-stats"><div><b id="result-hits">0</b><span>正解 / 回答</span></div><div><b id="result-combo">0</b><span>MAX COMBO</span></div><div><b id="result-rate">0%</b><span>正答率</span></div><div><b id="result-round">0</b><span>最高RUSH</span></div><div><b id="result-time">100</b><span>時間</span></div><div><b id="result-rank-number">1</b><span>順位</span></div></div>
       <button id="review-open" class="review-button">ミスした単語 <b id="mistake-count">0</b></button>
       <button id="replay" class="big-button primary">もう1回!</button>
-      <nav class="result-actions" aria-label="結果メニュー"><button id="home-open" class="small-button">ホーム</button><button id="result-records" class="small-button">自分の成績</button></nav>
+      <nav class="result-actions" aria-label="結果メニュー"><button id="next-stage" class="small-button" hidden>次のステージ</button><button id="home-open" class="small-button">ホーム</button><button id="result-records" class="small-button">自分の成績</button></nav>
     </section>
     <section id="records" class="screen records-screen" hidden aria-label="自分の成績">
       <header class="records-header"><button id="records-home" class="icon-button" aria-label="ホームへ戻る"><svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7M5 9v12h5v-7h4v7h5V9"/></svg></button><h2>成績</h2><button class="icon-button settings-open" aria-label="設定"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 17h16M9 4v6m7 4v6"/></svg></button></header>
-      <div id="record-mode-picker" class="record-mode-picker" aria-label="成績の形式"></div><div class="record-best"><img src="./assets/sprites/crown.png" alt=""><div><strong id="records-best">0</strong></div><small><b id="records-plays">0</b>回</small></div>
+      <div id="record-activity-picker" class="record-activity-picker" aria-label="成績の遊び方"></div><select id="record-scope" class="record-scope" aria-label="成績の範囲" hidden></select><div id="record-mode-picker" class="record-mode-picker" aria-label="成績の形式"></div><div class="record-best"><img src="./assets/sprites/crown.png" alt=""><div><strong id="records-best">0</strong></div><small><b id="records-plays">0</b>回</small></div>
       <div class="lifetime-stats"><div><b id="records-correct">0</b><span>累計正解</span></div><div><b id="records-rate">—</b><span>正答率</span></div><div><b id="records-combo">0</b><span>最高コンボ</span></div><div><b id="records-round">—</b><span>最高RUSH</span></div></div>
       <div class="history-heading"><h3>プレイ履歴</h3></div>
       <div id="history-list" class="history-list"></div>
@@ -73,6 +87,12 @@
     </section>
     <section id="vocabulary" class="screen vocabulary-screen" hidden aria-label="単語帳"><header class="records-header"><button id="vocabulary-home" class="icon-button" aria-label="ホームへ戻る">⌂</button><h2>単語帳</h2></header><input id="vocabulary-search" class="vocabulary-search" type="search" placeholder="検索" aria-label="単語を検索"><div id="vocabulary-list" class="vocabulary-list"></div><button id="vocabulary-more" class="small-button" hidden>もっと見る</button></section>
     <section id="practice" class="screen practice-screen" hidden aria-label="発音練習"><header class="records-header"><button id="practice-home" class="icon-button" aria-label="ホームへ戻る">⌂</button><h2>発音練習</h2><button id="practice-next" class="icon-button" aria-label="次の単語">⟳</button></header><div class="practice-character character cast-fox" aria-hidden="true"></div><div class="practice-word"><h1 id="practice-hanzi" lang="zh-CN"></h1><p id="practice-pinyin" lang="zh-Latn"></p><span id="practice-meaning"></span></div><div class="practice-listen"><button id="practice-listen" class="small-button">▶ お手本</button><button id="practice-slow" class="small-button">▷ ゆっくり</button></div><button id="practice-record" class="mic-button" aria-label="録音する"><svg viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3m-4 0h8"/></svg></button><output id="practice-duration" class="practice-status" aria-label="録音秒数" hidden></output><audio id="practice-audio" controls hidden></audio></section>
+    <nav id="main-nav" class="main-nav" aria-label="遊び方">
+      <button data-nav="home" aria-current="page"><svg viewBox="0 0 24 24"><path d="m9 5 10 7-10 7z"/></svg><span>メイン</span></button>
+      <button data-nav="stages"><svg viewBox="0 0 24 24"><path d="M3 18h6v-6h6V6h6M5 3v4m-2-2h4"/></svg><span>ステージ</span></button>
+      <button data-nav="endless"><svg viewBox="0 0 24 24"><path d="M12 12C7 2 0 8 4 14c4 6 8-2 8-2s4-8 8-2c4 6-3 12-8 2Z"/></svg><span>エンドレス</span></button>
+      <button data-nav="records"><svg viewBox="0 0 24 24"><path d="M4 20V12h4v8m2 0V4h4v16m2 0v-9h4v9"/></svg><span>成績</span></button>
+    </nav>
     <div id="toast" class="toast" role="status" hidden></div>
     <canvas id="fx" aria-hidden="true"></canvas>
     <div id="flash" aria-hidden="true"></div>

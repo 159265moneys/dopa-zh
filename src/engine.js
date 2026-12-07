@@ -1,4 +1,5 @@
-import {getMode,shuffle,prepareEntry,isPlayableEntry,buildQuestion,isCorrectAnswer} from './learning.js';
+import {MODES,getMode,shuffle,prepareEntry,isPlayableEntry,buildQuestion,isCorrectAnswer} from './learning.js';
+import {getStageWords,getUnlockedWords} from './stages.js';
 export {shuffle} from './learning.js';
 export const GAME_SECONDS = 100;
 export const ROUND_FACTORS = [0, 1, 1.2, 1.5, 1.7, 2];
@@ -14,26 +15,40 @@ export function rollSpecial(random = Math.random) {
 }
 export class Game {
   constructor(words, random = Math.random) {
-    this.words = words.map(prepareEntry);
+    this.allWords = words.map(prepareEntry);
+    this.words = this.allWords;
     this.random = random;
     this.choiceHistory = new Map();
     this.reset('zh-ja');
   }
-  reset(mode=this.mode||'zh-ja') {
-    const config=getMode(mode);
-    Object.assign(this, { mode, phase: 'idle', remaining: GAME_SECONDS, score: 0, combo: 0,
+  reset(mode=this.mode||'zh-ja',options={}) {
+    const config=getMode(mode),activity=options.activity||'main';
+    if(!['main','stage','exam','endless'].includes(activity))throw new RangeError('Unknown activity');
+    const stageId=['stage','exam'].includes(activity)?options.stageId:null;
+    const level=activity==='endless'?(options.level??0):null;
+    if(activity==='endless'&&!['assemble','kana'].includes(mode))throw new RangeError('Endless requires a writing mode');
+    this.words=['stage','exam'].includes(activity)?getStageWords(stageId,this.allWords):activity==='endless'?getUnlockedWords(level,this.allWords):this.allWords;
+    const limit=activity==='endless'?5:config.normalSeconds;
+    Object.assign(this, { mode, initialMode:mode, activity,stageId,level,phase: 'idle', remaining: activity==='endless'?Infinity:GAME_SECONDS, score: 0, combo: 0,
+      elapsedSeconds:0,over:false,endReason:null,modeDeck:[],
       maxCombo: 0, correct: 0, answered: 0, round: 0, roundHits: [], bestRound: 0,
-      question: null, special: null, mistakes: [], deck: [], questionLeft: config.normalSeconds,
-      questionLimit: config.normalSeconds, chance: 0, lastResult: null, questionNumber: 0, lastWord: null });
+      question: null, special: null, mistakes: [], deck: [], questionLeft: limit,
+      questionLimit: limit, chance: 0, lastResult: null, questionNumber: 0, lastWord: null });
   }
-  start(mode='zh-ja') {
-    getMode(mode);
-    if(!this.words.some(entry=>isPlayableEntry(entry,mode)))throw new RangeError(`No reviewed vocabulary for ${mode}`);
-    this.reset(mode); this.phase = 'transition';
+  start(mode='zh-ja',options={}) {
+    this.reset(mode,options);
+    const modes=this.activity==='exam'?Object.keys(MODES):[mode];
+    if(modes.some(answerMode=>!this.words.some(entry=>isPlayableEntry(entry,answerMode))))throw new RangeError(`No reviewed vocabulary for ${mode}`);
+    this.phase = 'transition';
   }
+  get visualRound() {return this.activity==='endless'?Math.min(5,Math.floor(this.correct/50)):this.round;}
   multiplier() { return this.round ? 2 * ROUND_FACTORS[this.round] : 1; }
   nextQuestion() {
-    if (this.remaining <= 0) { this.phase = 'finished'; return null; }
+    if (this.over || this.remaining <= 0) { this.over=true;this.phase = 'finished'; return null; }
+    if(this.activity==='exam') {
+      if(!this.modeDeck.length)this.modeDeck=shuffle(Object.keys(MODES),this.random);
+      this.mode=this.modeDeck.pop();
+    }
     if (!this.deck.length) {
       this.deck = shuffle(this.words.filter(entry=>isPlayableEntry(entry,this.mode)), this.random);
       if(!this.deck.length)throw new RangeError(`No reviewed vocabulary for ${this.mode}`);
@@ -44,9 +59,9 @@ export class Game {
     const key=`${this.mode}:${word.id}`;
     this.question = buildQuestion(word,this.mode,this.words,{random:this.random,previousChoices:this.choiceHistory.get(key)||[]});
     this.choiceHistory.set(key,[...this.question.choices]);
-    this.special = rollSpecial(this.random);
+    this.special = this.activity==='endless'?null:rollSpecial(this.random);
     const config=getMode(this.mode);
-    this.questionLimit = this.round ? config.rushSeconds : config.normalSeconds;
+    this.questionLimit = this.activity==='endless'?5:this.round ? config.rushSeconds : config.normalSeconds;
     this.questionLeft = this.questionLimit;
     this.questionNumber++;
     this.phase = this.special ? 'cutin' : 'answering';
@@ -54,22 +69,24 @@ export class Game {
   }
   openQuestion() { if (this.phase === 'cutin') this.phase = 'answering'; }
   tick(seconds) {
-    if (this.phase !== 'answering' || !Number.isFinite(seconds) || seconds <= 0) return null;
+    if (this.over || this.phase !== 'answering' || !Number.isFinite(seconds) || seconds <= 0) return null;
     const elapsed = Math.min(seconds, this.remaining, this.questionLeft);
     this.remaining = Math.max(0, this.remaining - elapsed);
+    this.elapsedSeconds += elapsed;
     this.questionLeft = Math.max(0, this.questionLeft - elapsed);
-    if (this.remaining <= 0) { this.phase = 'finished'; return { type: 'end' }; }
+    if (this.remaining <= 0) { this.over=true;this.endReason='time';this.phase = 'finished'; return { type: 'end' }; }
     if (this.questionLeft <= 0) return this.answer(null);
     return null;
   }
   answer(choice) {
-    if (this.phase !== 'answering') return null;
+    if (this.over || this.phase !== 'answering') return null;
     this.phase = 'feedback';
     const correct = isCorrectAnswer(this.question,choice) && this.questionLeft > 0;
     const previousRound = this.round;
     const special = this.special;
     let points = 0, penalty = 0, entered = false, continued = null, continuationChance = 0;
     this.answered++;
+    if(this.activity==='endless')return this.answerEndless(choice,correct);
     if (correct) {
       this.correct++;
       this.combo++;
@@ -114,7 +131,25 @@ export class Game {
       combo: this.combo, timeout: choice === null };
     return this.lastResult;
   }
+  answerEndless(choice,correct) {
+    if(correct){this.correct++;this.combo++;this.maxCombo=this.combo;}
+    else {
+      this.over=true;this.endReason=choice===null?'timeout':'wrong';
+      this.combo=0;
+      this.mistakes.push({id:this.question.id,mode:this.mode,senseId:this.question.senseId,word:this.question.hanzi,
+        hanzi:this.question.hanzi,pinyin:this.question.pinyin,meaning:this.question.meanings.join('／'),
+        meanings:[...this.question.meanings],kanaAnswers:[...this.question.kanaAnswers],
+        expected:this.question.answer,example:this.question.example,selected:choice});
+    }
+    // Cosmetic tiers never enter the RUSH/scoring/special state machine.
+    this.round=0;this.special=null;this.score=0;this.chance=0;this.roundHits=[];
+    this.lastResult={type:'answer',correct,choice,points:0,penalty:0,special:null,entered:false,continued:null,
+      continuationChance:0,completedHits:null,previousRound:0,round:0,combo:this.combo,
+      timeout:choice===null,ended:this.over,visualRound:this.visualRound};
+    return this.lastResult;
+  }
   pause() {
+    if(this.over)return false;
     if (['answering', 'announcing', 'cutin', 'feedback', 'transition'].includes(this.phase)) {
       this.resumePhase = this.phase; this.phase = 'paused'; return true;
     }

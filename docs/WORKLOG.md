@@ -1,52 +1,48 @@
 # 中国語版 作業メモ
 
-2026-12-07 / ユーザーが全機能実装とサブエージェント並行作業を許可。Xcode/App Store移行しやすい構成を要望。出題時・選択時に中国語だけを読み上げ、教材原音の代わりに機械音声可。
+2026-12-07更新。現在の作業はステージ・進級テスト・エンドレス・開始前BGMの追加。元TOEIC版とは独立した`中国語ver`で開発する。ユーザーは実装とサブエージェント並行作業、Pages公開を許可済み。
 
-## 現在の構成
+## 永続する要件
 
-- 作業root: /Users/shabutarou/Desktop/ドパTOEIC/中国語ver（独立Git、元TOEICは変更なし）。
-- UIは既存カートゥーンを継承＋中華ロゴ/提灯/金龍/パンダ。4モード(中日/日中/20字組立/ひらがな)、語彙帳検索、中国語音声、録音聴き比べ、mode別成績をrootで統合済み。
-- pure learning.js / engine.js / records.js と platform.js / speech.js / recorder.js に分離。
-- Native: Capacitor9.1 + Haptics9 + community TTS8.0.2（peer>=8、cap9警告はあるがビルド検証中）。Xcode27.2が利用可能。
-- ios/App/App.xcodeproj生成済み。Info.plistにマイク目的、iPhone縦固定、カスタムアイコン設定。
-- パッケージはVite8.4.1(dev4174)、esbuild(静的バンドル)、Capacitor。tar依存は8.1.4へoverrideしnpm audit0。
-- 原音/文字起こし/モデル環境はignoredかつbuild除外。公開runtimeは自作整形の漢字/読み/日本語訳のみ、元例文/元音声なし。
-- 発音APIはprovider-neutral adapterあり、未契約のため採点は実装UIに出さず「録音・聴き比べ」。実録音での採点接続は別途資格情報が必要。
+- 本番UIは名前・短い操作名・必要な数値。説明段落、TIME STOP、実装情報、重複する注釈を追加しない。
+- ブラウザ操作はChromeのみ。IABは禁止。
+- スケジュール・定期実行・heartbeat・自動再開は使わず、現在のチャットで直接作業する。
+- Web/PWAを維持し、Xcodeへ移行できる学習コア・保存・プラットフォーム境界を保つ。
 
-## エージェント
+## 先行版で完了・公開したもの
 
-- chinese_corpus: 全94auto＋81zh文字起こし完了。001〜031を401語前後校正しsrc/data/vocabulary.jsへ。全体の最終統合/品質管理担当。
-- chinese_learning_core: learning/engine/records/32テスト完了。現在032〜056名詞をdata/review-nouns-a.jsonへ校正中。
-- chinese_theme: audio/sprites/中華素材完了。現在057〜081名詞をdata/review-nouns-b.jsonへ校正中。
-- 全員同じroot。root担当はapp/index/style/platform/native/build/tests。
+- 1000表記／1007語義／1002音源。原音・解析・モデルはGitと配布から除外。
+- 中日・日中4択、20字組立、ひらがな、語彙帳、録音聴き比べ、形式別成績。
+- 出題時・回答確定時の中国語だけの発音。Kokoro v1.1-zh zf_001の機械音声、hanzi|pinyin単位で多音字を分離。得děi／个gèの声調修正、全音源デコード0エラー。
+- カートゥーン3キャラ＋金龍・パンダ、スプライトアニメ、4カットイン、中華レトロBGM/SE。
+- 出題音声の`announcing`中は時計と回答を停止。録音競合と古い再生の混入を修正。
+- 余分な説明・肩書き・ヘルプ・重複表示を削除し、AGENTS.mdへ再追加禁止を記載。
+- 通常7秒／確変5秒へ変更。変更後の53テスト、Chrome表示、Xcodeビルドを確認しPagesへ反映。
+- 先行版のiPhoneシミュレーター起動を確認。safe-areaはCSS env()をライブ参照、ステータスバー非表示。
 
-## 実行中・検証
+公開先： https://159265moneys.github.io/dopa-zh/
 
-- Vite port4174 session37522。静的snapshot QA port4181を別セッションで起動（HMRで校正中のデータ変更がゲームをreloadするのを避ける）。
-- xcodebuild generic iOS Simulator Debug signing無効をsession75529で実行。ログartifacts/ios-build.log。
-- Chrome CUAのみ許可（IAB禁止）。chineseTab id1547231107、chineseBrowser Chrome。viewport393x852設定中（終了時reset）。現在4174ホーム。中国語4択の正解・SILVER/RUSH/パンダ演出を実操作済み。
-- npm test 32PASS。今後追加の音声/録音/DOMフロー検証、全モードUI/safe-area/キーボード、最終corpus件数確認が必要。
-- rootのsrc/app.jsはMODES/choiceWords/schemaに対応、但し長いpaired phrasesの組立・かなDOMとspeech待ちも検証継続。
-- 残: nativebuild結果確認→Chromeで各モード/記録/語彙/録音UI→speech/recorder tests→コーパス1000語校正統合→build/sync最終再検証→レビュー/コミット。
+## 今回の確定仕様
 
-定期実行/heartbeat/自動再開は使わない。作業はこのチャットで継続。ブラウザ操作はChrome。
+- メインは既存100秒・全1000語。
+- ステージは固定50語×20面。練習は100秒、開始前に1形式を選択、その面の語彙・誤答候補のみ。
+- 解放済み面の進級テストは練習前でも挑戦可能。4形式を各1問ずつシャッフル、100秒完了時にS（10000点）以上で次面解放。再合格を重複加算しない。
+- エンドレスは解放済み全ステージ、漢字組立／ひらがなを固定選択、1問5秒、全体時間制限なし、最初の誤答・時間切れで終了。
+- エンドレスには確変抽選・スペシャル・得点・カットインなし。50／100／150／200／250正解で赤／青／銀／金／虹に演出を強化し、虹を維持。
+- エンドレス記録は形式別・開始時レベル別の連続正解数。レベルは合格済み面数。Lv.0は50語、Lv.2は150語、Lv.19・20は1000語。
+- フッターでメイン・ステージ・エンドレス・成績を切り替える。ゲーム前の専用中華BGM・操作SEを追加する。
 
-## 最終統合
+## 今回の実装・検査状況
 
-1000canonical / 1007senses / 1002音源へ統合完了。Kokoro v1.1-zh zf_001で声調指定の機械音声を生成。得děi/个gèの誤軽声化、無声子音のトリムを修正済み。購入原音は合成に未使用。最終音源9.94MB、全デコード0エラー。多音字はhanzi|pinyinで別音源。
+progression_core担当：`engine.js`、`records.js`、`stages.js`、固定`data/stage-manifest.js`、`tests/progression.test.mjs`を実装。ゲーム開始APIにactivity・stageId・levelを追加。エンドレスの表示用visualRoundと実際のroundを分離。記録v3は旧v2を移行し、合格・最高記録・累計を履歴と独立保存する。
 
-root: WebAudioでプリレンダー優先再生、語義別のピンインを出題/押下/復習/語彙帳/練習へ渡す。announcing中は時計/回答/再再生を止める。録音競合2件修正、旧player/お手本の録音混入を防止。かな正解は同じ読みの複数訳だけ許容。52テストPASS、独立レビュー90/100 AA。
+ドメイン追加検査では全4000形式問題生成、面外候補拒否、試験形式シャッフル、5秒境界、50問ごとの段階、最初のミス終了、進級境界、v2移行を確認。全自動テスト70/70成功（並行追加された音声検査を含む）。ログ：`artifacts/domain-full-check.log`。
 
-Xcode clean build成功、iPhone18 Proシミュレーターで起動と画面確認。ネイティブのステータスバー非表示、safe-areaはCSS env()をライブ参照。Core/Storage/Platform/TTS/Recorderの境界を分離。
+root担当のChrome QAでは4形式混合、S解放と再読込、エンドレス正解/誤答/時間切れ、50/250/300連の演出、形式/レベル別保存を確認。上下59/34pxのsafe-area相当も検査。詳細はQA_CHINESE.md。iOSビルドと公開の実行ログはartifactsおよびGitHub Actionsで管理する。進行の詳細設計は`docs/PROGRESSION.md`。
 
-中国語専用Pages dopa-zhへの公開を準備。原資料と中間data/はGit/build対象外。発音採点API、実機マイク/全件実聴、App Store署名・申請は未実施。
+## 残る実機・審査事項
 
-中国語版のPages公開成功を確認。語彙manifestの追跡対象を修正し、配布用Git archiveから1000語/1002音源を読めることも確認。最終53テスト（得/个の声調回帰を追加）。
-
-## 画面テキスト整理
-
-ユーザー指定により、TIME STOP、カットインの説明、常駐ガイド、飾りの肩書き、モード補足、出題番号、結果日時/状態/応援文、録音の説明、音声方式表示、ヘルプ画面を削除。画面には出題データ、操作名、必要な数値を残し、ルール/運用情報はdocsで管理する。ARIAなどのアクセシビリティと機能上必要なHTML設定は保持。AGENTS.mdへ再追加禁止を記載。
-
-## 回答時間
-
-中国語版のみ、全4回答モードを通常7秒/RUSH5秒へ変更。元TOEIC版の設定は変更しない。説明文字は画面へ追加せずカウントダウン値に反映。タイムアウト境界、停止中の時計、100秒終了の既存テストを新設定へ更新。
+- iPhone実機の音声・マイク・振動・キーボード・PWA復帰。
+- 全単語の原書照合、全1002音源の人による最終実聴。
+- 発音採点APIは未接続。現在は録音・聴き比べのみ。
+- App Store向け署名・申請は未実施。
