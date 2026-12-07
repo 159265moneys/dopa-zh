@@ -14,6 +14,7 @@ parser.add_argument("files", nargs="+", type=Path)
 parser.add_argument("--seconds", type=float, default=90)
 parser.add_argument("--language", default=None)
 parser.add_argument("--output", type=Path, default=Path("音声解析/pilot"))
+parser.add_argument("--summary-only", action="store_true")
 args = parser.parse_args()
 args.output.mkdir(parents=True, exist_ok=True)
 model = "mlx-community/whisper-turbo"
@@ -39,6 +40,8 @@ for path in args.files:
     suffix = args.language or "auto"
     output = args.output / f"{path.stem}-{suffix}.json"
     output.write_text(json.dumps(result, ensure_ascii=False, indent=2))
-    print(json.dumps({"file": path.name, "language": result.get("language"),
-                      "elapsed_seconds": round(time.monotonic()-started, 1),
-                      "segments": [{"start": s["start"], "end": s["end"], "text": s["text"]} for s in result.get("segments", [])]}, ensure_ascii=False), flush=True)
+    summary = {"file": path.name, "language": result.get("language"),
+               "elapsed_seconds": round(time.monotonic()-started, 1), "segment_count": len(result.get("segments", []))}
+    if not args.summary_only:
+        summary["segments"] = [{"start": s["start"], "end": s["end"], "text": s["text"]} for s in result.get("segments", [])]
+    print(json.dumps(summary, ensure_ascii=False), flush=True)
