@@ -69,3 +69,98 @@ test('endless success tones step with visual tiers and clamp at rainbow',()=>{
   const normal=new ObservedAudio();normal.correct(1,null);const later=new ObservedAudio();later.correct(2,null);
   assert.notDeepEqual(normal.notes,later.notes);
 });
+
+class GainAutomation {
+  constructor(value=1){this.value=value;this.events=[];this.calls=[];}
+  record(type,value,time){this.events.push({type,value,time});this.calls.push({type,value,time});return this;}
+  setValueAtTime(value,time){return this.record('set',value,time);}
+  linearRampToValueAtTime(value,time){return this.record('linear',value,time);}
+  exponentialRampToValueAtTime(value,time){return this.record('exponential',value,time);}
+  setTargetAtTime(value,time,constant){this.calls.push({type:'target',value,time,constant});return this;}
+  cancelScheduledValues(time){this.events=this.events.filter(event=>event.time<time);this.calls.push({type:'cancel',time});return this;}
+  at(time){
+    let previous={value:this.value,time:0};
+    for(const event of [...this.events].sort((a,b)=>a.time-b.time)){
+      if(time<event.time)return event.type==='linear'?previous.value+(event.value-previous.value)*(time-previous.time)/(event.time-previous.time):previous.value;
+      previous=event;
+    }
+    return previous.value;
+  }
+}
+class GraphNode {
+  constructor(kind){this.kind=kind;this.outputs=[];this.gain=new GainAutomation();this.frequency=new GainAutomation();}
+  connect(node){assert.ok(node,'audio output must have a destination');this.outputs.push(node);return node;}
+  disconnect(){}
+  start(){}
+  stop(){}
+}
+class AudioGraph {
+  constructor(){this.currentTime=0;this.state='running';this.sampleRate=8000;this.destination={};this.created=[];}
+  node(kind){const node=new GraphNode(kind);this.created.push(node);return node;}
+  createGain(){return this.node('gain');}
+  createDynamicsCompressor(){const node=this.node('compressor');node.threshold={value:0};node.ratio={value:0};return node;}
+  createBufferSource(){return this.node('noise');}
+  createBiquadFilter(){return this.node('filter');}
+  createOscillator(){return this.node('tone');}
+  createBuffer(channels,length){return {getChannelData(){return new Float32Array(length);}};}
+  async resume(){}
+}
+async function createGraphAudio(t,beforeUnlock=()=>{}){
+  const previous=globalThis.AudioContext;globalThis.AudioContext=AudioGraph;
+  t.after(()=>{if(previous===undefined)delete globalThis.AudioContext;else globalThis.AudioContext=previous;});
+  const audio=new ArcadeAudio();beforeUnlock(audio);await audio.unlock();return audio;
+}
+const approximately=(actual,expected)=>assert.ok(Math.abs(actual-expected)<1e-8,`${actual} should equal ${expected}`);
+
+test('all percussive noise routes through a unity bus while melodic tones keep their original route',async t=>{
+  const audio=await createGraphAudio(t);audio.setEnergy(20,5);audio.start();
+  for(let i=0;i<20;i++){audio.ctx.currentTime=i*.1;audio.update();}
+  audio.wood();audio.gong();audio.shoot();
+  const noiseSources=audio.ctx.created.filter(node=>node.kind==='noise');
+  assert.ok(noiseSources.length>20);
+  for(const source of noiseSources){const filter=source.outputs[0],envelope=filter.outputs[0];assert.equal(filter.kind,'filter');assert.equal(envelope.outputs[0],audio.noiseGain);}
+  for(const osc of audio.ctx.created.filter(node=>node.kind==='tone'))assert.equal(osc.outputs[0].outputs[0],audio.master);
+  assert.equal(audio.noiseGain.outputs[0],audio.master);assert.equal(audio.noiseGain.gain.at(0),1);assert.equal(audio.noiseGain.gain.at(60),1);
+  const events=[...audio.noiseGain.gain.calls];audio.duck(false);assert.deepEqual(audio.noiseGain.gain.calls,events);
+});
+
+test('speech silences noise immediately, holds its tail for 200ms, then restores across 200ms',async t=>{
+  const audio=await createGraphAudio(t),gain=audio.noiseGain.gain;
+  audio.ctx.currentTime=1;audio.duck(true);assert.equal(gain.at(1),0);assert.equal(gain.at(20),0);assert.equal(audio.duckFactor,.12);
+  audio.ctx.currentTime=2;audio.duck(false);
+  assert.equal(gain.at(2),0);assert.equal(gain.at(2.199),0);approximately(gain.at(2.3),.5);approximately(gain.at(2.4),1);
+  assert.equal(audio.duckFactor,1);
+});
+
+test('duplicate end callbacks and numeric recording ducks cannot extend the noise release guard',async t=>{
+  const audio=await createGraphAudio(t),gain=audio.noiseGain.gain;
+  audio.duck(true);audio.ctx.currentTime=1;audio.duck(false);const release=[...gain.calls];
+  audio.ctx.currentTime=1.1;audio.duck(false);audio.duck(0);audio.duck(.5);
+  assert.deepEqual(gain.calls,release);assert.equal(gain.at(1.4),1);
+  audio.duck(true);const active=[...gain.calls];audio.duck(0);
+  assert.equal(audio.speechActive,true);assert.deepEqual(gain.calls,active);assert.equal(gain.at(10),0);
+});
+
+test('a new utterance cancels an older scheduled release including a ramp already in progress',async t=>{
+  const audio=await createGraphAudio(t),gain=audio.noiseGain.gain;
+  audio.duck(true);audio.ctx.currentTime=1;audio.duck(false);
+  audio.ctx.currentTime=1.3;approximately(gain.at(1.3),.5);audio.duck(true);
+  assert.equal(gain.at(1.3),0);assert.equal(gain.at(100),0);
+  audio.ctx.currentTime=2;audio.duck(false);
+  assert.equal(gain.at(2.19),0);approximately(gain.at(2.3),.5);assert.equal(gain.at(2.41),1);
+});
+
+test('audio activation initializes the noise bus from the current speech latch',async t=>{
+  const audio=await createGraphAudio(t,a=>a.duck(true));
+  assert.equal(audio.noiseGain.gain.at(0),0);assert.equal(audio.master.gain.value,.46*.12);
+  audio.duck(false);assert.equal(audio.noiseGain.gain.at(.199),0);approximately(audio.noiseGain.gain.at(.3),.5);assert.equal(audio.noiseGain.gain.at(.4),1);
+});
+
+test('noise gating preserves score timing and master mute throughout speech and release',async t=>{
+  const audio=await createGraphAudio(t);audio.start('home');audio.update();const beat=audio.beat,next=audio.nextBeat;
+  audio.duck(true);assert.equal(audio.beat,beat);assert.equal(audio.nextBeat,next);assert.equal(audio.playing,true);
+  audio.setMuted(true);audio.ctx.currentTime=1;audio.duck(false);
+  assert.equal(audio.noiseGain.gain.at(2),1);assert.equal(audio.master.gain.calls.at(-1).value,0);
+  audio.duck(0);audio.setMuted(false);assert.equal(audio.master.gain.calls.at(-1).value,0);
+  audio.ctx.currentTime=2;audio.update();assert.ok(audio.beat>beat);
+});

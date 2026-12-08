@@ -17,3 +17,8 @@ The 15 ms fade occurs in each reviewed quiet gap, followed by 40 ms of silence.
 Pre-fade decoded samples are retained at PCM24 precision. No new voice is cloned.
 Old MP3 URLs are retained for already-open clients during deployment; the current
 catalogue selects the cleaned replacements. Per-file metadata is in speech-manifest.js.
+
+2026-12-08 release-v3: the active 1002-word catalogue now uses PCM24 WAV
+with individually measured terminal-release envelopes, 25 ms fades and 40 ms
+post-silence. Main waveform prefixes and all lexical/phoneme plans are retained.
+Earlier MP3/WAV URLs remain for compatibility and audit history.

@@ -27,7 +27,7 @@ test('every pronunciation has an explicit tail audit and unchanged files retain 
     assert.ok(Number.isFinite(edit.originalDuration)&&edit.originalDuration>0,key);
     assert.ok(isHash(edit.originalSha256),`Missing original hash: ${key}`);
     assert.match(edit.originalSrc,/^\.\/assets\/speech\/[a-f0-9]+\.mp3$/,key);
-    if(!edit.applied) {
+    if(!edit.applied&&!sound.fricationCleanup?.applied&&!sound.terminalRelease?.applied) {
       assert.equal(sound.src,edit.originalSrc,`Unchanged pronunciation moved: ${key}`);
       assert.ok(Math.abs(sound.duration-edit.originalDuration)<=.001,`Unchanged duration: ${key}`);
       assert.equal(edit.fadeStart,null,key);assert.equal(edit.trimEnd,null,key);
@@ -36,19 +36,21 @@ test('every pronunciation has an explicit tail audit and unchanged files retain 
   }
 });
 
-test('tail edits preserve a positive main section, fade within the original audio and add only documented silence',()=>{
+test('historical tail edits preserve their pre-fade samples and documented output even after later cleanup',()=>{
   let changed=0;
   for(const [key,sound] of Object.entries(SPEECH_MANIFEST)) {
     const edit=sound.tailCleanup;if(!edit?.applied)continue;changed++;
-    assert.ok(sound.src.endsWith('.wav'),`Cleaned audio must use lossless PCM: ${key}`);
-    assert.notEqual(sound.src,edit.originalSrc,key);
+    if(sound.terminalRelease?.applied)assert.ok(edit.resultSrc&&Number.isFinite(edit.resultDuration),`Missing historical tail result: ${key}`);
+    const resultSrc=edit.resultSrc||sound.src,resultDuration=edit.resultDuration??sound.duration;
+    assert.ok(resultSrc.endsWith('.wav'),`Cleaned audio must use lossless PCM: ${key}`);
+    assert.notEqual(resultSrc,edit.originalSrc,key);
     assert.ok(Number.isFinite(edit.fadeStart)&&edit.fadeStart>0,key);
     assert.ok(Number.isFinite(edit.trimEnd)&&edit.trimEnd>edit.fadeStart,key);
     assert.ok(edit.trimEnd<edit.originalDuration,`Trim exceeds original duration: ${key}`);
     assert.ok(Math.abs(edit.trimEnd-edit.fadeStart-.015)<=2/24000,`Unexpected fade length: ${key}`);
     assert.equal(edit.paddingSeconds,.04,key);
-    assert.ok(Math.abs(sound.duration-(edit.trimEnd+edit.paddingSeconds))<=.001,`Output duration/padding mismatch: ${key}`);
-    const bytes=fs.readFileSync(audioPath(sound.src));let data,bits;
+    assert.ok(Math.abs(resultDuration-(edit.trimEnd+edit.paddingSeconds))<=.001,`Output duration/padding mismatch: ${key}`);
+    const bytes=fs.readFileSync(audioPath(resultSrc));let data,bits;
     for(let offset=12;offset+8<=bytes.length;){const size=bytes.readUInt32LE(offset+4),id=bytes.toString('ascii',offset,offset+4);if(id==='fmt ')bits=bytes.readUInt16LE(offset+8+14);if(id==='data')data=bytes.subarray(offset+8,offset+8+size);offset+=8+size+(size%2);}
     assert.equal(bits,24,`Expected PCM24 after cleanup: ${key}`);
     assert.ok(data,`Missing PCM samples: ${key}`);

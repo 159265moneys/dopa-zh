@@ -23,6 +23,7 @@ export class ArcadeAudio {
   constructor() {
     this.muted=false;this.nodes=new Set();this.level=0;this.playing=false;this.beat=0;
     this.duckFactor=1;this.baseVolume=.46;this.theme='chinese-retro';this.scene='combat';this.lastUiTime=-Infinity;
+    this.speechActive=false;this.noiseReleaseStarted=null;
   }
   async unlock() {
     if(!this.ctx) {
@@ -32,6 +33,7 @@ export class ArcadeAudio {
       const compressor=this.ctx.createDynamicsCompressor();
       compressor.threshold.value=-15;compressor.ratio.value=5;
       this.master.connect(compressor);compressor.connect(this.ctx.destination);
+      this.noiseGain=this.ctx.createGain();this.noiseGain.connect(this.master);this.applyNoiseGate();
       this.noiseBuffer=this.ctx.createBuffer(1,Math.ceil(this.ctx.sampleRate*.35),this.ctx.sampleRate);
       const data=this.noiseBuffer.getChannelData(0);
       for(let i=0;i<data.length;i++)data[i]=Math.random()*2-1;
@@ -48,8 +50,27 @@ export class ArcadeAudio {
   setMuted(value) {this.muted=Boolean(value);this.applyGain();}
   // true: speech is foregrounded. A numeric 0 also provides full silence for recording.
   duck(value) {
+    if(value===true) {
+      this.speechActive=true;this.noiseReleaseStarted=null;this.applyNoiseGate();
+    } else if(value===false&&this.speechActive) {
+      this.speechActive=false;this.noiseReleaseStarted=this.ctx?.currentTime??0;this.applyNoiseGate();
+    }
     this.duckFactor=typeof value==='number'?Math.max(0,Math.min(1,value)):value?.12:1;
     this.applyGain();
+  }
+  applyNoiseGate() {
+    if(!this.noiseGain||!this.ctx)return;
+    const gain=this.noiseGain.gain,now=this.ctx.currentTime;
+    gain.cancelScheduledValues(now);
+    if(this.speechActive){gain.setValueAtTime(0,now);return;}
+    if(this.noiseReleaseStarted===null){gain.setValueAtTime(1,now);return;}
+    // Keep percussive frication away from the word's tail; melodic voices keep
+    // their normal master duck and the score's clock continues uninterrupted.
+    const holdUntil=this.noiseReleaseStarted+.2,restoreAt=holdUntil+.2;
+    if(now>=restoreAt){gain.setValueAtTime(1,now);return;}
+    gain.setValueAtTime(Math.max(0,(now-holdUntil)/.2),now);
+    if(now<holdUntil)gain.setValueAtTime(0,holdUntil);
+    gain.linearRampToValueAtTime(1,restoreAt);
   }
   tone(freq,duration=.12,type='square',volume=.07,when=0,endFreq=null) {
     if(!this.ctx||this.ctx.state!=='running')return;
@@ -66,7 +87,7 @@ export class ArcadeAudio {
     const t=this.ctx.currentTime+Math.max(0,when),source=this.ctx.createBufferSource(),filter=this.ctx.createBiquadFilter(),gain=this.ctx.createGain();
     source.buffer=this.noiseBuffer;filter.type='highpass';filter.frequency.value=frequency;
     gain.gain.setValueAtTime(Math.max(.0001,volume),t);gain.gain.exponentialRampToValueAtTime(.0001,t+duration);
-    source.connect(filter);filter.connect(gain);gain.connect(this.master);source.start(t);source.stop(t+duration);
+    source.connect(filter);filter.connect(gain);gain.connect(this.noiseGain);source.start(t);source.stop(t+duration);
     this.nodes.add(source);source.onended=()=>{this.nodes.delete(source);source.disconnect();filter.disconnect();gain.disconnect();};
   }
   pluck(freq,volume=.055,when=0,length=.24) {

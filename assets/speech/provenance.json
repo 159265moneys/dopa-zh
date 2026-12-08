@@ -18,15 +18,15 @@
   "generation": "Local text/phoneme synthesis; no purchased audio or user recording used as input or cloned.",
   "pronunciationControl": "Explicit curated pinyin; lexical tones preserved; only connected third-tone, yi, and bu sandhi applied.",
   "format": {
-    "codec": "MP3 or PCM24 WAV",
+    "codec": "PCM24 WAV (active catalogue)",
     "sampleRate": 24000,
     "channels": 1,
-    "bitrate": "MP3: 64000; WAV: 576000"
+    "bitrate": 576000
   },
   "files": 1002,
-  "audioBytes": 16678200,
-  "minDuration": 0.6225,
-  "maxDuration": 2.25,
+  "audioBytes": 64116870,
+  "minDuration": 0.62375,
+  "maxDuration": 1.625,
   "validation": {
     "decodedAllFiles": true,
     "manifestCoverageComplete": true,
@@ -48,5 +48,27 @@
     },
     "allFilesHumanListeningReviewed": false,
     "legacyCompatibilityFiles": 156
+  },
+  "terminalFricationCleanup": {
+    "revision": "terminal-frication-v2",
+    "date": "2026-12-08",
+    "inspected": 1002,
+    "additionalFiles": 2,
+    "method": "Individually reviewed cosine fades after voiced/nasal content. Main waveform preserved at PCM24 precision.",
+    "speechNoiseMixGuardMs": 200
+  },
+  "wordReleaseShaping": {
+    "revision": "word-release-v3",
+    "date": "2026-12-08",
+    "inspected": 1002,
+    "processed": 1002,
+    "manualExceptions": [
+      "大|dà",
+      "给|gěi"
+    ],
+    "fadeMs": 25,
+    "postSilenceMs": 40,
+    "method": "Per-word protected primary speech boundary from amplitude/periodicity, cross-checked by SileroVAD 6.3; PCM24 prefix retained. Two SHA-bound late-artifact exceptions.",
+    "validationScope": "Terminal release editing, not a global pronunciation certificate."
   }
 }
