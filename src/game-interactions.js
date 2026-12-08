@@ -3,7 +3,7 @@
 // need native focus/IME, and nested lists must retain their normal scrolling.
 export function installGameInteractionGuards(doc) {
   const listeners=[];
-  const on=(type,handler,options=true)=>{
+  const on=(type,handler,options={capture:true})=>{
     doc.addEventListener(type,handler,options);
     listeners.push(()=>doc.removeEventListener(type,handler,options));
   };

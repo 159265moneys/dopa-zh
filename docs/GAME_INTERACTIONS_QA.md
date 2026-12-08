@@ -17,7 +17,7 @@ Web ページのイベント・CSS と、同梱 iOS コンテナで制御でき�
 
 ## 検証
 
-- `npm test`：全 190 件成功。`npm run ios:sync` 成功。iOS Simulator 向け `xcodebuild` は `CODE_SIGNING_ALLOWED=NO` で成功。
+- `npm test`：全 190 件成功。CI と同じ Node 22 でも全 190 件成功。イベントの capture 指定は解除まで明示オブジェクトを使用し、Node 22 と 26 の互換性を確認。`npm run ios:sync` 成功。iOS Simulator 向け `xcodebuild` は `CODE_SIGNING_ALLOWED=NO` で成功。
 - `tests/game-interactions.test.mjs`：9 件。通常の連続タップ、スクロール、入力・IME のイベントは維持し、複数指操作は最後の指までキャンセル。解除後の入力復帰、キーボード編集とポインター選択の区別、解除処理も確認。
 - Chrome 実画面：タイトル文字のダブルクリック・長押し・右クリック後に文字選択なし。Cmd+= 後も表示幅 1512 / viewport scale 1 を維持。
 - 単語帳：妈妈を検索し、Cmd+A → Backspace → ni で入力の置換と検索結果を確認。一覧 scrollTop が 0 → 689 に変化することを確認。
