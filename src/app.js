@@ -11,6 +11,7 @@ import {MandarinSpeech} from './speech.js';
 import {LocalRecorder} from './recorder.js';
 import {createPinyinApp} from './pinyin-app.js';
 import {installGameInteractionGuards} from './game-interactions.js';
+import {installGameViewport} from './game-viewport.js';
 
 installGameInteractionGuards(document);
 const $ = id => document.getElementById(id);
@@ -21,7 +22,6 @@ const speech=new MandarinSpeech(active=>{audio.duck?.(active);cabinet.classList.
 const recorder=new LocalRecorder(recorderChanged);
 let practiceWord=null,recordStarted=0,visibleWords=50,toastTimer=null,runVersion=0,speechRequest=0;
 let pinyinApp=null,pinyinActive=false;
-let viewportRestHeight=innerHeight;
 const cast=CAST_IDS;
 document.querySelectorAll('.home-cast .character').forEach(el=>sprites.mount(el,cast.find(name=>el.classList.contains(`cast-${name}`))));
 let lastCutinVariant=-1;
@@ -42,22 +42,10 @@ const visualRound=()=>game.visualRound??game.round;
 best=selectModeProfile(profile,selectedMode).best;
 const fmt = n => n.toLocaleString('en-US');
 const sprite = name => `./assets/sprites/${name}.png`;
-function resize() {
-  const width=window.visualViewport?.width||innerWidth, height=window.visualViewport?.height||innerHeight;
-  const textFocused=['kana-answer','vocabulary-search','py-search'].includes(document.activeElement?.id);
-  if(!textFocused)viewportRestHeight=height;
-  const typing=textFocused&&height<Math.max(innerHeight,viewportRestHeight)*.8;
-  const scale=typing?width/393:Math.min(width/393,height/852);
-  const boardHeight=typing?height/scale:852;
-  cabinet.classList.toggle('keyboard-open',typing);cabinet.style.height=`${boardHeight}px`;cabinet.style.marginTop=`${-boardHeight/2}px`;cabinet.style.top=`${height/2+(window.visualViewport?.offsetTop||0)}px`;
-  cabinet.style.setProperty('--scene-scale',scale);
-  // Keep env() live: WKWebView may publish safe-area insets after initial script execution.
-  const safeFixture=['localhost','127.0.0.1'].includes(location.hostname)&&new URLSearchParams(location.search).has('qa-safe-area');
-  cabinet.style.setProperty('--safe-top',safeFixture?'59px':`calc(env(safe-area-inset-top, 0px) / ${scale})`);
-  cabinet.style.setProperty('--safe-bottom',safeFixture?'34px':`calc(env(safe-area-inset-bottom, 0px) / ${scale})`);
-  if(running && game.question) protectQuestionText();
-}
-resize();window.addEventListener('resize',resize);window.visualViewport?.addEventListener('resize',resize);
+const gameViewport=installGameViewport({cabinet,
+  safeAreaFixture:['localhost','127.0.0.1'].includes(location.hostname)&&new URLSearchParams(location.search).has('qa-safe-area'),
+  onChange:()=>{if(running&&game.question)protectQuestionText();}});
+function resize(){gameViewport.sync();}
 
 function applyPreferences() {
   audio.setMuted(!preferences.sound);fx.reduced=!preferences.effects;
@@ -465,7 +453,6 @@ $('tile-back').addEventListener('click',()=>{if(game.phase!=='answering')return;
 $('tile-clear').addEventListener('click',()=>{if(game.phase!=='answering')return;$('assembled-answer').textContent='';$('assembled-answer').classList.remove('revealed-answer');$('assemble-submit').disabled=true;});
 $('assemble-submit').addEventListener('click',()=>select($('assembled-answer').textContent,$('assemble-submit')));
 $('kana-answer').addEventListener('input',()=>{$('kana-submit').disabled=!$('kana-answer').value.trim();});
-$('kana-answer').addEventListener('focus',resize);$('kana-answer').addEventListener('blur',()=>requestAnimationFrame(resize));
 $('kana-panel').addEventListener('submit',event=>{event.preventDefault();if($('kana-answer').value.trim())select($('kana-answer').value,$('kana-submit'));});
 speech.init();
 $('pause').addEventListener('click',pause);$('resume').addEventListener('click',resume);
@@ -527,4 +514,18 @@ if(['localhost','127.0.0.1'].includes(location.hostname)&&new URLSearchParams(lo
     force:({round=0,combo=0,special=null,remaining=100}={})=>{task=null;$('cutin').hidden=true;$('feedback').hidden=true;running=true;game.round=round;game.combo=combo;game.remaining=remaining;game.roundHits=[];cabinet.classList.remove('cold','cinematic');nextQuestion();task=null;$('cutin').hidden=true;cabinet.classList.remove('cinematic');game.special=special;game.phase='answering';speech.stop();document.querySelectorAll('.choice,.hanzi-tile').forEach(button=>button.disabled=false);$('kana-answer').disabled=false;lastFrame=performance.now();renderHud();renderTime();audio.setEnergy(combo,round);fx.energy=round*.3+combo*.05;},
     cutin:(tier='rainbow',variant=null)=>{game.special=tier;cutin(tier,1800,()=>game.openQuestion(),tier,false,variant);},
   };
+  if(new URLSearchParams(location.search).has('keyboard-qa')) {
+    const trigger=document.createElement('button');trigger.textContent='QA ひらがな';
+    trigger.style.cssText='position:fixed;right:8px;bottom:8px;z-index:1000;padding:10px;background:#fff;color:#111;border:2px solid #111';
+    trigger.addEventListener('click',async()=>{
+      if(pinyinActive)switchEdition();
+      await start({mode:'kana'});window.__qa.force({remaining:600});
+      game.questionLeft=600;game.questionLimit=600;renderTime();trigger.remove();
+      const pan=document.createElement('button');pan.textContent='QA ページ移動';
+      pan.style.cssText='position:fixed;right:8px;top:8px;z-index:1000;padding:6px;background:#fff;color:#111';
+      pan.addEventListener('click',()=>{document.documentElement.style.height='1400px';document.body.style.height='1400px';window.scrollTo(0,420);pan.remove();});
+      document.body.append(pan);
+    });
+    document.body.append(trigger);
+  }
 }
