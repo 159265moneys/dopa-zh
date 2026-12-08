@@ -13,7 +13,7 @@ test('pinyin profile and settings neither import nor overwrite Chinese/TOEIC sco
   assert.deepEqual(loadPinyinProfile(store),emptyPinyinProfile());assert.equal(savePinyinProfile(store,emptyPinyinProfile()),true);
   assert.equal(savePinyinSettings(store,{questionSeconds:12,choiceSeconds:6,sound:false}),true);
   assert.equal(store.getItem('zh-rush-profile-v3'),'original');assert.equal(store.getItem('zh-rush-settings'),'original-settings');
-  assert.ok(store.getItem(PINYIN_PROFILE_KEY));assert.ok(store.getItem(PINYIN_SETTINGS_KEY));assert.deepEqual(loadPinyinSettings(store),{questionSeconds:12,choiceSeconds:6,sound:false});
+  assert.ok(store.getItem(PINYIN_PROFILE_KEY));assert.ok(store.getItem(PINYIN_SETTINGS_KEY));assert.deepEqual(loadPinyinSettings(store),{questionSeconds:12,choiceSeconds:6,sound:false,readingHints:true});
 });
 test('stage one starts unlocked; only the full current test opens the next stage',()=>{
   let profile=emptyPinyinProfile();assert.deepEqual(getPinyinProgress(profile),{clearedCount:0,unlockedCount:1,clearedStages:[]});
@@ -70,5 +70,5 @@ test('profile round-trip preserves learning and corrupted or denied storage fall
   savePinyinProfile(store,profile);assert.deepEqual(loadPinyinProfile(store),profile);
   store.setItem(PINYIN_PROFILE_KEY,'{bad');assert.deepEqual(loadPinyinProfile(store),emptyPinyinProfile());assert.deepEqual(loadPinyinProfile(null),emptyPinyinProfile());
   assert.equal(savePinyinProfile({setItem(){throw Error('quota');}},profile),false);
-  store.setItem(PINYIN_SETTINGS_KEY,JSON.stringify({questionSeconds:-1,choiceSeconds:Infinity,sound:'yes'}));assert.deepEqual(loadPinyinSettings(store),{questionSeconds:10,choiceSeconds:5,sound:true});
+  store.setItem(PINYIN_SETTINGS_KEY,JSON.stringify({questionSeconds:-1,choiceSeconds:Infinity,sound:'yes'}));assert.deepEqual(loadPinyinSettings(store),{questionSeconds:10,choiceSeconds:5,sound:true,readingHints:true});
 });

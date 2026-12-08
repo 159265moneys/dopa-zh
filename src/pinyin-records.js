@@ -7,7 +7,7 @@
 export const PINYIN_PROFILE_KEY='zh-pinyin-profile-v1';
 export const PINYIN_SETTINGS_KEY='zh-pinyin-settings-v1';
 export const PINYIN_PROFILE_VERSION=1;
-export const PINYIN_DEFAULT_SETTINGS=Object.freeze({questionSeconds:10,choiceSeconds:5,sound:true});
+export const PINYIN_DEFAULT_SETTINGS=Object.freeze({questionSeconds:10,choiceSeconds:5,sound:true,readingHints:true});
 const DIRECTIONS=['reading','listening','sound'];
 const copy=value=>JSON.parse(JSON.stringify(value));
 const safeId=value=>typeof value==='string'&&value.length>0&&value.length<200&&!['__proto__','prototype','constructor'].includes(value);
@@ -100,6 +100,6 @@ export function loadPinyinProfile(storage) {
 }
 export function savePinyinProfile(storage,profile){try{storage.setItem(PINYIN_PROFILE_KEY,JSON.stringify(profile));return true;}catch{return false;}}
 export function loadPinyinSettings(storage) {
-  try{const value=JSON.parse(storage.getItem(PINYIN_SETTINGS_KEY)||'null');return {questionSeconds:Number.isFinite(value?.questionSeconds)&&value.questionSeconds>=1&&value.questionSeconds<=120?value.questionSeconds:10,choiceSeconds:Number.isFinite(value?.choiceSeconds)&&value.choiceSeconds>=1&&value.choiceSeconds<=120?value.choiceSeconds:5,sound:typeof value?.sound==='boolean'?value.sound:true};}catch{return {...PINYIN_DEFAULT_SETTINGS};}
+  try{const value=JSON.parse(storage.getItem(PINYIN_SETTINGS_KEY)||'null');return {questionSeconds:Number.isFinite(value?.questionSeconds)&&value.questionSeconds>=1&&value.questionSeconds<=120?value.questionSeconds:10,choiceSeconds:Number.isFinite(value?.choiceSeconds)&&value.choiceSeconds>=1&&value.choiceSeconds<=120?value.choiceSeconds:5,sound:typeof value?.sound==='boolean'?value.sound:true,readingHints:typeof value?.readingHints==='boolean'?value.readingHints:true};}catch{return {...PINYIN_DEFAULT_SETTINGS};}
 }
 export function savePinyinSettings(storage,settings){try{storage.setItem(PINYIN_SETTINGS_KEY,JSON.stringify(settings));return true;}catch{return false;}}
