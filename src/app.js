@@ -9,6 +9,7 @@ import {SpriteAnimator,CAST_META,CAST_IDS,chooseCharacter} from './sprites.js';
 import {platform} from './platform.js';
 import {MandarinSpeech} from './speech.js';
 import {LocalRecorder} from './recorder.js';
+import {createPinyinApp} from './pinyin-app.js';
 
 const $ = id => document.getElementById(id);
 const cabinet=$('cabinet'), audio=new ArcadeAudio(), fx=new Effects($('fx'));
@@ -17,6 +18,7 @@ const game=new Game(VOCABULARY);
 const speech=new MandarinSpeech(active=>{audio.duck?.(active);cabinet.classList.toggle('speaking',active);},{getAudioContext:()=>audio.ctx});
 const recorder=new LocalRecorder(recorderChanged);
 let practiceWord=null,recordStarted=0,visibleWords=50,toastTimer=null,runVersion=0,speechRequest=0;
+let pinyinApp=null,pinyinActive=false;
 let viewportRestHeight=innerHeight;
 const cast=CAST_IDS;
 document.querySelectorAll('.home-cast .character').forEach(el=>sprites.mount(el,cast.find(name=>el.classList.contains(`cast-${name}`))));
@@ -40,7 +42,7 @@ const fmt = n => n.toLocaleString('en-US');
 const sprite = name => `./assets/sprites/${name}.png`;
 function resize() {
   const width=window.visualViewport?.width||innerWidth, height=window.visualViewport?.height||innerHeight;
-  const textFocused=['kana-answer','vocabulary-search'].includes(document.activeElement?.id);
+  const textFocused=['kana-answer','vocabulary-search','py-search'].includes(document.activeElement?.id);
   if(!textFocused)viewportRestHeight=height;
   const typing=textFocused&&height<Math.max(innerHeight,viewportRestHeight)*.8;
   const scale=typing?width/393:Math.min(width/393,height/852);
@@ -48,8 +50,9 @@ function resize() {
   cabinet.classList.toggle('keyboard-open',typing);cabinet.style.height=`${boardHeight}px`;cabinet.style.marginTop=`${-boardHeight/2}px`;cabinet.style.top=`${height/2+(window.visualViewport?.offsetTop||0)}px`;
   cabinet.style.setProperty('--scene-scale',scale);
   // Keep env() live: WKWebView may publish safe-area insets after initial script execution.
-  cabinet.style.setProperty('--safe-top',`calc(env(safe-area-inset-top, 0px) / ${scale})`);
-  cabinet.style.setProperty('--safe-bottom',`calc(env(safe-area-inset-bottom, 0px) / ${scale})`);
+  const safeFixture=['localhost','127.0.0.1'].includes(location.hostname)&&new URLSearchParams(location.search).has('qa-safe-area');
+  cabinet.style.setProperty('--safe-top',safeFixture?'59px':`calc(env(safe-area-inset-top, 0px) / ${scale})`);
+  cabinet.style.setProperty('--safe-bottom',safeFixture?'34px':`calc(env(safe-area-inset-bottom, 0px) / ${scale})`);
   if(running && game.question) protectQuestionText();
 }
 resize();window.addEventListener('resize',resize);window.visualViewport?.addEventListener('resize',resize);
@@ -72,6 +75,7 @@ function modeProfile(mode=selectedMode) {return selectModeProfile(profile,mode);
 function updateBest() {best=modeProfile().best;$('home-best').textContent=fmt(best);$('last-result').disabled=!modeProfile().history.length;}
 updateBest();
 function menuMusic() {
+  if(pinyinActive)return;
   if(running||document.hidden||['requesting','recording','processing'].includes(recorder.state))return;
   const view=cabinet.dataset.screen;
   if(['home','stages','endless','records','results','vocabulary'].includes(view))audio.start(view==='stages'?'stage':view==='endless'?'endless':'home');
@@ -445,6 +449,7 @@ document.querySelectorAll('[data-endless-mode]').forEach(button=>button.addEvent
 document.querySelectorAll('#mode-picker [data-mode]').forEach(button=>button.addEventListener('click',()=>chooseMode(button.dataset.mode)));
 chooseMode(selectedMode);
 document.addEventListener('pointerdown',event=>{
+  if(pinyinActive)return;
   if(!running){audio.unlock().then(()=>{menuMusic();if(event.target.closest('button')&&!running&&!document.hidden&&cabinet.dataset.screen!=='practice'&&!['requesting','recording','processing'].includes(recorder.state))audio.ui('select');});}
 },{capture:true});
 $('vocabulary-open').addEventListener('click',showVocabulary);$('vocabulary-home').addEventListener('click',goHome);
@@ -471,10 +476,11 @@ $('restart').addEventListener('click',()=>{const previous={...lastRun};finish({c
 document.querySelectorAll('.settings-open').forEach(b=>b.addEventListener('click',()=>openModal('settings-panel')));
 document.querySelectorAll('.close-modal').forEach(b=>b.addEventListener('click',closeModals));
 for(const [id,key] of [['sound','sound'],['setting-sound','sound'],['setting-voice','voice'],['setting-effects','effects'],['setting-haptics','haptics']]) $(id).addEventListener('click',()=>{preferences[key]=!preferences[key];applyPreferences();if(key==='sound'&&preferences.sound)audio.unlock().then(menuMusic);if(key==='voice'&&!preferences.voice)speech.stop();});
-document.addEventListener('visibilitychange',()=>{if(document.hidden){speech.stop();recorder.cancel();$('practice-audio').pause();pause();audio.stop();}else menuMusic();});
-window.addEventListener('pagehide',()=>{speech.stop();recorder.cancel();$('practice-audio').pause();pause();audio.stop();});
+document.addEventListener('visibilitychange',()=>{if(pinyinActive){if(document.hidden)pinyinApp.background();else pinyinApp.foreground();return;}if(document.hidden){speech.stop();recorder.cancel();$('practice-audio').pause();pause();audio.stop();}else menuMusic();});
+window.addEventListener('pagehide',()=>{if(pinyinActive){pinyinApp.background();return;}speech.stop();recorder.cancel();$('practice-audio').pause();pause();audio.stop();});
 document.addEventListener('keydown',e=>{
   if(e.isComposing)return;
+  if(pinyinActive){if(e.key==='Escape'){e.preventDefault();pinyinApp.escape();}return;}
   if(e.key==='Escape') {if(game.phase==='paused')resume();else if(running)pause();else closeModals();}
   if(/^[1-4]$/.test(e.key)&&game.phase==='answering'&&['zh-ja','ja-zh'].includes(game.mode)&&!['INPUT','TEXTAREA'].includes(document.activeElement?.tagName))$('choices').children[Number(e.key)-1]?.click();
   if(e.key==='Tab') {
@@ -486,6 +492,7 @@ document.addEventListener('keydown',e=>{
 });
 function frame(now) {
   const dt=Math.max(0,(now-lastFrame)/1000);lastFrame=now;
+  pinyinApp?.update(dt);
   if(game.phase!=='paused') {
     if(task) {task.left-=dt;if(task.left<=0){const fn=task.fn;task=null;fn();}}
     else if(game.phase==='answering'){const result=game.tick(dt);if(result)handleTick(result);}
@@ -493,7 +500,22 @@ function frame(now) {
   }
   if(running)renderTime();if(recorder.state==='recording')$('practice-duration').textContent=Math.min(8,(performance.now()-recordStarted)/1000).toFixed(1);audio.update();requestAnimationFrame(frame);
 }
+function switchEdition() {
+  if(running)return;
+  if(pinyinActive){pinyinApp.close();pinyinActive=false;applyPreferences();goHome();}
+  else {
+    clearScene();audio.stop();pinyinActive=true;
+    for(const name of ['home','stages','endless','play','results','records','vocabulary','practice'])$(name).hidden=true;
+    $('main-nav').hidden=true;cabinet.dataset.screen='pinyin';fx.protected=[];
+    pinyinApp.open();
+  }
+  $('edition-switch').setAttribute('aria-checked',String(pinyinActive));
+  try{localStorage.setItem('zh-rush-edition',pinyinActive?'pinyin':'words');}catch{}
+}
+pinyinApp=createPinyinApp({cabinet,audio,fx,sprites,platform,onExit:switchEdition});
+$('edition-switch').addEventListener('click',switchEdition);
 screen('home');
+try{if(localStorage.getItem('zh-rush-edition')==='pinyin')switchEdition();}catch{}
 requestAnimationFrame(frame);
 if(!platform.isNative && 'serviceWorker' in navigator && location.hostname!=='localhost' && location.hostname!=='127.0.0.1') navigator.serviceWorker.register('./sw.js').catch(()=>{});
 // Explicit development harness, never included as a normal production control.

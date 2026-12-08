@@ -1,0 +1,5410 @@
+{
+  "inventory": {
+    "id": "inventory",
+    "url": "https://raw.githubusercontent.com/sitaoo/hanzi-pinyin/30bf961f71bc9abb53c1dbf2fa5453dfa873ce37/20870-words.csv",
+    "commit": "30bf961f71bc9abb53c1dbf2fa5453dfa873ce37",
+    "sha256": "aace3b4db97695394fafca270dfc3be40116f5497a05956c3b11022ef19689b4",
+    "originalCount": 410,
+    "originalInventory": [
+      "a",
+      "ai",
+      "an",
+      "ang",
+      "ao",
+      "ba",
+      "bai",
+      "ban",
+      "bang",
+      "bao",
+      "bei",
+      "ben",
+      "beng",
+      "bi",
+      "bian",
+      "biao",
+      "bie",
+      "bin",
+      "bing",
+      "bo",
+      "bu",
+      "ca",
+      "cai",
+      "can",
+      "cang",
+      "cao",
+      "ce",
+      "cen",
+      "ceng",
+      "cha",
+      "chai",
+      "chan",
+      "chang",
+      "chao",
+      "che",
+      "chen",
+      "cheng",
+      "chi",
+      "chong",
+      "chou",
+      "chu",
+      "chua",
+      "chuai",
+      "chuan",
+      "chuang",
+      "chui",
+      "chun",
+      "chuo",
+      "ci",
+      "cong",
+      "cou",
+      "cu",
+      "cuan",
+      "cui",
+      "cun",
+      "cuo",
+      "da",
+      "dai",
+      "dan",
+      "dang",
+      "dao",
+      "de",
+      "dei",
+      "den",
+      "deng",
+      "di",
+      "dia",
+      "dian",
+      "diao",
+      "die",
+      "ding",
+      "diu",
+      "dong",
+      "dou",
+      "du",
+      "duan",
+      "dui",
+      "dun",
+      "duo",
+      "e",
+      "ei",
+      "en",
+      "er",
+      "fa",
+      "fan",
+      "fang",
+      "fei",
+      "fen",
+      "feng",
+      "fiao",
+      "fo",
+      "fou",
+      "fu",
+      "ga",
+      "gai",
+      "gan",
+      "gang",
+      "gao",
+      "ge",
+      "gei",
+      "gen",
+      "geng",
+      "gong",
+      "gou",
+      "gu",
+      "gua",
+      "guai",
+      "guan",
+      "guang",
+      "gui",
+      "gun",
+      "guo",
+      "ha",
+      "hai",
+      "han",
+      "hang",
+      "hao",
+      "he",
+      "hei",
+      "hen",
+      "heng",
+      "hong",
+      "hou",
+      "hu",
+      "hua",
+      "huai",
+      "huan",
+      "huang",
+      "hui",
+      "hun",
+      "huo",
+      "ji",
+      "jia",
+      "jian",
+      "jiang",
+      "jiao",
+      "jie",
+      "jin",
+      "jing",
+      "jiong",
+      "jiu",
+      "ju",
+      "juan",
+      "jue",
+      "jun",
+      "ka",
+      "kai",
+      "kan",
+      "kang",
+      "kao",
+      "ke",
+      "kei",
+      "ken",
+      "keng",
+      "kong",
+      "kou",
+      "ku",
+      "kua",
+      "kuai",
+      "kuan",
+      "kuang",
+      "kui",
+      "kun",
+      "kuo",
+      "la",
+      "lai",
+      "lan",
+      "lang",
+      "lao",
+      "le",
+      "lei",
+      "leng",
+      "li",
+      "lia",
+      "lian",
+      "liang",
+      "liao",
+      "lie",
+      "lin",
+      "ling",
+      "liu",
+      "long",
+      "lou",
+      "lu",
+      "luan",
+      "lun",
+      "luo",
+      "lv",
+      "lve",
+      "ma",
+      "mai",
+      "man",
+      "mang",
+      "mao",
+      "me",
+      "mei",
+      "men",
+      "meng",
+      "mi",
+      "mian",
+      "miao",
+      "mie",
+      "min",
+      "ming",
+      "miu",
+      "mo",
+      "mou",
+      "mu",
+      "n",
+      "na",
+      "nai",
+      "nan",
+      "nang",
+      "nao",
+      "ne",
+      "nei",
+      "nen",
+      "neng",
+      "ni",
+      "nian",
+      "niang",
+      "niao",
+      "nie",
+      "nin",
+      "ning",
+      "niu",
+      "nong",
+      "nou",
+      "nu",
+      "nuan",
+      "nun",
+      "nuo",
+      "nv",
+      "nve",
+      "o",
+      "ou",
+      "pa",
+      "pai",
+      "pan",
+      "pang",
+      "pao",
+      "pei",
+      "pen",
+      "peng",
+      "pi",
+      "pian",
+      "piao",
+      "pie",
+      "pin",
+      "ping",
+      "po",
+      "pou",
+      "pu",
+      "qi",
+      "qia",
+      "qian",
+      "qiang",
+      "qiao",
+      "qie",
+      "qin",
+      "qing",
+      "qiong",
+      "qiu",
+      "qu",
+      "quan",
+      "que",
+      "qun",
+      "ran",
+      "rang",
+      "rao",
+      "re",
+      "ren",
+      "reng",
+      "ri",
+      "rong",
+      "rou",
+      "ru",
+      "ruan",
+      "rui",
+      "run",
+      "ruo",
+      "sa",
+      "sai",
+      "san",
+      "sang",
+      "sao",
+      "se",
+      "sen",
+      "seng",
+      "sha",
+      "shai",
+      "shan",
+      "shang",
+      "shao",
+      "she",
+      "shei",
+      "shen",
+      "sheng",
+      "shi",
+      "shou",
+      "shu",
+      "shua",
+      "shuai",
+      "shuan",
+      "shuang",
+      "shui",
+      "shun",
+      "shuo",
+      "si",
+      "song",
+      "sou",
+      "su",
+      "suan",
+      "sui",
+      "sun",
+      "suo",
+      "ta",
+      "tai",
+      "tan",
+      "tang",
+      "tao",
+      "te",
+      "teng",
+      "ti",
+      "tian",
+      "tiao",
+      "tie",
+      "ting",
+      "tong",
+      "tou",
+      "tu",
+      "tuan",
+      "tui",
+      "tun",
+      "tuo",
+      "wa",
+      "wai",
+      "wan",
+      "wang",
+      "wei",
+      "wen",
+      "weng",
+      "wo",
+      "wu",
+      "xi",
+      "xia",
+      "xian",
+      "xiang",
+      "xiao",
+      "xie",
+      "xin",
+      "xing",
+      "xiong",
+      "xiu",
+      "xu",
+      "xuan",
+      "xue",
+      "xun",
+      "ya",
+      "yan",
+      "yang",
+      "yao",
+      "ye",
+      "yi",
+      "yin",
+      "ying",
+      "yo",
+      "yong",
+      "you",
+      "yu",
+      "yuan",
+      "yue",
+      "yun",
+      "za",
+      "zai",
+      "zan",
+      "zang",
+      "zao",
+      "ze",
+      "zei",
+      "zen",
+      "zeng",
+      "zha",
+      "zhai",
+      "zhan",
+      "zhang",
+      "zhao",
+      "zhe",
+      "zhei",
+      "zhen",
+      "zheng",
+      "zhi",
+      "zhong",
+      "zhou",
+      "zhu",
+      "zhua",
+      "zhuai",
+      "zhuan",
+      "zhuang",
+      "zhui",
+      "zhun",
+      "zhuo",
+      "zi",
+      "zong",
+      "zou",
+      "zu",
+      "zuan",
+      "zui",
+      "zun",
+      "zuo"
+    ],
+    "inventory": [
+      "a",
+      "ai",
+      "an",
+      "ang",
+      "ao",
+      "ba",
+      "bai",
+      "ban",
+      "bang",
+      "bao",
+      "bei",
+      "ben",
+      "beng",
+      "bi",
+      "bian",
+      "biao",
+      "bie",
+      "bin",
+      "bing",
+      "bo",
+      "bu",
+      "ca",
+      "cai",
+      "can",
+      "cang",
+      "cao",
+      "ce",
+      "cen",
+      "ceng",
+      "cha",
+      "chai",
+      "chan",
+      "chang",
+      "chao",
+      "che",
+      "chen",
+      "cheng",
+      "chi",
+      "chong",
+      "chou",
+      "chu",
+      "chua",
+      "chuai",
+      "chuan",
+      "chuang",
+      "chui",
+      "chun",
+      "chuo",
+      "ci",
+      "cong",
+      "cou",
+      "cu",
+      "cuan",
+      "cui",
+      "cun",
+      "cuo",
+      "da",
+      "dai",
+      "dan",
+      "dang",
+      "dao",
+      "de",
+      "dei",
+      "den",
+      "deng",
+      "di",
+      "dia",
+      "dian",
+      "diao",
+      "die",
+      "ding",
+      "diu",
+      "dong",
+      "dou",
+      "du",
+      "duan",
+      "dui",
+      "dun",
+      "duo",
+      "e",
+      "ei",
+      "en",
+      "eng",
+      "er",
+      "fa",
+      "fan",
+      "fang",
+      "fei",
+      "fen",
+      "feng",
+      "fo",
+      "fou",
+      "fu",
+      "ga",
+      "gai",
+      "gan",
+      "gang",
+      "gao",
+      "ge",
+      "gei",
+      "gen",
+      "geng",
+      "gong",
+      "gou",
+      "gu",
+      "gua",
+      "guai",
+      "guan",
+      "guang",
+      "gui",
+      "gun",
+      "guo",
+      "ha",
+      "hai",
+      "han",
+      "hang",
+      "hao",
+      "he",
+      "hei",
+      "hen",
+      "heng",
+      "hong",
+      "hou",
+      "hu",
+      "hua",
+      "huai",
+      "huan",
+      "huang",
+      "hui",
+      "hun",
+      "huo",
+      "ji",
+      "jia",
+      "jian",
+      "jiang",
+      "jiao",
+      "jie",
+      "jin",
+      "jing",
+      "jiong",
+      "jiu",
+      "ju",
+      "juan",
+      "jue",
+      "jun",
+      "ka",
+      "kai",
+      "kan",
+      "kang",
+      "kao",
+      "ke",
+      "kei",
+      "ken",
+      "keng",
+      "kong",
+      "kou",
+      "ku",
+      "kua",
+      "kuai",
+      "kuan",
+      "kuang",
+      "kui",
+      "kun",
+      "kuo",
+      "la",
+      "lai",
+      "lan",
+      "lang",
+      "lao",
+      "le",
+      "lei",
+      "leng",
+      "li",
+      "lia",
+      "lian",
+      "liang",
+      "liao",
+      "lie",
+      "lin",
+      "ling",
+      "liu",
+      "lo",
+      "long",
+      "lou",
+      "lu",
+      "luan",
+      "lun",
+      "luo",
+      "lv",
+      "lve",
+      "ma",
+      "mai",
+      "man",
+      "mang",
+      "mao",
+      "me",
+      "mei",
+      "men",
+      "meng",
+      "mi",
+      "mian",
+      "miao",
+      "mie",
+      "min",
+      "ming",
+      "miu",
+      "mo",
+      "mou",
+      "mu",
+      "na",
+      "nai",
+      "nan",
+      "nang",
+      "nao",
+      "ne",
+      "nei",
+      "nen",
+      "neng",
+      "ni",
+      "nian",
+      "niang",
+      "niao",
+      "nie",
+      "nin",
+      "ning",
+      "niu",
+      "nong",
+      "nou",
+      "nu",
+      "nuan",
+      "nun",
+      "nuo",
+      "nv",
+      "nve",
+      "o",
+      "ou",
+      "pa",
+      "pai",
+      "pan",
+      "pang",
+      "pao",
+      "pei",
+      "pen",
+      "peng",
+      "pi",
+      "pian",
+      "piao",
+      "pie",
+      "pin",
+      "ping",
+      "po",
+      "pou",
+      "pu",
+      "qi",
+      "qia",
+      "qian",
+      "qiang",
+      "qiao",
+      "qie",
+      "qin",
+      "qing",
+      "qiong",
+      "qiu",
+      "qu",
+      "quan",
+      "que",
+      "qun",
+      "ran",
+      "rang",
+      "rao",
+      "re",
+      "ren",
+      "reng",
+      "ri",
+      "rong",
+      "rou",
+      "ru",
+      "ruan",
+      "rui",
+      "run",
+      "ruo",
+      "sa",
+      "sai",
+      "san",
+      "sang",
+      "sao",
+      "se",
+      "sen",
+      "seng",
+      "sha",
+      "shai",
+      "shan",
+      "shang",
+      "shao",
+      "she",
+      "shei",
+      "shen",
+      "sheng",
+      "shi",
+      "shou",
+      "shu",
+      "shua",
+      "shuai",
+      "shuan",
+      "shuang",
+      "shui",
+      "shun",
+      "shuo",
+      "si",
+      "song",
+      "sou",
+      "su",
+      "suan",
+      "sui",
+      "sun",
+      "suo",
+      "ta",
+      "tai",
+      "tan",
+      "tang",
+      "tao",
+      "te",
+      "teng",
+      "ti",
+      "tian",
+      "tiao",
+      "tie",
+      "ting",
+      "tong",
+      "tou",
+      "tu",
+      "tuan",
+      "tui",
+      "tun",
+      "tuo",
+      "wa",
+      "wai",
+      "wan",
+      "wang",
+      "wei",
+      "wen",
+      "weng",
+      "wo",
+      "wu",
+      "xi",
+      "xia",
+      "xian",
+      "xiang",
+      "xiao",
+      "xie",
+      "xin",
+      "xing",
+      "xiong",
+      "xiu",
+      "xu",
+      "xuan",
+      "xue",
+      "xun",
+      "ya",
+      "yan",
+      "yang",
+      "yao",
+      "ye",
+      "yi",
+      "yin",
+      "ying",
+      "yo",
+      "yong",
+      "you",
+      "yu",
+      "yuan",
+      "yue",
+      "yun",
+      "za",
+      "zai",
+      "zan",
+      "zang",
+      "zao",
+      "ze",
+      "zei",
+      "zen",
+      "zeng",
+      "zha",
+      "zhai",
+      "zhan",
+      "zhang",
+      "zhao",
+      "zhe",
+      "zhei",
+      "zhen",
+      "zheng",
+      "zhi",
+      "zhong",
+      "zhou",
+      "zhu",
+      "zhua",
+      "zhuai",
+      "zhuan",
+      "zhuang",
+      "zhui",
+      "zhun",
+      "zhuo",
+      "zi",
+      "zong",
+      "zou",
+      "zu",
+      "zuan",
+      "zui",
+      "zun",
+      "zuo"
+    ],
+    "added": [
+      "eng",
+      "lo"
+    ],
+    "excluded": [
+      {
+        "base": "n",
+        "reason": "syllabic nasal, outside ordinary onset/final chart"
+      },
+      {
+        "base": "fiao",
+        "reason": "dialectal contraction, outside ordinary Mandarin chart"
+      }
+    ],
+    "scope": "Ordinary Mandarin syllables; standalone syllabic nasals m/n/ng/hm/hng, ê interjections, dialectal forms and productive erhua are supplementary rather than missing regular onset/final combinations. No four-tone lexical completeness is asserted."
+  },
+  "frequency": {
+    "id": "subtlex",
+    "url": "https://www.ugent.be/pp/experimentele-psychologie/en/research/documents/subtlexch/subtlexch131210.zip",
+    "version": "SUBTLEX_CH_131210_CE",
+    "sha256": "4a42875b3b35f75f0fe9be610046cbdd8facf14f71c96593a5b101584bf304ba",
+    "corpus": "SUBTLEX-CH film/TV subtitles",
+    "method": "Sum WCount once per syllable token using first listed pronunciation in the supplied word-level pinyin. Alternative readings do not each receive full word frequency. This is a reproducible syllable-frequency estimate, not observed spoken pronunciation counts.",
+    "tieBreak": "ascending ASCII base spelling",
+    "missingFrequencyWeight": 0,
+    "rows": 99121,
+    "ambiguousRows": 33176,
+    "allocatedSyllableTokenCount": 46708105,
+    "sourceWordTokenCount": 33546516
+  },
+  "dictionary": {
+    "url": "https://www.mdbg.net/chinese/export/cedict/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+    "date": "2026-12-07",
+    "sha256": "11d33088adbb4ddf2581d768ce9bb4659bfc903589f3d5f56155ce1e6f4a6d5a",
+    "license": "CC BY-SA 4.0"
+  },
+  "examples": [
+    {
+      "numbered": "wo3",
+      "hanzi": "我",
+      "meaning": "私",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "wo4",
+      "hanzi": "握",
+      "meaning": "握る",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "de2",
+      "hanzi": "德",
+      "meaning": "徳",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "shi1",
+      "hanzi": "湿",
+      "meaning": "ぬれている",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "shi4",
+      "hanzi": "是",
+      "meaning": "〜である",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ni3",
+      "hanzi": "你",
+      "meaning": "あなた",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "yi1",
+      "hanzi": "一",
+      "meaning": "一",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "le4",
+      "hanzi": "乐",
+      "meaning": "楽しい",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "bu4",
+      "hanzi": "不",
+      "meaning": "〜ない",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ta1",
+      "hanzi": "他",
+      "meaning": "彼",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "men2",
+      "hanzi": "门",
+      "meaning": "扉",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "zhe4",
+      "hanzi": "这",
+      "meaning": "これ",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "you3",
+      "hanzi": "有",
+      "meaning": "ある",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "you4",
+      "hanzi": "又",
+      "meaning": "また",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "zai4",
+      "hanzi": "在",
+      "meaning": "いる",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "zhi1",
+      "hanzi": "知",
+      "meaning": "知る",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "zhi3",
+      "hanzi": "只",
+      "meaning": "ただ",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "dao1",
+      "hanzi": "刀",
+      "meaning": "ナイフ",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "dao4",
+      "hanzi": "到",
+      "meaning": "着く",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ge4",
+      "hanzi": "个",
+      "meaning": "個（物を数える）",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "na2",
+      "hanzi": "拿",
+      "meaning": "手に持つ",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "na4",
+      "hanzi": "那",
+      "meaning": "それ",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ren2",
+      "hanzi": "人",
+      "meaning": "人",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ma1",
+      "hanzi": "妈",
+      "meaning": "母",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ma2",
+      "hanzi": "麻",
+      "meaning": "麻",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ma3",
+      "hanzi": "马",
+      "meaning": "馬",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "hao3",
+      "hanzi": "好",
+      "meaning": "よい",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "xiang3",
+      "hanzi": "想",
+      "meaning": "思う",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "hui4",
+      "hanzi": "会",
+      "meaning": "できる",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ji1",
+      "hanzi": "鸡",
+      "meaning": "鶏",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ji3",
+      "hanzi": "几",
+      "meaning": "いくつ",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "li2",
+      "hanzi": "离",
+      "meaning": "からの距離",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "li3",
+      "hanzi": "里",
+      "meaning": "中・内側",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ba1",
+      "hanzi": "八",
+      "meaning": "八",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ba3",
+      "hanzi": "把",
+      "meaning": "傘や椅子を数える",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "wei4",
+      "hanzi": "为",
+      "meaning": "〜のために",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "shen1",
+      "hanzi": "身",
+      "meaning": "体",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "lai2",
+      "hanzi": "来",
+      "meaning": "来る",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "yao1",
+      "hanzi": "腰",
+      "meaning": "腰",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "yao4",
+      "hanzi": "要",
+      "meaning": "必要である",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "mei3",
+      "hanzi": "每",
+      "meaning": "毎〜",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "jiu4",
+      "hanzi": "就",
+      "meaning": "すぐ",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "hai2",
+      "hanzi": "还",
+      "meaning": "まだ",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "guo1",
+      "hanzi": "锅",
+      "meaning": "鍋",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ke3",
+      "hanzi": "渴",
+      "meaning": "のどが渇く",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "zi3",
+      "hanzi": "子",
+      "meaning": "子ども",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "xie2",
+      "hanzi": "鞋",
+      "meaning": "靴",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "xie3",
+      "hanzi": "写",
+      "meaning": "書く",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "qi1",
+      "hanzi": "七",
+      "meaning": "七",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "shang4",
+      "hanzi": "上",
+      "meaning": "上",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "qu3",
+      "hanzi": "取",
+      "meaning": "取る",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "qu4",
+      "hanzi": "去",
+      "meaning": "行く",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "shui4",
+      "hanzi": "睡",
+      "meaning": "寝る",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "xian2",
+      "hanzi": "咸",
+      "meaning": "塩辛い",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "xian4",
+      "hanzi": "县",
+      "meaning": "県",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "jian1",
+      "hanzi": "肩",
+      "meaning": "肩",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "jian3",
+      "hanzi": "剪",
+      "meaning": "はさみで切る",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "jian4",
+      "hanzi": "件",
+      "meaning": "上着や事柄を数える",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "he1",
+      "hanzi": "喝",
+      "meaning": "飲む",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "he2",
+      "hanzi": "盒",
+      "meaning": "箱に入った物を数える",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "xi3",
+      "hanzi": "洗",
+      "meaning": "洗う",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "xi4",
+      "hanzi": "细",
+      "meaning": "細い",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "da3",
+      "hanzi": "打",
+      "meaning": "打つ",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "da4",
+      "hanzi": "大",
+      "meaning": "大きい",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "zuo4",
+      "hanzi": "做",
+      "meaning": "する",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "neng2",
+      "hanzi": "能",
+      "meaning": "できる",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "hen3",
+      "hanzi": "很",
+      "meaning": "とても",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "dui4",
+      "hanzi": "对",
+      "meaning": "正しい",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "kan4",
+      "hanzi": "看",
+      "meaning": "読む",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "si4",
+      "hanzi": "四",
+      "meaning": "四",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "sheng3",
+      "hanzi": "省",
+      "meaning": "省",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "zhao3",
+      "hanzi": "找",
+      "meaning": "探す",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "jie4",
+      "hanzi": "借",
+      "meaning": "借りる",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "dian3",
+      "hanzi": "点",
+      "meaning": "点",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ye3",
+      "hanzi": "也",
+      "meaning": "も",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "dan4",
+      "hanzi": "但",
+      "meaning": "しかし",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "jia1",
+      "hanzi": "家",
+      "meaning": "会社や店を数える",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "chu1",
+      "hanzi": "出",
+      "meaning": "出る",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "di1",
+      "hanzi": "低",
+      "meaning": "低い",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "dou1",
+      "hanzi": "都",
+      "meaning": "いずれも",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "jing3",
+      "hanzi": "警",
+      "meaning": "警察",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "jin4",
+      "hanzi": "近",
+      "meaning": "近い",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "xin1",
+      "hanzi": "新",
+      "meaning": "新しい",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "yang2",
+      "hanzi": "羊",
+      "meaning": "羊",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "hou4",
+      "hanzi": "后",
+      "meaning": "後ろ",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "er4",
+      "hanzi": "二",
+      "meaning": "二",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "xiao1",
+      "hanzi": "削",
+      "meaning": "削る",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "xiao3",
+      "hanzi": "小",
+      "meaning": "小さい",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "xiao4",
+      "hanzi": "笑",
+      "meaning": "笑う",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "zhen1",
+      "hanzi": "真",
+      "meaning": "実に",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "xia1",
+      "hanzi": "虾",
+      "meaning": "海老",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "shou3",
+      "hanzi": "手",
+      "meaning": "手",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "shou4",
+      "hanzi": "瘦",
+      "meaning": "やせている",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "wu3",
+      "hanzi": "五",
+      "meaning": "五",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "qian2",
+      "hanzi": "钱",
+      "meaning": "お金",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "hua1",
+      "hanzi": "花",
+      "meaning": "花",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "xing3",
+      "hanzi": "醒",
+      "meaning": "目覚める",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "xing4",
+      "hanzi": "姓",
+      "meaning": "名字をいう",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "fu4",
+      "hanzi": "付",
+      "meaning": "支払う",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "zhong4",
+      "hanzi": "重",
+      "meaning": "重い",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "fa1",
+      "hanzi": "发",
+      "meaning": "発送する",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "qing1",
+      "hanzi": "轻",
+      "meaning": "軽い",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "bei1",
+      "hanzi": "杯",
+      "meaning": "カップの中身を数える",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "bei4",
+      "hanzi": "被",
+      "meaning": "にされる",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "gan1",
+      "hanzi": "干",
+      "meaning": "乾いている",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "gan4",
+      "hanzi": "干",
+      "meaning": "する",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "a1",
+      "hanzi": "啊",
+      "meaning": "ああ",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "huo3",
+      "hanzi": "火",
+      "meaning": "火",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "gao1",
+      "hanzi": "高",
+      "meaning": "高い",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "yu2",
+      "hanzi": "鱼",
+      "meaning": "魚",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "bao1",
+      "hanzi": "包",
+      "meaning": "包む",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ru2",
+      "hanzi": "如",
+      "meaning": "〜のようだ",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ming2",
+      "hanzi": "名",
+      "meaning": "名前",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "tian2",
+      "hanzi": "甜",
+      "meaning": "甘い",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "fang4",
+      "hanzi": "放",
+      "meaning": "置く",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "zheng4",
+      "hanzi": "正",
+      "meaning": "正しい",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "xu1",
+      "hanzi": "需",
+      "meaning": "必要とする",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "kai1",
+      "hanzi": "开",
+      "meaning": "開く",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "wan2",
+      "hanzi": "玩",
+      "meaning": "遊ぶ",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "wan3",
+      "hanzi": "晚",
+      "meaning": "時間が遅い",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "guan1",
+      "hanzi": "关",
+      "meaning": "閉める",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "yin1",
+      "hanzi": "音",
+      "meaning": "音",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "yuan3",
+      "hanzi": "远",
+      "meaning": "遠い",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "zen3",
+      "hanzi": "怎",
+      "meaning": "どのように",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "zhu1",
+      "hanzi": "猪",
+      "meaning": "豚",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "zhu4",
+      "hanzi": "住",
+      "meaning": "住む",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "chang2",
+      "hanzi": "尝",
+      "meaning": "味見する",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ting1",
+      "hanzi": "听",
+      "meaning": "聞く",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ting2",
+      "hanzi": "停",
+      "meaning": "停止する",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ting3",
+      "hanzi": "挺",
+      "meaning": "かなり",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "rang4",
+      "hanzi": "让",
+      "meaning": "譲る",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "bi3",
+      "hanzi": "比",
+      "meaning": "より",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "gong1",
+      "hanzi": "工",
+      "meaning": "仕事",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "gei3",
+      "hanzi": "给",
+      "meaning": "に",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "jue2",
+      "hanzi": "觉",
+      "meaning": "感じる",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ying2",
+      "hanzi": "赢",
+      "meaning": "勝つ",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "suo3",
+      "hanzi": "所",
+      "meaning": "場所",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "e4",
+      "hanzi": "饿",
+      "meaning": "お腹がすく",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "duo1",
+      "hanzi": "多",
+      "meaning": "多い",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "tai2",
+      "hanzi": "台",
+      "meaning": "機械を数える",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "tai4",
+      "hanzi": "太",
+      "meaning": "すごく",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "jiao1",
+      "hanzi": "教",
+      "meaning": "教える",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "jiao3",
+      "hanzi": "脚",
+      "meaning": "足",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "jiao4",
+      "hanzi": "叫",
+      "meaning": "名前をいう",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ci4",
+      "hanzi": "次",
+      "meaning": "回数を数える",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "dong4",
+      "hanzi": "动",
+      "meaning": "動く",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "zui3",
+      "hanzi": "嘴",
+      "meaning": "口",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "yong4",
+      "hanzi": "用",
+      "meaning": "使う",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "cheng2",
+      "hanzi": "成",
+      "meaning": "成る",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "gai1",
+      "hanzi": "该",
+      "meaning": "〜すべきだ",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "yan2",
+      "hanzi": "盐",
+      "meaning": "塩",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "bie2",
+      "hanzi": "别",
+      "meaning": "別の",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "wen4",
+      "hanzi": "问",
+      "meaning": "聞く",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "tong2",
+      "hanzi": "同",
+      "meaning": "同じ",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ding1",
+      "hanzi": "盯",
+      "meaning": "じっと見つめる",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ran2",
+      "hanzi": "然",
+      "meaning": "そのようだ",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "dai4",
+      "hanzi": "戴",
+      "meaning": "着ける",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "shu4",
+      "hanzi": "树",
+      "meaning": "木",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ai3",
+      "hanzi": "矮",
+      "meaning": "身長が低い",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ti2",
+      "hanzi": "提",
+      "meaning": "提げる",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "dang1",
+      "hanzi": "当",
+      "meaning": "〜を務める",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "bian4",
+      "hanzi": "遍",
+      "meaning": "最初から最後までの回数を数える",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "su4",
+      "hanzi": "素",
+      "meaning": "飾り気がない",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "gen1",
+      "hanzi": "跟",
+      "meaning": "と一緒に",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "fei1",
+      "hanzi": "飞",
+      "meaning": "飛ぶ",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "zou3",
+      "hanzi": "走",
+      "meaning": "歩く",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "kuai4",
+      "hanzi": "快",
+      "meaning": "動作が速い",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "wang4",
+      "hanzi": "忘",
+      "meaning": "忘れる",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "huan2",
+      "hanzi": "还",
+      "meaning": "返す",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "liang2",
+      "hanzi": "凉",
+      "meaning": "冷たい",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "liang4",
+      "hanzi": "辆",
+      "meaning": "車両を数える",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ban4",
+      "hanzi": "半",
+      "meaning": "半分",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "deng3",
+      "hanzi": "等",
+      "meaning": "待つ",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "deng4",
+      "hanzi": "瞪",
+      "meaning": "にらみつける",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "bang1",
+      "hanzi": "帮",
+      "meaning": "助ける",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ju3",
+      "hanzi": "举",
+      "meaning": "上げる",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "bai3",
+      "hanzi": "摆",
+      "meaning": "並べる",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "an4",
+      "hanzi": "按",
+      "meaning": "押す",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "cai2",
+      "hanzi": "才",
+      "meaning": "したばかり",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "fen4",
+      "hanzi": "份",
+      "meaning": "一人前の分量を数える",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "mian4",
+      "hanzi": "面",
+      "meaning": "表面",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "nv3",
+      "hanzi": "女",
+      "meaning": "女性",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "cong1",
+      "hanzi": "葱",
+      "meaning": "ねぎ",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "cong2",
+      "hanzi": "从",
+      "meaning": "から",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "tou2",
+      "hanzi": "头",
+      "meaning": "頭",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "sha1",
+      "hanzi": "沙",
+      "meaning": "砂",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "chi1",
+      "hanzi": "吃",
+      "meaning": "食べる",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "fan4",
+      "hanzi": "饭",
+      "meaning": "ご飯",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "mo1",
+      "hanzi": "摸",
+      "meaning": "触る",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "quan2",
+      "hanzi": "全",
+      "meaning": "すべて",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "nan2",
+      "hanzi": "难",
+      "meaning": "難しい",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "cuo4",
+      "hanzi": "错",
+      "meaning": "間違っている",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "hu2",
+      "hanzi": "湖",
+      "meaning": "湖",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "lao3",
+      "hanzi": "老",
+      "meaning": "年を取っている",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "cha2",
+      "hanzi": "茶",
+      "meaning": "お茶",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "gu3",
+      "hanzi": "古",
+      "meaning": "古い",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "che1",
+      "hanzi": "车",
+      "meaning": "車",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "nian4",
+      "hanzi": "念",
+      "meaning": "読む",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "du2",
+      "hanzi": "读",
+      "meaning": "読む",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "zhang1",
+      "hanzi": "张",
+      "meaning": "平らな物を数える",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "mu4",
+      "hanzi": "木",
+      "meaning": "木",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "jiang1",
+      "hanzi": "江",
+      "meaning": "大きな川",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "bing4",
+      "hanzi": "病",
+      "meaning": "病気",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "nei4",
+      "hanzi": "内",
+      "meaning": "内側",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "tan2",
+      "hanzi": "谈",
+      "meaning": "話す",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "lian3",
+      "hanzi": "脸",
+      "meaning": "顔",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "yue4",
+      "hanzi": "月",
+      "meaning": "月",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "la1",
+      "hanzi": "拉",
+      "meaning": "引く",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "la4",
+      "hanzi": "辣",
+      "meaning": "辛い",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "xue2",
+      "hanzi": "学",
+      "meaning": "習う",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "zao3",
+      "hanzi": "早",
+      "meaning": "時間が早い",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "qie1",
+      "hanzi": "切",
+      "meaning": "ナイフで切る",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "shei2",
+      "hanzi": "谁",
+      "meaning": "誰",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "lu4",
+      "hanzi": "路",
+      "meaning": "道",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "que4",
+      "hanzi": "却",
+      "meaning": "しかし",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "gou3",
+      "hanzi": "狗",
+      "meaning": "犬",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "chong2",
+      "hanzi": "虫",
+      "meaning": "虫",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ya1",
+      "hanzi": "鸭",
+      "meaning": "アヒル",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "qiu2",
+      "hanzi": "球",
+      "meaning": "球",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "mi3",
+      "hanzi": "米",
+      "meaning": "米",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ling2",
+      "hanzi": "零",
+      "meaning": "ゼロ",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "qin2",
+      "hanzi": "琴",
+      "meaning": "琴",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "shuo1",
+      "hanzi": "说",
+      "meaning": "話す",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "te4",
+      "hanzi": "特",
+      "meaning": "特別な",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "zhan4",
+      "hanzi": "站",
+      "meaning": "立つ",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "liu2",
+      "hanzi": "留",
+      "meaning": "留まる",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ben3",
+      "hanzi": "本",
+      "meaning": "本や雑誌を数える",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ben4",
+      "hanzi": "笨",
+      "meaning": "頭が悪い",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "biao3",
+      "hanzi": "表",
+      "meaning": "表",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "mai3",
+      "hanzi": "买",
+      "meaning": "買う",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "peng2",
+      "hanzi": "朋",
+      "meaning": "友",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "feng1",
+      "hanzi": "风",
+      "meaning": "風",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "luo4",
+      "hanzi": "落",
+      "meaning": "落ちる",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "chuan1",
+      "hanzi": "穿",
+      "meaning": "服を着る",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "chuan2",
+      "hanzi": "船",
+      "meaning": "船",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "zong3",
+      "hanzi": "总",
+      "meaning": "全体の",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "diao4",
+      "hanzi": "掉",
+      "meaning": "落とす",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "qiang2",
+      "hanzi": "强",
+      "meaning": "強い",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "shao3",
+      "hanzi": "少",
+      "meaning": "少ない",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "tiao2",
+      "hanzi": "条",
+      "meaning": "細長い物を数える",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "tiao4",
+      "hanzi": "跳",
+      "meaning": "跳ぶ",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "hun1",
+      "hanzi": "婚",
+      "meaning": "結婚",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "liao2",
+      "hanzi": "聊",
+      "meaning": "おしゃべりをする",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "zu3",
+      "hanzi": "组",
+      "meaning": "組",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "kong1",
+      "hanzi": "空",
+      "meaning": "空っぽの",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "hang2",
+      "hanzi": "行",
+      "meaning": "行列",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "gui4",
+      "hanzi": "贵",
+      "meaning": "値段が高い",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "tu3",
+      "hanzi": "土",
+      "meaning": "土",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "gang1",
+      "hanzi": "刚",
+      "meaning": "したばかり",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "geng4",
+      "hanzi": "更",
+      "meaning": "さらに",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "zhou1",
+      "hanzi": "粥",
+      "meaning": "お粥",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "o2",
+      "hanzi": "哦",
+      "meaning": "ああ",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "sui4",
+      "hanzi": "岁",
+      "meaning": "歳",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "bo1",
+      "hanzi": "波",
+      "meaning": "波",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "she2",
+      "hanzi": "蛇",
+      "meaning": "蛇",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "pai1",
+      "hanzi": "拍",
+      "meaning": "たたく",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "pian4",
+      "hanzi": "片",
+      "meaning": "薄い一枚",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "tao2",
+      "hanzi": "桃",
+      "meaning": "桃",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "zhuang4",
+      "hanzi": "撞",
+      "meaning": "ぶつかる",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "xuan3",
+      "hanzi": "选",
+      "meaning": "選ぶ",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "lv4",
+      "hanzi": "绿",
+      "meaning": "緑",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "man4",
+      "hanzi": "慢",
+      "meaning": "動作が遅い",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "wai4",
+      "hanzi": "外",
+      "meaning": "外",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "pa4",
+      "hanzi": "怕",
+      "meaning": "怖がる",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "san1",
+      "hanzi": "三",
+      "meaning": "三",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "xiong2",
+      "hanzi": "熊",
+      "meaning": "クマ",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "can1",
+      "hanzi": "餐",
+      "meaning": "食事",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "zhun3",
+      "hanzi": "准",
+      "meaning": "正確な",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "suan1",
+      "hanzi": "酸",
+      "meaning": "酸っぱい",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "suan4",
+      "hanzi": "蒜",
+      "meaning": "にんにく",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "tuo1",
+      "hanzi": "脱",
+      "meaning": "服を脱ぐ",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ze2",
+      "hanzi": "则",
+      "meaning": "規則",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "yun2",
+      "hanzi": "云",
+      "meaning": "雲",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "lun2",
+      "hanzi": "轮",
+      "meaning": "車輪",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "lei4",
+      "hanzi": "累",
+      "meaning": "疲れる",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "song1",
+      "hanzi": "松",
+      "meaning": "松",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "song4",
+      "hanzi": "送",
+      "meaning": "贈る",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "pi2",
+      "hanzi": "皮",
+      "meaning": "皮",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ping2",
+      "hanzi": "瓶",
+      "meaning": "瓶に入った物を数える",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ku1",
+      "hanzi": "哭",
+      "meaning": "泣く",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ku3",
+      "hanzi": "苦",
+      "meaning": "苦い",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "sai4",
+      "hanzi": "赛",
+      "meaning": "競争する",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "qiao2",
+      "hanzi": "桥",
+      "meaning": "橋",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "shan1",
+      "hanzi": "山",
+      "meaning": "山",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "piao4",
+      "hanzi": "票",
+      "meaning": "切符",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "duan3",
+      "hanzi": "短",
+      "meaning": "短い",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "lan3",
+      "hanzi": "懒",
+      "meaning": "ものぐさである",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "xiu1",
+      "hanzi": "修",
+      "meaning": "修理する",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "se4",
+      "hanzi": "色",
+      "meaning": "色",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "kao4",
+      "hanzi": "靠",
+      "meaning": "寄りかかる",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "chao1",
+      "hanzi": "超",
+      "meaning": "超える",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ka3",
+      "hanzi": "卡",
+      "meaning": "カード",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "huai4",
+      "hanzi": "坏",
+      "meaning": "悪い",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "kuang2",
+      "hanzi": "狂",
+      "meaning": "激しい",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "kou3",
+      "hanzi": "口",
+      "meaning": "家族の人数を数える",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ken3",
+      "hanzi": "肯",
+      "meaning": "進んで〜する",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ri4",
+      "hanzi": "日",
+      "meaning": "日",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "guang4",
+      "hanzi": "逛",
+      "meaning": "ぶらぶらする",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "mao1",
+      "hanzi": "猫",
+      "meaning": "猫",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "pao3",
+      "hanzi": "跑",
+      "meaning": "走る",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "long2",
+      "hanzi": "龙",
+      "meaning": "龍",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "xun2",
+      "hanzi": "寻",
+      "meaning": "探す",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "lin2",
+      "hanzi": "林",
+      "meaning": "林",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "po4",
+      "hanzi": "破",
+      "meaning": "破れる",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "han3",
+      "hanzi": "喊",
+      "meaning": "叫ぶ",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "guai4",
+      "hanzi": "怪",
+      "meaning": "奇妙な",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "pin1",
+      "hanzi": "拼",
+      "meaning": "組み合わせる",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "huang2",
+      "hanzi": "黄",
+      "meaning": "黄色",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "wa1",
+      "hanzi": "挖",
+      "meaning": "掘る",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "meng4",
+      "hanzi": "梦",
+      "meaning": "夢",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "tui1",
+      "hanzi": "推",
+      "meaning": "押す",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "tui3",
+      "hanzi": "腿",
+      "meaning": "足",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "chuang2",
+      "hanzi": "床",
+      "meaning": "ベッド",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "zhuan3",
+      "hanzi": "转",
+      "meaning": "向きを変える",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "tang2",
+      "hanzi": "糖",
+      "meaning": "砂糖",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "tang4",
+      "hanzi": "烫",
+      "meaning": "熱い",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "nao3",
+      "hanzi": "脑",
+      "meaning": "脳",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "rong2",
+      "hanzi": "容",
+      "meaning": "収容する",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "jun1",
+      "hanzi": "军",
+      "meaning": "軍隊",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "mou3",
+      "hanzi": "某",
+      "meaning": "ある〜",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "mang2",
+      "hanzi": "忙",
+      "meaning": "忙しい",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "nin2",
+      "hanzi": "您",
+      "meaning": "あなた（敬称）",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "pei4",
+      "hanzi": "配",
+      "meaning": "組み合わせる",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ha1",
+      "hanzi": "哈",
+      "meaning": "はは（笑い声）",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "pan2",
+      "hanzi": "盘",
+      "meaning": "皿に盛った物を数える",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "niu2",
+      "hanzi": "牛",
+      "meaning": "牛",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "re4",
+      "hanzi": "热",
+      "meaning": "熱い",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "chou3",
+      "hanzi": "丑",
+      "meaning": "醜い",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "lang2",
+      "hanzi": "狼",
+      "meaning": "オオカミ",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "lou2",
+      "hanzi": "楼",
+      "meaning": "階",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "sa3",
+      "hanzi": "撒",
+      "meaning": "まく",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ceng2",
+      "hanzi": "曾",
+      "meaning": "かつて",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "chan3",
+      "hanzi": "产",
+      "meaning": "生産する",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "pu3",
+      "hanzi": "普",
+      "meaning": "広く行き渡る",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "cun2",
+      "hanzi": "存",
+      "meaning": "存在する",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "zhua1",
+      "hanzi": "抓",
+      "meaning": "つかむ",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ou3",
+      "hanzi": "偶",
+      "meaning": "偶然の",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "chen2",
+      "hanzi": "沉",
+      "meaning": "沈む",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ce4",
+      "hanzi": "测",
+      "meaning": "測る",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ao2",
+      "hanzi": "熬",
+      "meaning": "煮込む",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "za2",
+      "hanzi": "砸",
+      "meaning": "たたき割る",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "en1",
+      "hanzi": "嗯",
+      "meaning": "うーん（うなり声）",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "hei1",
+      "hanzi": "黑",
+      "meaning": "黒",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "fou3",
+      "hanzi": "否",
+      "meaning": "否定する",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "lie4",
+      "hanzi": "列",
+      "meaning": "列",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "min2",
+      "hanzi": "民",
+      "meaning": "人々",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "miao3",
+      "hanzi": "秒",
+      "meaning": "秒",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "chun1",
+      "hanzi": "春",
+      "meaning": "春",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "zan2",
+      "hanzi": "咱",
+      "meaning": "私たち",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "nai3",
+      "hanzi": "奶",
+      "meaning": "乳",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "zha2",
+      "hanzi": "炸",
+      "meaning": "油で揚げる",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "cao3",
+      "hanzi": "草",
+      "meaning": "草",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "cang2",
+      "hanzi": "藏",
+      "meaning": "隠す",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "nu4",
+      "hanzi": "怒",
+      "meaning": "怒り",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "reng1",
+      "hanzi": "扔",
+      "meaning": "捨てる",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "tuan2",
+      "hanzi": "团",
+      "meaning": "団体",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "juan3",
+      "hanzi": "卷",
+      "meaning": "巻く",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "zhui1",
+      "hanzi": "追",
+      "meaning": "追う",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "shuang1",
+      "hanzi": "双",
+      "meaning": "対になった物を数える",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "leng3",
+      "hanzi": "冷",
+      "meaning": "寒い",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "niang2",
+      "hanzi": "娘",
+      "meaning": "母",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "gua1",
+      "hanzi": "瓜",
+      "meaning": "ウリ",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "kang4",
+      "hanzi": "抗",
+      "meaning": "抵抗する",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "luan4",
+      "hanzi": "乱",
+      "meaning": "乱れる",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "lia3",
+      "hanzi": "俩",
+      "meaning": "二人・二つ",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "rou4",
+      "hanzi": "肉",
+      "meaning": "肉",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "zhuo1",
+      "hanzi": "桌",
+      "meaning": "机",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "gun3",
+      "hanzi": "滚",
+      "meaning": "転がる",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "rui4",
+      "hanzi": "瑞",
+      "meaning": "めでたい",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "zang1",
+      "hanzi": "脏",
+      "meaning": "汚い",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "nuo2",
+      "hanzi": "挪",
+      "meaning": "移す",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "rao4",
+      "hanzi": "绕",
+      "meaning": "回り道をする",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "shuai1",
+      "hanzi": "摔",
+      "meaning": "転ぶ",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "shun4",
+      "hanzi": "顺",
+      "meaning": "順調な",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "dun4",
+      "hanzi": "顿",
+      "meaning": "食事の回数を数える",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "sen1",
+      "hanzi": "森",
+      "meaning": "木が密生した",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "hong2",
+      "hanzi": "红",
+      "meaning": "赤",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "qun2",
+      "hanzi": "群",
+      "meaning": "群れ",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "kun3",
+      "hanzi": "捆",
+      "meaning": "束ねる",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "tie1",
+      "hanzi": "贴",
+      "meaning": "貼る",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "zun1",
+      "hanzi": "尊",
+      "meaning": "尊敬する",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "cui1",
+      "hanzi": "催",
+      "meaning": "せかす",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "diu1",
+      "hanzi": "丢",
+      "meaning": "なくす",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "sou1",
+      "hanzi": "搜",
+      "meaning": "捜す",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "pang4",
+      "hanzi": "胖",
+      "meaning": "太っている",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "zhuai4",
+      "hanzi": "拽",
+      "meaning": "引っ張る",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "heng2",
+      "hanzi": "横",
+      "meaning": "横",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "teng2",
+      "hanzi": "疼",
+      "meaning": "痛い",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "kuan3",
+      "hanzi": "款",
+      "meaning": "金額",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "die2",
+      "hanzi": "蝶",
+      "meaning": "チョウ",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "kui1",
+      "hanzi": "亏",
+      "meaning": "損をする",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "sang1",
+      "hanzi": "桑",
+      "meaning": "クワの木",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "nong4",
+      "hanzi": "弄",
+      "meaning": "いじる",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "sao3",
+      "hanzi": "扫",
+      "meaning": "掃く",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "bin1",
+      "hanzi": "宾",
+      "meaning": "客",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "sun3",
+      "hanzi": "损",
+      "meaning": "損なう",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ruo4",
+      "hanzi": "弱",
+      "meaning": "弱い",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "zeng1",
+      "hanzi": "增",
+      "meaning": "増える",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "kuo4",
+      "hanzi": "阔",
+      "meaning": "広い",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "chui1",
+      "hanzi": "吹",
+      "meaning": "吹く",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ning2",
+      "hanzi": "宁",
+      "meaning": "穏やかな",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "mie4",
+      "hanzi": "灭",
+      "meaning": "消す",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "shua3",
+      "hanzi": "耍",
+      "meaning": "遊ぶ",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ga1",
+      "hanzi": "嘎",
+      "meaning": "ガー（鳴き声）",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "fo2",
+      "hanzi": "佛",
+      "meaning": "仏",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ca1",
+      "hanzi": "擦",
+      "meaning": "拭く",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "zhai1",
+      "hanzi": "摘",
+      "meaning": "摘む",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "cu1",
+      "hanzi": "粗",
+      "meaning": "太い",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "cu4",
+      "hanzi": "醋",
+      "meaning": "酢",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "kua3",
+      "hanzi": "垮",
+      "meaning": "崩れる",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "beng4",
+      "hanzi": "蹦",
+      "meaning": "跳ぶ",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "pen2",
+      "hanzi": "盆",
+      "meaning": "たらい",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "zuan1",
+      "hanzi": "钻",
+      "meaning": "穴をあける",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "qiong2",
+      "hanzi": "穷",
+      "meaning": "貧しい",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ruan3",
+      "hanzi": "软",
+      "meaning": "柔らかい",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "tun1",
+      "hanzi": "吞",
+      "meaning": "飲み込む",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "qia4",
+      "hanzi": "恰",
+      "meaning": "ちょうど",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "niao3",
+      "hanzi": "鸟",
+      "meaning": "鳥",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "lve4",
+      "hanzi": "略",
+      "meaning": "省略する",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ang2",
+      "hanzi": "昂",
+      "meaning": "高く上げる",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "chai1",
+      "hanzi": "拆",
+      "meaning": "取り壊す",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "nuan3",
+      "hanzi": "暖",
+      "meaning": "暖かい",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "yo1",
+      "hanzi": "哟",
+      "meaning": "おや",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "nie1",
+      "hanzi": "捏",
+      "meaning": "つまむ",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "zei2",
+      "hanzi": "贼",
+      "meaning": "泥棒",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "miu4",
+      "hanzi": "谬",
+      "meaning": "誤り",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "chuo1",
+      "hanzi": "戳",
+      "meaning": "突く",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "shai4",
+      "hanzi": "晒",
+      "meaning": "日に干す",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "weng1",
+      "hanzi": "翁",
+      "meaning": "老人",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "nve4",
+      "hanzi": "虐",
+      "meaning": "虐げる",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "nang2",
+      "hanzi": "囊",
+      "meaning": "袋",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "run4",
+      "hanzi": "润",
+      "meaning": "潤う",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "cou4",
+      "hanzi": "凑",
+      "meaning": "集める",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "keng1",
+      "hanzi": "坑",
+      "meaning": "穴",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "shuan1",
+      "hanzi": "拴",
+      "meaning": "つなぐ",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "pou1",
+      "hanzi": "剖",
+      "meaning": "切り開く",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "pie1",
+      "hanzi": "撇",
+      "meaning": "投げ捨てる",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "cuan4",
+      "hanzi": "窜",
+      "meaning": "逃げ走る",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "nen4",
+      "hanzi": "嫩",
+      "meaning": "若く柔らかい",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "chuai4",
+      "hanzi": "踹",
+      "meaning": "足で蹴る",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ei1",
+      "hanzi": "欸",
+      "meaning": "おい（呼びかけ）",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "jiong3",
+      "hanzi": "窘",
+      "meaning": "困り果てる",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "seng1",
+      "hanzi": "僧",
+      "meaning": "僧侶",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "dei3",
+      "hanzi": "得",
+      "meaning": "しなければならない",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "existing-reviewed-vocabulary",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "ne4",
+      "hanzi": "讷",
+      "meaning": "口下手な",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "cen1",
+      "hanzi": "参",
+      "meaning": "でこぼこな",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "dia3",
+      "hanzi": "嗲",
+      "meaning": "甘えた様子の",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "nou4",
+      "hanzi": "耨",
+      "meaning": "草取りをする",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "chua1",
+      "hanzi": "欻",
+      "meaning": "ガタン（衝突音）",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "den4",
+      "hanzi": "扽",
+      "meaning": "ぐいと引く",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "eng1",
+      "hanzi": "鞥",
+      "meaning": "馬の手綱",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "kei1",
+      "hanzi": "剋",
+      "meaning": "叱る",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "nun2",
+      "hanzi": "黁",
+      "meaning": "よい香りがする",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    },
+    {
+      "numbered": "zhei4",
+      "hanzi": "这",
+      "meaning": "これ",
+      "verification": {
+        "dictionaryChecked": true,
+        "source": "curated-example",
+        "humanLinguistReviewed": false
+      }
+    }
+  ]
+}

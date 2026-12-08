@@ -1,0 +1,50 @@
+三・住の音声
+Wei Gao and Vion Nicolas (2006), Shtooka
+https://commons.wikimedia.org/wiki/Category:Audio_files_from_Shtooka_Project_(Chinese)
+CC BY 2.0 France
+https://creativecommons.org/licenses/by/2.0/fr/
+OggをPCM24 WAVへ変換。速度・音高・音量・頭尾は変更なし。
+
+音節音声
+Chen Wang 王琛; Wang Chen, Hugo Lopez, Nicolas Vion (2013)
+https://github.com/hugolpz/audio-cmn
+CC BY-SA 3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+原音ファイルのまま収録。元リポジトリの修正版は由来を記録。
+
+単語音声
+Yue Tan (2009), Shtooka / Université de Caen; Hugo Lopez
+https://github.com/hugolpz/audio-cmn
+CC BY-SA 3.0 US
+https://creativecommons.org/licenses/by-sa/3.0/us/
+単語例は上流96kbps MP3のまま。棒の原OggのみPCM24 WAVへ変換。速度・音高・頭尾は変更なし。
+
+竹の音声
+Shangkuanlc / Lingua Libre
+https://commons.wikimedia.org/wiki/File:LL-Q727694_(cmn)-Shangkuanlc-%E7%AB%B9.wav
+CC BY-SA 4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+元WAVのRIFFサイズ欄のみ補正。音声PCMのbyteは変更なし。
+
+語例の読み照合
+CC-CEDICT contributors / MDBG
+https://www.mdbg.net/chinese/dictionary?page=cc-cedict
+CC BY-SA 4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+代表字・読みの抽出、短い日本語訳の作成。
+
+頻度順位
+Qing Cai and Marc Brysbaert (2010)
+https://www.ugent.be/pp/experimentele-psychologie/en/research/documents/subtlexch
+Publicly supplied frequency data; cite Cai & Brysbaert (2010)
+https://doi.org/10.1371/journal.pone.0010729
+語頻度を掲載先頭の読みへ一度ずつ割り当てて音節ごとに集約。
+
+音節索引
+SiMON / sitaoo (2026)
+https://github.com/sitaoo/hanzi-pinyin
+MIT
+https://github.com/sitaoo/hanzi-pinyin/blob/main/LICENSE
+410行の字音索引を照合し、通常音節の対象範囲を補正。
+
+MP3 bytes remain identical. The original zhu2 WAV RIFF length field is corrected with unchanged audio PCM. Three credited Ogg files are decoded to PCM24 WAV without resampling, trimming, pitch or gain changes. Original purchased教材 recordings and existing assets/speech are not used or changed.

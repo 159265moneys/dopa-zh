@@ -11,11 +11,13 @@
   <link rel="icon" href="./assets/icon-192.png" type="image/png">
   <link rel="apple-touch-icon" href="./assets/icon-180.png">
   <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./pinyin.css">
   <link rel="preload" href="./assets/characters/cast.png" as="image">
   <title>ドパ中文</title>
 </head>
 <body>
   <main id="cabinet" data-round="0" data-energy="0">
+    <button id="edition-switch" role="switch" aria-checked="false" aria-label="ピンインモード"><span>単語</span><span>pīn</span></button>
     <div class="world" aria-hidden="true"><img class="lantern lantern-left" src="./assets/chinese/lantern.png" alt=""><img class="lantern lantern-right" src="./assets/chinese/lantern.png" alt=""><div class="rays"></div><div class="halftone"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="edge-lights"></div></div>
     <section id="home" class="screen home-screen" aria-label="タイトル画面">
       <div class="home-top"><button id="last-result" class="icon-button" aria-label="前回の結果" disabled><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6"/></svg></button><button class="icon-button settings-open" aria-label="設定"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 17h16M9 4v6m7 4v6"/></svg></button></div>
