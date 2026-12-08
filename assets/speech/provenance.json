@@ -18,14 +18,14 @@
   "generation": "Local text/phoneme synthesis; no purchased audio or user recording used as input or cloned.",
   "pronunciationControl": "Explicit curated pinyin; lexical tones preserved; only connected third-tone, yi, and bu sandhi applied.",
   "format": {
-    "codec": "MP3",
+    "codec": "MP3 or PCM24 WAV",
     "sampleRate": 24000,
     "channels": 1,
-    "bitrate": 64000
+    "bitrate": "MP3: 64000; WAV: 576000"
   },
   "files": 1002,
-  "audioBytes": 9941496,
-  "minDuration": 0.775,
+  "audioBytes": 16678200,
+  "minDuration": 0.6225,
   "maxDuration": 2.25,
   "validation": {
     "decodedAllFiles": true,
@@ -33,5 +33,20 @@
     "knownPolyphoneToneChecksPassed": true,
     "allFilesHumanListeningReviewed": false
   },
-  "synthesisRevision": "pinyin-control-v2"
+  "synthesisRevision": "pinyin-control-v2",
+  "tailCleanup": {
+    "revision": "isolated-tail-v1",
+    "date": "2026-12-08",
+    "inspected": 1002,
+    "processed": 156,
+    "unchanged": 846,
+    "method": "Per-file separated late lobe; 15ms fade in quiet gap; 40ms silence; original pre-fade PCM preserved at PCM24 precision.",
+    "processedFormat": {
+      "codec": "PCM_24 WAV",
+      "sampleRate": 24000,
+      "channels": 1
+    },
+    "allFilesHumanListeningReviewed": false,
+    "legacyCompatibilityFiles": 156
+  }
 }

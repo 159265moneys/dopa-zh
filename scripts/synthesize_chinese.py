@@ -94,7 +94,7 @@ def controlled_phonemes(hanzi,pinyin,pos,tone_sandhi):
     return ''.join(symbols)+'.',parts,finals
 
 def main():
-    parser=argparse.ArgumentParser();parser.add_argument('--limit',type=int,default=0);parser.add_argument('--device',choices=['cpu','mps'],default='cpu');parser.add_argument('--speed',type=float,default=1.0);parser.add_argument('--validate-only',action='store_true');args=parser.parse_args()
+    parser=argparse.ArgumentParser();parser.add_argument('--limit',type=int,default=0);parser.add_argument('--device',choices=['cpu','mps'],default='cpu');parser.add_argument('--speed',type=float,default=1.0);parser.add_argument('--validate-only',action='store_true');parser.add_argument('--force-raw',action='store_true',help='Explicitly replace cleaned audio with raw synthesis; requires a new tail audit before publishing');args=parser.parse_args()
     torch.set_num_threads(4)
     out=ROOT/'assets/speech';out.mkdir(parents=True,exist_ok=True)
     audit=ROOT/'音声解析/synthesis';audit.mkdir(parents=True,exist_ok=True)
@@ -116,6 +116,9 @@ def main():
     atomic(audit/'phoneme-plan.json',json.dumps(units,ensure_ascii=False,indent=2)+'\n')
     print(json.dumps({'expected':len(units),'validatedPhonemePlans':len(units)}),flush=True)
     if args.validate_only:return
+    runtime_source=ROOT/'src/data/speech-manifest.js'
+    if runtime_source.exists() and '"tailCleanup"' in runtime_source.read_text() and not args.force_raw:
+        raise SystemExit('The current catalogue has reviewed tail cleanup. Use a separate experiment output, or --force-raw followed by a new per-file tail audit before publishing.')
     start=time.monotonic()
     pipeline=KPipeline(lang_code='z',repo_id=MODEL,device=args.device)
     unknown=sorted(set(''.join(u['phonemes'] for u in units.values()))-pipeline.model.vocab.keys())

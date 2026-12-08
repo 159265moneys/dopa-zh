@@ -49,7 +49,7 @@ data/配下の原本・監査・中間データはローカル保管とし、公
 
 ### 事前合成音声
 
-- `assets/speech/`：最終1002 MP3、合計9,941,496 bytes、各0.775〜2.25秒。24kHz/mono/64kbps。
+- `assets/speech/`：現在参照する1002音源は、未加工MP3 846件と語末修正PCM24 WAV 156件。合計16,678,200 bytes、24kHz/mono。旧MP3 URLは更新中の既存クライアント用に保持。
 - `src/data/speech-manifest.js`：`漢字|pinyin`キーでsrc/duration/phonemes/model/voiceを返す。全1007 sensesからの参照欠損ゼロ。
 - `assets/speech/provenance.json`：モデル・voiceのSHA256、バージョン、出力形式、検証範囲。
 - `assets/speech/LICENSE-KOKORO.txt` と `NOTICE.txt`：Apache-2.0のライセンスと出典。
@@ -84,3 +84,9 @@ HF_HUB_DISABLE_XET=1 音声解析/tts-env/bin/python scripts/synthesize_chinese.
 ## 校正の限界
 
 ASR結果だけを検証済みに昇格させない。中国語の見出し・日本語訳・例文の意味を照合し、同音異字や教材の表記が確定できないものは確認待ちに残す。教材名に1000とあることだけを根拠に、架空の語で1000件へ調整しない。最終件数は`corpus-report.json`を参照する。
+
+### 2026-12-08 語末成分の個別処理
+
+全1002音源を検査し、分離した後続音を検出した156件に個別の静かな谷で15msフェードと40ms無音を適用した。発音の前半はPCM24精度で保持。残り846件はファイルのSHA256が変更前と一致する。詳細はAUDIO_CLEANUP_2026-12-08.md。
+
+修正済みcatalogueがある場合、synthesize_chinese.pyの通常実行は原音への上書きを拒否する。実験は別出力へ保存する。意図した全再生成は--force-rawを指定できるが、その後に全件再解析・境界レビュー・cleanupと検証が必要。

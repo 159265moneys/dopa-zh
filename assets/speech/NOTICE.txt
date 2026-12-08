@@ -10,3 +10,10 @@ The model card states the Chinese speaker data was permissively granted by LongM
 These files are newly synthesized from lexical text and explicit pronunciation data.
 They do not contain, splice, clone, or transform the purchased textbook recordings.
 No user recording was uploaded to an external synthesis service.
+
+2026-12-08: all 1002 active pronunciations were inspected for separated late components.
+156 are served as individually tail-cleaned PCM24 WAV; 846 MP3 files are unchanged.
+The 15 ms fade occurs in each reviewed quiet gap, followed by 40 ms of silence.
+Pre-fade decoded samples are retained at PCM24 precision. No new voice is cloned.
+Old MP3 URLs are retained for already-open clients during deployment; the current
+catalogue selects the cleaned replacements. Per-file metadata is in speech-manifest.js.

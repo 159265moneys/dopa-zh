@@ -1,4 +1,4 @@
-// Chinese-only Kokoro synthesis; no purchased recordings are bundled.
+// Chinese-only synthesis; separated late artifacts individually cleaned.
 export const SPEECH_MANIFEST = {
   "是|shì": {
     "src": "./assets/speech/9cfffdb3ef5851b74b3b.mp3",
@@ -9,40 +9,89 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕ十4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/9cfffdb3ef5851b74b3b.mp3",
+      "originalSha256": "66da425cb4251eaab0a8613736864064cf8e39831fe49f3da5850c3e72471c00",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "在|zài": {
-    "src": "./assets/speech/013c97e252d8b1b4b441.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-62b54a87b5ae5da850d10565.wav",
+    "duration": 0.7025,
     "hanzi": "在",
     "pinyin": "zài",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄗㄞ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/013c97e252d8b1b4b441.mp3",
+      "originalSha256": "9a3c6ea4bb63896ddd820ed16da577da95b76122491332a84afbf8f830ab9a63",
+      "fadeStart": 0.6475,
+      "trimEnd": 0.6625,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15540,
+      "preservedPrefixSha256": "3a38e2e9498d0bd626b3daffe066dd25fc66b72e1034f729911679d03ce15e7d",
+      "prefixMaxAbsoluteError": 1.1896190699189901e-07
+    }
   },
   "有|yǒu": {
-    "src": "./assets/speech/1ca79a52944232299123.mp3",
-    "duration": 0.8,
+    "src": "./assets/speech/tail-c67667927eb4b0cb90e73cb9.wav",
+    "duration": 0.6825,
     "hanzi": "有",
     "pinyin": "yǒu",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "又3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.8,
+      "originalSrc": "./assets/speech/1ca79a52944232299123.mp3",
+      "originalSha256": "5239dab424ad1c66da1ad979f0ef8745728935f5254ab5c5af8722780185df5d",
+      "fadeStart": 0.6275,
+      "trimEnd": 0.6425,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15060,
+      "preservedPrefixSha256": "2ad735c3fbe37fd11f74af37c2093bd4450a494c16a17af85a4f56e94742603b",
+      "prefixMaxAbsoluteError": 1.189675913337851e-07
+    }
   },
   "看|kàn": {
-    "src": "./assets/speech/6fb7cf371c4d3d649f08.mp3",
-    "duration": 0.925,
+    "src": "./assets/speech/tail-4ae8e4c964c1065c8f866c08.wav",
+    "duration": 0.7525,
     "hanzi": "看",
     "pinyin": "kàn",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄎㄢ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.925,
+      "originalSrc": "./assets/speech/6fb7cf371c4d3d649f08.mp3",
+      "originalSha256": "f24fe4fa97ce4adaf9625c72b2ef1a94b22dcedd91e74a8445242349c0e3a0dc",
+      "fadeStart": 0.6975,
+      "trimEnd": 0.7125,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16740,
+      "preservedPrefixSha256": "cd773db5746d011d4c3d384bad974c57622fbde2e0bc5e60a5cb2132de99f66d",
+      "prefixMaxAbsoluteError": 1.1896440810232889e-07
+    }
   },
   "看见|kàn jiàn": {
     "src": "./assets/speech/a6fc9bb09d700798d560.mp3",
@@ -53,7 +102,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄎㄢ4ㄐ言4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/a6fc9bb09d700798d560.mp3",
+      "originalSha256": "04d96587422c83756966fa2937b0457143f7724ed2ad177b1898a8bb4ea58a5c",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "看到|kàn dào": {
     "src": "./assets/speech/bb2acf84a034ac0e5add.mp3",
@@ -64,18 +123,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄎㄢ4ㄉㄠ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/bb2acf84a034ac0e5add.mp3",
+      "originalSha256": "e155577375143e0f24f172ae300d7f35941ae5b8b71744f0e1a1596ee74ca63b",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "见|jiàn": {
-    "src": "./assets/speech/0f6dbeab6208304099cb.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-c21898245c2516bbb3f4f681.wav",
+    "duration": 0.7375,
     "hanzi": "见",
     "pinyin": "jiàn",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ言4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/0f6dbeab6208304099cb.mp3",
+      "originalSha256": "e86a5587e9b20a9b6f9e2fe8bdb3ab23e8f87d234461ed6c51db37ae1113beb3",
+      "fadeStart": 0.6825,
+      "trimEnd": 0.6975,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16380,
+      "preservedPrefixSha256": "70a52beb128148fad7dbc19e43ea4659ed8d1b5117130b3bb101ade99c0c8024",
+      "prefixMaxAbsoluteError": 1.1894735507667065e-07
+    }
   },
   "见到|jiàn dào": {
     "src": "./assets/speech/962e0f4d65f4d928c37a.mp3",
@@ -86,7 +168,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ言4ㄉㄠ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/962e0f4d65f4d928c37a.mp3",
+      "originalSha256": "2bf5abd976c19decce6e19b17d4184ba398f4e38d1cd38d12236b6275661a521",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "见面|jiàn miàn": {
     "src": "./assets/speech/65f645fef963ed914719.mp3",
@@ -97,40 +189,89 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ言4ㄇ言4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/65f645fef963ed914719.mp3",
+      "originalSha256": "62f7fb357ce96240e7c41c4f869fe36b2d2c684e881d644b240f08f4d0e75baa",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "盯|dīng": {
-    "src": "./assets/speech/c9eca9d4d93c4a9c584c.mp3",
-    "duration": 0.825,
+    "src": "./assets/speech/tail-43a629b2253b54b5ff69de2c.wav",
+    "duration": 0.6725,
     "hanzi": "盯",
     "pinyin": "dīng",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉ应1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.825,
+      "originalSrc": "./assets/speech/c9eca9d4d93c4a9c584c.mp3",
+      "originalSha256": "3f252b5522f169af70ff902489cf7e8842858154243fa5b81fffd75b9dc447e6",
+      "fadeStart": 0.6175,
+      "trimEnd": 0.6325,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 14820,
+      "preservedPrefixSha256": "3f81724362c715f4dd4066f95447cc8536aae0ff1e6758d4b23dc72480a80d28",
+      "prefixMaxAbsoluteError": 1.1893098417203873e-07
+    }
   },
   "瞪|dèng": {
-    "src": "./assets/speech/af617fcc358c31904778.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-4f65a2e79a005559fca010a2.wav",
+    "duration": 0.6775,
     "hanzi": "瞪",
     "pinyin": "dèng",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉㄥ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/af617fcc358c31904778.mp3",
+      "originalSha256": "b295c0c038754cf86291e8080c079495a2484530a7b5c1a4a685a5ad9bc5391e",
+      "fadeStart": 0.6225,
+      "trimEnd": 0.6375,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 14940,
+      "preservedPrefixSha256": "770c267db3d22395980ad6c4ec796785b5c4ac73d482740ec42dc84096c2a0b4",
+      "prefixMaxAbsoluteError": 1.1896599971805699e-07
+    }
   },
   "听|tīng": {
-    "src": "./assets/speech/d02361a350f5c5565272.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-672a937ee4e45d96204e3172.wav",
+    "duration": 0.6925,
     "hanzi": "听",
     "pinyin": "tīng",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊ应1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/d02361a350f5c5565272.mp3",
+      "originalSha256": "3ede041904486fa8a1d40a45372ba9a2247c50bdd6e63b8c04e8519af6d7e334",
+      "fadeStart": 0.6375,
+      "trimEnd": 0.6525,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15300,
+      "preservedPrefixSha256": "9626a75b3bcb16bbf31dc1cbb2659f178c7d768177ecc6db9a50f6ade7d2e232",
+      "prefixMaxAbsoluteError": 1.189691829495132e-07
+    }
   },
   "听见|tīng jiàn": {
     "src": "./assets/speech/ec733d804e888deb85b5.mp3",
@@ -141,7 +282,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊ应1ㄐ言4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/ec733d804e888deb85b5.mp3",
+      "originalSha256": "58b2baec925289a333f06971104f8e1f70c1426437eeeec76f2b7c87fa283251",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "听到|tīng dào": {
     "src": "./assets/speech/16415ae06826d57c5e04.mp3",
@@ -152,7 +303,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊ应1ㄉㄠ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/16415ae06826d57c5e04.mp3",
+      "originalSha256": "ce3a3d9dde2916e6c8495b88147c6ba3825c2eca0dfe818d73765b65ccf37b44",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "听说|tīng shuō": {
     "src": "./assets/speech/6f415aa84118b8b9ec6c.mp3",
@@ -163,18 +324,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊ应1ㄕ我1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/6f415aa84118b8b9ec6c.mp3",
+      "originalSha256": "6f581648d94fd521149874f6a19b6e877794339f4f424c4d9fd5c215156548e8",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "问|wèn": {
-    "src": "./assets/speech/ac7d1ef0632de4f496c2.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-b63588f2280608952e0daee6.wav",
+    "duration": 0.6725,
     "hanzi": "问",
     "pinyin": "wèn",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "文4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/ac7d1ef0632de4f496c2.mp3",
+      "originalSha256": "bfdaf10a56a2148b5cbd0ec0458ac78f4026e7b78795bdbdeb83b7b6ac81c806",
+      "fadeStart": 0.6175,
+      "trimEnd": 0.6325,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 14820,
+      "preservedPrefixSha256": "00e55b62897124fcbef9d3521c4ef96f1fe791ae99e8dd8d8f0b763f82df9dfd",
+      "prefixMaxAbsoluteError": 1.18963953354978e-07
+    }
   },
   "回答|huí dá": {
     "src": "./assets/speech/62c31a93de41776570ed.mp3",
@@ -185,7 +369,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏ为2ㄉㄚ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/62c31a93de41776570ed.mp3",
+      "originalSha256": "3744f49650e98e1cf7357589b939250932d997037ce1f6ce1fca28de0e7f58fd",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "点头|diǎn tóu": {
     "src": "./assets/speech/7d476abff0b0472d1650.mp3",
@@ -196,7 +390,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉ言3ㄊㄡ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/7d476abff0b0472d1650.mp3",
+      "originalSha256": "48a2f87e9ba836db99dd22d182946450c8bc75785da54ba56bfca414a3808dfe",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "摇头|yáo tóu": {
     "src": "./assets/speech/7a499258baacf9c90ca1.mp3",
@@ -207,7 +411,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "要2ㄊㄡ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/7a499258baacf9c90ca1.mp3",
+      "originalSha256": "300a3fa3a29489518c5a02661314badce60bcc8f17d90c63fa6e81fec8dcdb8b",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "回头|huí tóu": {
     "src": "./assets/speech/9d3d35d9b904bb3088c1.mp3",
@@ -218,7 +432,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏ为2ㄊㄡ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.025,
+      "originalSrc": "./assets/speech/9d3d35d9b904bb3088c1.mp3",
+      "originalSha256": "149ed3a89e12bf58165c63a3fdf503f30610cd836fc041ac425ec7de698abf72",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "叹气|tàn qì": {
     "src": "./assets/speech/d657bd8883a5cd44d469.mp3",
@@ -229,7 +453,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊㄢ4ㄑㄧ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.2259583333333333,
+      "originalSrc": "./assets/speech/d657bd8883a5cd44d469.mp3",
+      "originalSha256": "840d007b131832596447d3be5b44a69f78ee728eb427c891e742938ce2cb472d",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "喘气|chuǎn qì": {
     "src": "./assets/speech/9739d425e39a7e293e4a.mp3",
@@ -240,7 +474,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔ万3ㄑㄧ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.2259583333333333,
+      "originalSrc": "./assets/speech/9739d425e39a7e293e4a.mp3",
+      "originalSha256": "526178b6ab90420766b542704ba6ae2e05b4843e076c81f105a98d8d426ce01a",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "吵架|chǎo jià": {
     "src": "./assets/speech/f8bf7e94f4ab332a88f1.mp3",
@@ -251,7 +495,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔㄠ3ㄐ压4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/f8bf7e94f4ab332a88f1.mp3",
+      "originalSha256": "eb2b2dc532646172ed7c281d8e927141d23009a0fada21e88e3e9c2675c9e74a",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "打架|dǎ jià": {
     "src": "./assets/speech/05310192f758c59769ad.mp3",
@@ -262,7 +516,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉㄚ3ㄐ压4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/05310192f758c59769ad.mp3",
+      "originalSha256": "a562cd886534e86d3550e8cb9dd8152428fe90df49a55602cf2bb86e9244af66",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "说|shuō": {
     "src": "./assets/speech/c599e3d0a4aebe0e28f9.mp3",
@@ -273,7 +537,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕ我1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.9,
+      "originalSrc": "./assets/speech/c599e3d0a4aebe0e28f9.mp3",
+      "originalSha256": "510c49d4f053b5d5336b4c23a7fda247b5a7b721aca2dd0472e0e13440a33d8d",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "说话|shuō huà": {
     "src": "./assets/speech/a6e1876fa22525b81296.mp3",
@@ -284,18 +558,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕ我1ㄏ穵4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/a6e1876fa22525b81296.mp3",
+      "originalSha256": "770f9e71ed67418d18030f014d515cd33208e10c89d98e87b395d8dc4def3342",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "聊|liáo": {
-    "src": "./assets/speech/d51a4c38422a13acf35a.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-c196370f6ce60f66e32521e8.wav",
+    "duration": 0.6625,
     "hanzi": "聊",
     "pinyin": "liáo",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌ要2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/d51a4c38422a13acf35a.mp3",
+      "originalSha256": "5b5b87f2d366017f22ac102e847c86a9a6b7d984d39484a94c495d6b62607b5d",
+      "fadeStart": 0.6075,
+      "trimEnd": 0.6225,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 14580,
+      "preservedPrefixSha256": "cf9c8d8bbedd4a8177c74a448cde48cdcc8e50ca9914cc5f198da2e1a3a0be21",
+      "prefixMaxAbsoluteError": 1.1897418517037295e-07
+    }
   },
   "聊天|liáo tiān": {
     "src": "./assets/speech/8fd6c79c3c937b7ef082.mp3",
@@ -306,18 +603,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌ要2ㄊ言1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/8fd6c79c3c937b7ef082.mp3",
+      "originalSha256": "b738006c8ce7dde8950fd0a258a12c23b4c4737f9827879847a3501caedafbfd",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "开|kāi": {
-    "src": "./assets/speech/a338aa06d22223384c24.mp3",
-    "duration": 0.9,
+    "src": "./assets/speech/tail-424bfc2bc1da5c2efc994a7d.wav",
+    "duration": 0.7475,
     "hanzi": "开",
     "pinyin": "kāi",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄎㄞ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.9,
+      "originalSrc": "./assets/speech/a338aa06d22223384c24.mp3",
+      "originalSha256": "0dc731248e7969c124f431f3be35ccfa7c0898b5c2a28445b101d0dba37cd753",
+      "fadeStart": 0.6925,
+      "trimEnd": 0.7075,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16620,
+      "preservedPrefixSha256": "1a7f08ea3ffc1a07a216ffdea2ad0b5097178a9d67fecfb469f4f5259fc6c85e",
+      "prefixMaxAbsoluteError": 1.1894007911905646e-07
+    }
   },
   "打开|dǎ kāi": {
     "src": "./assets/speech/fe1ebe25244a7731b50d.mp3",
@@ -328,18 +648,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉㄚ3ㄎㄞ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/fe1ebe25244a7731b50d.mp3",
+      "originalSha256": "43b67b0e97e4e7931aa88548de52a47fe13d9260c95840650fbfc2ab75cfff70",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "关|guān": {
-    "src": "./assets/speech/bf75fa682714db85bec7.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-dcb37239e6f2b5bc4d975e9a.wav",
+    "duration": 0.7225,
     "hanzi": "关",
     "pinyin": "guān",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍ万1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/bf75fa682714db85bec7.mp3",
+      "originalSha256": "efd2b6f494ae21d9fdf8de0e08c3c92b8f7b53d17fd2e40c6683a29b9f7283b4",
+      "fadeStart": 0.6675,
+      "trimEnd": 0.6825,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16020,
+      "preservedPrefixSha256": "e820144d9c1c1cf2b8e37a070b3f0724986f519e374383a48009ab7d33687943",
+      "prefixMaxAbsoluteError": 1.1889278539456427e-07
+    }
   },
   "关闭|guān bì": {
     "src": "./assets/speech/4ce63d1442071ae42e98.mp3",
@@ -350,84 +693,185 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍ万1ㄅㄧ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/4ce63d1442071ae42e98.mp3",
+      "originalSha256": "de879ce1585542062558e8b6499bbbf28237653206d14264c80766da7407c0de",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "打|dǎ": {
-    "src": "./assets/speech/2158e55f4ad0631797a5.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-43796ce46cfad036a7ad0489.wav",
+    "duration": 0.6725,
     "hanzi": "打",
     "pinyin": "dǎ",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉㄚ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/2158e55f4ad0631797a5.mp3",
+      "originalSha256": "745c0ef3caac5f7f0adc9338a0274a02b1a68c7d1e90b68af126333f6982d1d8",
+      "fadeStart": 0.6175,
+      "trimEnd": 0.6325,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 14820,
+      "preservedPrefixSha256": "5e6afe485dbd45d5c0664abb364a3075c90d343627995d19855fbf62fad67813",
+      "prefixMaxAbsoluteError": 1.1888459994224831e-07
+    }
   },
   "扔|rēng": {
-    "src": "./assets/speech/df25524d4d75c01041d8.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-7697d0bc0f4d8473f6a65083.wav",
+    "duration": 0.7025,
     "hanzi": "扔",
     "pinyin": "rēng",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄖㄥ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/df25524d4d75c01041d8.mp3",
+      "originalSha256": "e6cd13868d3750b329ef4f1a75bd1e1d9ec619bff16c44f2c7c56ecf5f5469e2",
+      "fadeStart": 0.6475,
+      "trimEnd": 0.6625,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15540,
+      "preservedPrefixSha256": "0c569defac713862964462173d59681e6be65f4e6f09b6ea4a6b948b2e77cf2c",
+      "prefixMaxAbsoluteError": 1.1886004358530045e-07
+    }
   },
   "丢|diū": {
-    "src": "./assets/speech/7f6a30cb345c790955ca.mp3",
-    "duration": 0.825,
+    "src": "./assets/speech/tail-791c18410804bf0d6d1f7d2f.wav",
+    "duration": 0.6475,
     "hanzi": "丢",
     "pinyin": "diū",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉ又1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.825,
+      "originalSrc": "./assets/speech/7f6a30cb345c790955ca.mp3",
+      "originalSha256": "fa1e654150591783201da8d2a962761bc47aa4d2c814f15d2e85c3714b110265",
+      "fadeStart": 0.5925,
+      "trimEnd": 0.6075,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 14220,
+      "preservedPrefixSha256": "b6ee2b9fd2afbc006840176e37a3cf10d60acd71985a28e41e34be5da6f4dc4b",
+      "prefixMaxAbsoluteError": 1.1895463103428483e-07
+    }
   },
   "拿|ná": {
-    "src": "./assets/speech/dda39a87af3c3e652121.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-38c1a891d62726b9f4115811.wav",
+    "duration": 0.6725,
     "hanzi": "拿",
     "pinyin": "ná",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄋㄚ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/dda39a87af3c3e652121.mp3",
+      "originalSha256": "c327941850fa38e08330dd5607e0cbc17da0b445e90fd7e3eeaf058e67a146db",
+      "fadeStart": 0.6175,
+      "trimEnd": 0.6325,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 14820,
+      "preservedPrefixSha256": "f8a8a3b94a6bef7aef1897edb7ffa486bba30568de7b27f2a690eb8a187e501c",
+      "prefixMaxAbsoluteError": 1.189691829495132e-07
+    }
   },
   "取|qǔ": {
-    "src": "./assets/speech/cff68102ebf17c5db166.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-2a5a837c74f79506b3390a02.wav",
+    "duration": 0.7225,
     "hanzi": "取",
     "pinyin": "qǔ",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄑㄩ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/cff68102ebf17c5db166.mp3",
+      "originalSha256": "2add9441bdcc8fa50daa19bdfeef698250fe98a3dc9bec4810dc2b78af2e5d51",
+      "fadeStart": 0.6675,
+      "trimEnd": 0.6825,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16020,
+      "preservedPrefixSha256": "6f47325e935df521b470f5faf650054a025a7ee8586997dc0683226833adc2f1",
+      "prefixMaxAbsoluteError": 1.1895281204488128e-07
+    }
   },
   "握|wò": {
-    "src": "./assets/speech/339e2d3a3a97a9ecf9fa.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-625f0c25ecde3180ca62f753.wav",
+    "duration": 0.6725,
     "hanzi": "握",
     "pinyin": "wò",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "我4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/339e2d3a3a97a9ecf9fa.mp3",
+      "originalSha256": "3413784660a732625084028d6c88b8932113570ce2e268cf4441dd401ffc31bb",
+      "fadeStart": 0.6175,
+      "trimEnd": 0.6325,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 14820,
+      "preservedPrefixSha256": "dfb26277bdfb1dfd41a61c5666ce5ccb929c42285a9022a3f9247adb36a56ade",
+      "prefixMaxAbsoluteError": 1.1895826901309192e-07
+    }
   },
   "摸|mō": {
-    "src": "./assets/speech/b223de5b3a9786c99949.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-5b3ee2ef87f8f0054f6ddb66.wav",
+    "duration": 0.7025,
     "hanzi": "摸",
     "pinyin": "mō",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄇㄛ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/b223de5b3a9786c99949.mp3",
+      "originalSha256": "8d700f2cc4894e61ae56e0faa84f20c87755271cafe441380a742028cb23640b",
+      "fadeStart": 0.6475,
+      "trimEnd": 0.6625,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15540,
+      "preservedPrefixSha256": "e9d146753466e7a0a0ca2825ac8a54da4dceff06ff67ea87f6e64c0caba6a980",
+      "prefixMaxAbsoluteError": 1.1896190699189901e-07
+    }
   },
   "选择|xuǎn zé": {
     "src": "./assets/speech/b79e2e2da140e783c33b.mp3",
@@ -438,7 +882,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ元3ㄗㄜ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/b79e2e2da140e783c33b.mp3",
+      "originalSha256": "00983554e42f0903f2a7c0c8c00638214baed68ad88d01a53643a6f0a02da3a8",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "挑选|tiāo xuǎn": {
     "src": "./assets/speech/1403ad8a3ccb95788fd9.mp3",
@@ -449,62 +903,137 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊ要1ㄒ元3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.2,
+      "originalSrc": "./assets/speech/1403ad8a3ccb95788fd9.mp3",
+      "originalSha256": "67dae313ebb13e87e206cba7aac4fd71b9c7ff6c3dad7aaed1cd9f512aec812e",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "放|fàng": {
-    "src": "./assets/speech/a0a403bf995cc77cfc54.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-64bcf7a0d7c631a3dff7802d.wav",
+    "duration": 0.7275,
     "hanzi": "放",
     "pinyin": "fàng",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄈㄤ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/a0a403bf995cc77cfc54.mp3",
+      "originalSha256": "bc4407e079272bb63859584363abb25d60a7a3528eedc70b34f0d636cd17a566",
+      "fadeStart": 0.6725,
+      "trimEnd": 0.6875,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16140,
+      "preservedPrefixSha256": "423352c84ed0ca9c3d03d83872a6c46183331a283bd7d3c17186d6602bef93d3",
+      "prefixMaxAbsoluteError": 1.1893916962435469e-07
+    }
   },
   "举|jǔ": {
-    "src": "./assets/speech/f9d0115d417f5303f644.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-d660a995b1ed90afb8dfbf87.wav",
+    "duration": 0.6975,
     "hanzi": "举",
     "pinyin": "jǔ",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐㄩ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/f9d0115d417f5303f644.mp3",
+      "originalSha256": "eb5c0b231cccfb77325526f84c2229b58d06f8c7d92af6a2e73dfcc14b095f8e",
+      "fadeStart": 0.6425,
+      "trimEnd": 0.6575,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15420,
+      "preservedPrefixSha256": "b604557cf23f57fb840fd15f5ee806f7c5c762f69db13222a64a31d082117453",
+      "prefixMaxAbsoluteError": 1.1895099305547774e-07
+    }
   },
   "推|tuī": {
-    "src": "./assets/speech/fb49f86044e6e1e2ae97.mp3",
-    "duration": 0.825,
+    "src": "./assets/speech/tail-e391b39777c730484bca9672.wav",
+    "duration": 0.6725,
     "hanzi": "推",
     "pinyin": "tuī",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊ为1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.825,
+      "originalSrc": "./assets/speech/fb49f86044e6e1e2ae97.mp3",
+      "originalSha256": "d81e4e10e75c80705201a89ba724ea9bbbd3bcd0410421968f452a42334fb76c",
+      "fadeStart": 0.6175,
+      "trimEnd": 0.6325,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 14820,
+      "preservedPrefixSha256": "8728e96a83ad8c3b8f5be36a4afb1f83243605f6ac3e9c6c4126b12f7b4b0f63",
+      "prefixMaxAbsoluteError": 1.1897100193891674e-07
+    }
   },
   "拉|lā": {
-    "src": "./assets/speech/55beda5be29e7441209e.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-e11752e458df3e8427eeb364.wav",
+    "duration": 0.7025,
     "hanzi": "拉",
     "pinyin": "lā",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌㄚ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/55beda5be29e7441209e.mp3",
+      "originalSha256": "25ef7f2bd450a5d1cc2041cced773bb192efa7a8145f5f52b9620891bfbdb3b5",
+      "fadeStart": 0.6475,
+      "trimEnd": 0.6625,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15540,
+      "preservedPrefixSha256": "c2df0ef52cc4047f968fcd1e2ffb433304d7a017ab65553eb9dcfe960ecbb24b",
+      "prefixMaxAbsoluteError": 1.1891825124621391e-07
+    }
   },
   "摆|bǎi": {
-    "src": "./assets/speech/6cba21c417e218e0fe64.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-d6c2c698e2f8c5b1189f6628.wav",
+    "duration": 0.7375,
     "hanzi": "摆",
     "pinyin": "bǎi",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄅㄞ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/6cba21c417e218e0fe64.mp3",
+      "originalSha256": "373ec0c89076eaefdbc6b76868df350f21a6993a1daa56e9b8f8dc0b25549890",
+      "fadeStart": 0.6825,
+      "trimEnd": 0.6975,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16380,
+      "preservedPrefixSha256": "f372712e1497dad36b6d4b70c6a584adb5bed4832dd1f3cf825400c5f41ca15e",
+      "prefixMaxAbsoluteError": 1.189691829495132e-07
+    }
   },
   "切|qiē": {
     "src": "./assets/speech/c58ac1a88eb5fb099593.mp3",
@@ -515,7 +1044,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄑㄝ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/c58ac1a88eb5fb099593.mp3",
+      "originalSha256": "f3355a46bbb9d6b7f3cb9c42edd06daec5ae5c2e6e7ca95bb0027a6bbb0cc3e6",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "削|xiāo": {
     "src": "./assets/speech/dd968db98d29fb10cc1e.mp3",
@@ -526,18 +1065,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ要1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/dd968db98d29fb10cc1e.mp3",
+      "originalSha256": "18219b6d33024a1a8ccedd137acaf4b84fdd81789245db69b851127619a7324c",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "剪|jiǎn": {
-    "src": "./assets/speech/0d7b58290396d1e97625.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-d80622c3183efbf7bdfbb607.wav",
+    "duration": 0.6975,
     "hanzi": "剪",
     "pinyin": "jiǎn",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ言3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/0d7b58290396d1e97625.mp3",
+      "originalSha256": "9c2aae61f3d8af43ec74a649de8fe3fd00a3327b09f386f7b5e77dc4d2430d5a",
+      "fadeStart": 0.6425,
+      "trimEnd": 0.6575,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15420,
+      "preservedPrefixSha256": "051d8b0bf397f3295881229ae7628b41be771c7a933276707f2d258704df6be9",
+      "prefixMaxAbsoluteError": 1.1893598639289849e-07
+    }
   },
   "来|lái": {
     "src": "./assets/speech/7c0c607d51a99e6eb10f.mp3",
@@ -548,7 +1110,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌㄞ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/7c0c607d51a99e6eb10f.mp3",
+      "originalSha256": "7ca5196fc8eed1cfec812e172e19d054bafee3c8ff33ccb4ff74b31a560fdf58",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "过来|guò lái": {
     "src": "./assets/speech/792c38d4b1e567c9f233.mp3",
@@ -559,84 +1131,185 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍ我4ㄌㄞ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.0,
+      "originalSrc": "./assets/speech/792c38d4b1e567c9f233.mp3",
+      "originalSha256": "99948e9187ec6ef1787da62cf221dcc009336ca2307b31a68dca457add4101b0",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "去|qù": {
-    "src": "./assets/speech/30b1b6f7c0cfd7a1e221.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-ed77a97d0052449d257e9328.wav",
+    "duration": 0.7225,
     "hanzi": "去",
     "pinyin": "qù",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄑㄩ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/30b1b6f7c0cfd7a1e221.mp3",
+      "originalSha256": "f2150e3170aa634abca23e9dbac26d1116b00644545fbf58cccd7db48df12250",
+      "fadeStart": 0.6675,
+      "trimEnd": 0.6825,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16020,
+      "preservedPrefixSha256": "f67311a080534f95f97df27a4646396982163f81b65e0cbc5a9b9283ed26ebdf",
+      "prefixMaxAbsoluteError": 1.1893280316144228e-07
+    }
   },
   "走|zǒu": {
-    "src": "./assets/speech/ee47e5de18f0df7cf1d8.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-1553cf0a2d34941f625400a8.wav",
+    "duration": 0.7025,
     "hanzi": "走",
     "pinyin": "zǒu",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄗㄡ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/ee47e5de18f0df7cf1d8.mp3",
+      "originalSha256": "f7aa5a6d32f66b35af639ec311fe928b89fb386d8d2885bc2b6d4dd6e45b9e14",
+      "fadeStart": 0.6475,
+      "trimEnd": 0.6625,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15540,
+      "preservedPrefixSha256": "eb9bf6d022cb95a144979d409b4cce774112e9eb14f17952edd584c73fc9da00",
+      "prefixMaxAbsoluteError": 1.1894735507667065e-07
+    }
   },
   "跑|pǎo": {
-    "src": "./assets/speech/2ab33c55eb0ea9efe7ee.mp3",
-    "duration": 0.9,
+    "src": "./assets/speech/tail-3a93871bd9062d874c1307f0.wav",
+    "duration": 0.7225,
     "hanzi": "跑",
     "pinyin": "pǎo",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄆㄠ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.9,
+      "originalSrc": "./assets/speech/2ab33c55eb0ea9efe7ee.mp3",
+      "originalSha256": "0732fb09208c78d89e6ef62e659a3498dc7857b8a7b2aeff77d3f294a8f24bfd",
+      "fadeStart": 0.6675,
+      "trimEnd": 0.6825,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16020,
+      "preservedPrefixSha256": "bce2947b266431b0706c5be8deb0ff27ef17a33ad5cba57ea05cf05d23d05bd1",
+      "prefixMaxAbsoluteError": 1.1894735507667065e-07
+    }
   },
   "跳|tiào": {
-    "src": "./assets/speech/c06576d7030f4fab1d3a.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-f658b49de62306d200c38bdd.wav",
+    "duration": 0.6725,
     "hanzi": "跳",
     "pinyin": "tiào",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊ要4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/c06576d7030f4fab1d3a.mp3",
+      "originalSha256": "95c91f79b53f6ec915017ede0ac54b8053b2e51f1da87eb9ad8718f43acfb038",
+      "fadeStart": 0.6175,
+      "trimEnd": 0.6325,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 14820,
+      "preservedPrefixSha256": "4c3e346c0f767dd7dbe9c0372d1f051cc8d44f6a778d6baece173a305ff7f228",
+      "prefixMaxAbsoluteError": 1.1891734175151214e-07
+    }
   },
   "站|zhàn": {
-    "src": "./assets/speech/8b7145f5942bb1534868.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-21b3165835a82887ab4106be.wav",
+    "duration": 0.7025,
     "hanzi": "站",
     "pinyin": "zhàn",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄓㄢ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/8b7145f5942bb1534868.mp3",
+      "originalSha256": "36166fde8c1e224df86c5468788ee40fec753cfdcf03515517b04702f22c8780",
+      "fadeStart": 0.6475,
+      "trimEnd": 0.6625,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15540,
+      "preservedPrefixSha256": "64d6caf2441123aaa0f159c67056c49c04ffaed4bdba38bac0b5dfde1451b8a8",
+      "prefixMaxAbsoluteError": 1.189655449707061e-07
+    }
   },
   "坐|zuò": {
-    "src": "./assets/speech/fb77f6ecfc51c8b52648.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-d9c82b8f655138c43052415c.wav",
+    "duration": 0.7025,
     "hanzi": "坐",
     "pinyin": "zuò",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄗ我4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/fb77f6ecfc51c8b52648.mp3",
+      "originalSha256": "cca01824b69b552914da011b3e69e6e820dda18ea02d2cfc16ca0024ad1acb92",
+      "fadeStart": 0.6475,
+      "trimEnd": 0.6625,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15540,
+      "preservedPrefixSha256": "d998af7950d69ff3b863ce00de9613cbb987ef52f176ae58cb10582071ffcd60",
+      "prefixMaxAbsoluteError": 1.1894917406607419e-07
+    }
   },
   "到|dào": {
-    "src": "./assets/speech/cbb1771122891a91873b.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-e6073c648daa05ecc7ee7780.wav",
+    "duration": 0.6725,
     "hanzi": "到",
     "pinyin": "dào",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉㄠ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/cbb1771122891a91873b.mp3",
+      "originalSha256": "cb2472aa8492328f9a9de5dfbbb5e6f5758bc606f16bd43b7007d49709c3af71",
+      "fadeStart": 0.6175,
+      "trimEnd": 0.6325,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 14820,
+      "preservedPrefixSha256": "cecaf683ec689b7af605d2d9936d23787039753dcb4f9cc9f6da9b396f6af1d8",
+      "prefixMaxAbsoluteError": 1.1897100193891674e-07
+    }
   },
   "回来|huí lái": {
     "src": "./assets/speech/ff3c3ea84c0aa22d564a.mp3",
@@ -647,7 +1320,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏ为2ㄌㄞ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/ff3c3ea84c0aa22d564a.mp3",
+      "originalSha256": "df8674e790126fc7072e779fc90c6462eef9f435a842563cc0cdc7c59a20198d",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "回去|huí qù": {
     "src": "./assets/speech/15b7847081a7fdf0dcf4.mp3",
@@ -658,7 +1341,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏ为2ㄑㄩ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/15b7847081a7fdf0dcf4.mp3",
+      "originalSha256": "561db13bba45845e7d3e9555b5db3a648089c7c774a953eecdaa5a6073c45193",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "回家|huí jiā": {
     "src": "./assets/speech/f88c1b8b4e839d0d89af.mp3",
@@ -669,7 +1362,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏ为2ㄐ压1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/f88c1b8b4e839d0d89af.mp3",
+      "originalSha256": "ec277b06715d704a2b719b696d1cb5be4f99d7a0d20c436e6005560395b135c7",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "出来|chū lái": {
     "src": "./assets/speech/72c15261e0cd1c8850f6.mp3",
@@ -680,7 +1383,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔㄨ1ㄌㄞ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/72c15261e0cd1c8850f6.mp3",
+      "originalSha256": "a674335045d2e6ddba1ab1847bfbe7d0bd276b51cda9871bb4501a51a95114c4",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "出去|chū qù": {
     "src": "./assets/speech/740881cad9144409d7a8.mp3",
@@ -691,7 +1404,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔㄨ1ㄑㄩ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/740881cad9144409d7a8.mp3",
+      "originalSha256": "e3ec26fac3747e691cbc3840b3253b24e2f2d973b9b264f6b6efaa6a707abad1",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "进来|jìn lái": {
     "src": "./assets/speech/c003c8d899c70cd0b235.mp3",
@@ -702,7 +1425,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ阴4ㄌㄞ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/c003c8d899c70cd0b235.mp3",
+      "originalSha256": "ba9db01cbe5b91f243ab9790c0664fef1cec023eca5ab01d15c2a9e70bf93bec",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "进去|jìn qù": {
     "src": "./assets/speech/7e25d9557a31f545d068.mp3",
@@ -713,7 +1446,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ阴4ㄑㄩ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/7e25d9557a31f545d068.mp3",
+      "originalSha256": "2d1e13a4a3b0882fcdbc8aa2e086f6370110ef603d686b5549c37f6e08f4c7b5",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "出门|chū mén": {
     "src": "./assets/speech/8c1a09beb31cc72113b5.mp3",
@@ -724,18 +1467,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔㄨ1ㄇㄣ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/8c1a09beb31cc72113b5.mp3",
+      "originalSha256": "98284350da87b8db76633753a98bc30eb0a3db901b3f4a63b1afd9119e93e190",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "逛|guàng": {
-    "src": "./assets/speech/c9d0055faa88959b079a.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-322a99801f0c4effa88299b5.wav",
+    "duration": 0.7025,
     "hanzi": "逛",
     "pinyin": "guàng",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍ王4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/c9d0055faa88959b079a.mp3",
+      "originalSha256": "39020e1888c1339cf98e53f717f49c37de27c730f229158b05bbea482c80987e",
+      "fadeStart": 0.6475,
+      "trimEnd": 0.6625,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15540,
+      "preservedPrefixSha256": "8a37fe09222a1836e63c07177fc1d65661d08c8fa46d953fc869ea31a4858ebf",
+      "prefixMaxAbsoluteError": 1.1897407148353523e-07
+    }
   },
   "赶上|gǎn shàng": {
     "src": "./assets/speech/0e5f921215606d6cc763.mp3",
@@ -746,18 +1512,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍㄢ3ㄕㄤ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/0e5f921215606d6cc763.mp3",
+      "originalSha256": "354f28d92051c9642934c54f0ad1c143545e1ccd9ea6d11dad57c81db54c5ccb",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "停|tíng": {
-    "src": "./assets/speech/01dea61840256538bd3c.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-6ed7072b213cf04eb5d9a63d.wav",
+    "duration": 0.6925,
     "hanzi": "停",
     "pinyin": "tíng",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊ应2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/01dea61840256538bd3c.mp3",
+      "originalSha256": "bf651f7ce7cd6898b987f7a00be51a2b3712385645c13e941a4c2b59ea514d7f",
+      "fadeStart": 0.6375,
+      "trimEnd": 0.6525,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15300,
+      "preservedPrefixSha256": "4e8c8c4716b458fbe666ed14027ac1517f9bd18477c16a072ce7b11c15b6f332",
+      "prefixMaxAbsoluteError": 1.1894735507667065e-07
+    }
   },
   "离开|lí kāi": {
     "src": "./assets/speech/93849f033e86a092a90e.mp3",
@@ -768,7 +1557,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌㄧ2ㄎㄞ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.025,
+      "originalSrc": "./assets/speech/93849f033e86a092a90e.mp3",
+      "originalSha256": "7eb5883f4f06dc5ec3c9007e5d65b9c85f61b076b9c64b514036a2fd66e6df4a",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "集合|jí hé": {
     "src": "./assets/speech/d5cbe8051dab9808b4f8.mp3",
@@ -779,7 +1578,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐㄧ2ㄏㄜ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/d5cbe8051dab9808b4f8.mp3",
+      "originalSha256": "902f3e6cfa74716c5b509477177e9c1dba7259bff8e5c841b2a1738c58176fac",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "散步|sàn bù": {
     "src": "./assets/speech/b4879c79ea7fa41586dc.mp3",
@@ -790,7 +1599,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄙㄢ4ㄅㄨ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.175,
+      "originalSrc": "./assets/speech/b4879c79ea7fa41586dc.mp3",
+      "originalSha256": "9a11900c2279d4058c5bf12eb45599739ecd45415052a2db0a94798c03203e14",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "旅游|lǚ yóu": {
     "src": "./assets/speech/4067088a390f9f2b216b.mp3",
@@ -801,7 +1620,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌㄩ3又2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.025,
+      "originalSrc": "./assets/speech/4067088a390f9f2b216b.mp3",
+      "originalSha256": "7e0e8aac816494cc2ffaedc49c6771a1abfdecb2ad59ef034cacf090d742f5d8",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "上车|shàng chē": {
     "src": "./assets/speech/5b8b5ffb488f2a04d3fb.mp3",
@@ -812,7 +1641,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕㄤ4ㄔㄜ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/5b8b5ffb488f2a04d3fb.mp3",
+      "originalSha256": "573348a04cd10a8198a9255ffe3353513e78ee9f81bc24f3e0018931d8805a6f",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "下车|xià chē": {
     "src": "./assets/speech/9a1f4e19c4e94e4f920b.mp3",
@@ -823,7 +1662,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ压4ㄔㄜ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/9a1f4e19c4e94e4f920b.mp3",
+      "originalSha256": "fab49a0fa206d2412c794916986fca9c2f628e96980548dba361af19978107fb",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "坐车|zuò chē": {
     "src": "./assets/speech/a87705daa2d1a4764912.mp3",
@@ -834,7 +1683,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄗ我4ㄔㄜ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/a87705daa2d1a4764912.mp3",
+      "originalSha256": "bc0d30323d9dd2340b267f68190900f2c4807cdafdd600698f8f420866066e6b",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "骑车|qí chē": {
     "src": "./assets/speech/89112dd513e33772ef06.mp3",
@@ -845,7 +1704,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄑㄧ2ㄔㄜ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/89112dd513e33772ef06.mp3",
+      "originalSha256": "6bd5c2a672c477f1739644abefcf23827a839b4a74326fe83534cba6d149dc76",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "出发|chū fā": {
     "src": "./assets/speech/59c7e96e3c279ba5e56f.mp3",
@@ -856,7 +1725,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔㄨ1ㄈㄚ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/59c7e96e3c279ba5e56f.mp3",
+      "originalSha256": "a3e91f7a7065a1b8d7ec373f5ab963e70599a218c29965d73e1155901b97e957",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "到达|dào dá": {
     "src": "./assets/speech/2cdfe7d51bddf3359f0d.mp3",
@@ -867,7 +1746,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉㄠ4ㄉㄚ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/2cdfe7d51bddf3359f0d.mp3",
+      "originalSha256": "34b3560b79f1b24186285afbc504dea89b011030eb4c0cc205da328ab00dc7a7",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "哭|kū": {
     "src": "./assets/speech/4d5ecd6900b2f6ea74a8.mp3",
@@ -878,18 +1767,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄎㄨ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.9,
+      "originalSrc": "./assets/speech/4d5ecd6900b2f6ea74a8.mp3",
+      "originalSha256": "1167c1249ec107b965b3ebd3a11aca35124464c2530529b8028e2aec072d8a5d",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "笑|xiào": {
-    "src": "./assets/speech/1b17f6dc60596d47d75d.mp3",
-    "duration": 0.9,
+    "src": "./assets/speech/tail-f232473780413356240ea3b8.wav",
+    "duration": 0.7825,
     "hanzi": "笑",
     "pinyin": "xiào",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ要4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.9,
+      "originalSrc": "./assets/speech/1b17f6dc60596d47d75d.mp3",
+      "originalSha256": "c5225663238e8eb397188e3c2a4cc02416eb178e5cbc57492e7608033293938a",
+      "fadeStart": 0.7275,
+      "trimEnd": 0.7425,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 17460,
+      "preservedPrefixSha256": "f0071cb634b0a26c2de425e901146af2bc7d0ee2b8850c4984821b3822108bfd",
+      "prefixMaxAbsoluteError": 1.1886731954291463e-07
+    }
   },
   "微笑|wēi xiào": {
     "src": "./assets/speech/0883b382784ec9c9e53e.mp3",
@@ -900,18 +1812,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "为1ㄒ要4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/0883b382784ec9c9e53e.mp3",
+      "originalSha256": "fa40a33f74eaa1d61f3a94ed66c778d6b6ce91ab789dc698dfeb54ed4b476ece",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "忘|wàng": {
-    "src": "./assets/speech/7d1eb23be822fe499bbe.mp3",
-    "duration": 0.825,
+    "src": "./assets/speech/tail-e7384d4978cd369920b2ac99.wav",
+    "duration": 0.6525,
     "hanzi": "忘",
     "pinyin": "wàng",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "王4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.825,
+      "originalSrc": "./assets/speech/7d1eb23be822fe499bbe.mp3",
+      "originalSha256": "46d0aed10b0ba5a20eaa9236f2ff24558c14a512a3c977a0e6158eb673bb9312",
+      "fadeStart": 0.5975,
+      "trimEnd": 0.6125,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 14340,
+      "preservedPrefixSha256": "3bd465cb2d137c1660130d10306cf0fa9b97010a1dbb536e781ea452561c9610",
+      "prefixMaxAbsoluteError": 1.1894735507667065e-07
+    }
   },
   "记住|jì zhù": {
     "src": "./assets/speech/29eb0e07dd10b3620ebd.mp3",
@@ -922,7 +1857,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐㄧ4ㄓㄨ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/29eb0e07dd10b3620ebd.mp3",
+      "originalSha256": "da7dbfc71731362a34c010f4725966143fcf4dc9179af60bb2f9a500519c689d",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "觉得|jué de": {
     "src": "./assets/speech/022ee24538d616f52564.mp3",
@@ -933,7 +1878,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ月2ㄉㄜ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/022ee24538d616f52564.mp3",
+      "originalSha256": "35f93c6a3315bf41a4bb2b8cffd1f27b5da4378fa5e6553e7aa4d0219ab48251",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "喜欢|xǐ huan": {
     "src": "./assets/speech/9b414ca346c64f3b048e.mp3",
@@ -944,7 +1899,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒㄧ3ㄏ万5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/9b414ca346c64f3b048e.mp3",
+      "originalSha256": "d2fd8bd7bea87735aa2551402dfe60424457165e721379ea5c8cc9eaa0714157",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "担心|dān xīn": {
     "src": "./assets/speech/3cdb4110c804243847d6.mp3",
@@ -955,7 +1920,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉㄢ1ㄒ阴1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/3cdb4110c804243847d6.mp3",
+      "originalSha256": "02daed1d0b9ddf378e45143a7257ee9176760925705cbac04f7f5e49d4cc7c34",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "放心|fàng xīn": {
     "src": "./assets/speech/9128487e12b44da188f1.mp3",
@@ -966,7 +1941,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄈㄤ4ㄒ阴1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.175,
+      "originalSrc": "./assets/speech/9128487e12b44da188f1.mp3",
+      "originalSha256": "49f8ba49afaab3dccdbe55645a1e85f69bd98f13990f32527b7dd65c6aca3eb4",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "感动|gǎn dòng": {
     "src": "./assets/speech/efb2aa02ec5d764b8cb0.mp3",
@@ -977,7 +1962,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍㄢ3ㄉ中4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/efb2aa02ec5d764b8cb0.mp3",
+      "originalSha256": "7cfc668dcb42665849e5d7c5a7bcb73beb43b8bfd6a8d4afbc163eb77c5e9035",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "感谢|gǎn xiè": {
     "src": "./assets/speech/d59f0d60070e5e8ffba8.mp3",
@@ -988,7 +1983,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍㄢ3ㄒㄝ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/d59f0d60070e5e8ffba8.mp3",
+      "originalSha256": "12dc660c122d3209db910cbc85aa9e7bb92ed7357eba16d0d384f1f8a5cacfc3",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "着急|zháo jí": {
     "src": "./assets/speech/eeca6a86fe64a833833a.mp3",
@@ -999,7 +2004,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄓㄠ2ㄐㄧ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/eeca6a86fe64a833833a.mp3",
+      "originalSha256": "03df628a39be732d9c812c762947783995c096dd02d8f9a44a4f57a87a6498c0",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "同意|tóng yì": {
     "src": "./assets/speech/176bca88407d954c860c.mp3",
@@ -1010,7 +2025,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊ中2ㄧ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/176bca88407d954c860c.mp3",
+      "originalSha256": "16a38217c7e055a6f37b0261a7f0850239fcddbb2b1370210dfcdf5ed4c735f4",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "反对|fǎn duì": {
     "src": "./assets/speech/c98a2c90df51a8b29cdc.mp3",
@@ -1021,7 +2046,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄈㄢ3ㄉ为4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/c98a2c90df51a8b29cdc.mp3",
+      "originalSha256": "cef12e17dece756a04426317849e99c4f0737dc0a956104cdbc88923feffba6e",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "拒绝|jù jué": {
     "src": "./assets/speech/cbccbb6df6d8c85ab2a4.mp3",
@@ -1032,7 +2067,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐㄩ4ㄐ月2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/cbccbb6df6d8c85ab2a4.mp3",
+      "originalSha256": "1800d7686c6d42476fdff84a47d0d69ced4a42a37fd6a30caf90742c6105a4d5",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "明白|míng bai": {
     "src": "./assets/speech/4a433e66f4116c20d48e.mp3",
@@ -1043,7 +2088,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄇ应2ㄅㄞ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/4a433e66f4116c20d48e.mp3",
+      "originalSha256": "343602acc7ad0703a0218225a478c3de0a7dcafbed3ae851f3bb29c895e549e5",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "知道|zhī dào": {
     "src": "./assets/speech/f1358c7d0b8bcc715582.mp3",
@@ -1054,7 +2109,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄓ十1ㄉㄠ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.025,
+      "originalSrc": "./assets/speech/f1358c7d0b8bcc715582.mp3",
+      "originalSha256": "ab41d2d298d85d79f42ccab467e71e9c86dc0908d5220d66dc206c633cf13cea",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "希望|xī wàng": {
     "src": "./assets/speech/f2e5bc4f15b15fc4d24d.mp3",
@@ -1065,7 +2130,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒㄧ1王4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/f2e5bc4f15b15fc4d24d.mp3",
+      "originalSha256": "3233c9e17d3ed9ef643df5f8bdef02428f1843acd72595117682d6c5c0be1636",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "生活|shēng huó": {
     "src": "./assets/speech/2f20b4943567d012bcb7.mp3",
@@ -1076,18 +2151,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕㄥ1ㄏ我2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/2f20b4943567d012bcb7.mp3",
+      "originalSha256": "3b7911679c479e9ef692c1900ad5db297120adc1fb95dc78593b99232e884983",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "做|zuò": {
-    "src": "./assets/speech/f664c560f93a8e430ce2.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-16524ea1f9ac95ba351c620e.wav",
+    "duration": 0.7025,
     "hanzi": "做",
     "pinyin": "zuò",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄗ我4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/f664c560f93a8e430ce2.mp3",
+      "originalSha256": "aa1c8c6a65104cdf7708ad8a80fd65f398693ab3824bd5ae881f6683f627c16c",
+      "fadeStart": 0.6475,
+      "trimEnd": 0.6625,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15540,
+      "preservedPrefixSha256": "e6e64fe8acf66560cf61580dd0615d91cd211a183d2f8d699c0228b3d2000f89",
+      "prefixMaxAbsoluteError": 1.1891279427800328e-07
+    }
   },
   "做饭|zuò fàn": {
     "src": "./assets/speech/eea96451e4ec20e4a0bc.mp3",
@@ -1098,7 +2196,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄗ我4ㄈㄢ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/eea96451e4ec20e4a0bc.mp3",
+      "originalSha256": "ff7f2677251684430d253408510e508eeb97feef3c7d6f8a7710f38fc747c43e",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "做家务|zuò jiā wù": {
     "src": "./assets/speech/57dd68571dc812365b61.mp3",
@@ -1109,29 +2217,65 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄗ我4ㄐ压1ㄨ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.55,
+      "originalSrc": "./assets/speech/57dd68571dc812365b61.mp3",
+      "originalSha256": "d071649a022f281ee5faba36b1f8fd23ccce2ed9bb6c6327da55064af8d96653",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "干|gàn": {
-    "src": "./assets/speech/ad38167cd7864b51fc30.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-9603d1940be10ebf4bb3df7e.wav",
+    "duration": 0.7025,
     "hanzi": "干",
     "pinyin": "gàn",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍㄢ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/ad38167cd7864b51fc30.mp3",
+      "originalSha256": "9de74089c5989bf86243d82b6af6d1b234418efbf3ff3a858bfbcd2e0cdddbe0",
+      "fadeStart": 0.6475,
+      "trimEnd": 0.6625,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15540,
+      "preservedPrefixSha256": "1e2fbac753b4dc7b2f0d35ecbe44e3748704c99eabf07189c9203398fcbb9214",
+      "prefixMaxAbsoluteError": 1.1890369933098555e-07
+    }
   },
   "干|gān": {
-    "src": "./assets/speech/f6be240df8090cfd54c2.mp3",
-    "duration": 0.825,
+    "src": "./assets/speech/tail-50a6f66fa3bf731218ad8f07.wav",
+    "duration": 0.6725,
     "hanzi": "干",
     "pinyin": "gān",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍㄢ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.825,
+      "originalSrc": "./assets/speech/f6be240df8090cfd54c2.mp3",
+      "originalSha256": "79177c5937c575b031670dc46d533ee3e6eb93a93e5c79915275ce77dc60016d",
+      "fadeStart": 0.6175,
+      "trimEnd": 0.6325,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 14820,
+      "preservedPrefixSha256": "d494a5481bbba34a66de230f076d66a9c3120e6b69939902e9e3928d0b6b1881",
+      "prefixMaxAbsoluteError": 1.1888914741575718e-07
+    }
   },
   "收到|shōu dào": {
     "src": "./assets/speech/fdafe81b4123e18dbe4f.mp3",
@@ -1142,7 +2286,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕㄡ1ㄉㄠ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/fdafe81b4123e18dbe4f.mp3",
+      "originalSha256": "77f720f07fc7b4d80ded52bf871765ec3c33601c3323023e85e457e85ba07c8d",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "接到|jiē dào": {
     "src": "./assets/speech/a58bd5f9135aa34d031d.mp3",
@@ -1153,18 +2307,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐㄝ1ㄉㄠ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/a58bd5f9135aa34d031d.mp3",
+      "originalSha256": "f117d1cc6092fbc9697073467f224182ef655db0196125465afb455444507e63",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "找|zhǎo": {
-    "src": "./assets/speech/63c94b307c58eb4324b1.mp3",
-    "duration": 0.9,
+    "src": "./assets/speech/tail-7169a793bc250dff7afb0bf2.wav",
+    "duration": 0.7475,
     "hanzi": "找",
     "pinyin": "zhǎo",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄓㄠ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.9,
+      "originalSrc": "./assets/speech/63c94b307c58eb4324b1.mp3",
+      "originalSha256": "7729c4bc682cb0ca7a124159ed50dffe6cbe4d9cc2dc6ad98abe57f9bd55473d",
+      "fadeStart": 0.6925,
+      "trimEnd": 0.7075,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16620,
+      "preservedPrefixSha256": "d82ef7bc3ab47aff69321efc4320803a4ae3d120ccef0589cc829001ee695ed7",
+      "prefixMaxAbsoluteError": 1.1896190699189901e-07
+    }
   },
   "找到|zhǎo dào": {
     "src": "./assets/speech/c4b575caa627a9de412f.mp3",
@@ -1175,29 +2352,65 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄓㄠ3ㄉㄠ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/c4b575caa627a9de412f.mp3",
+      "originalSha256": "36d867a57206bd02cb2252d0618e8223a255de09dd2e81c01cb1da81f664bd59",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "要|yào": {
-    "src": "./assets/speech/165494d5294924e907a9.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-69ecffb7ae110c4707fcdf8f.wav",
+    "duration": 0.7025,
     "hanzi": "要",
     "pinyin": "yào",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "要4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/165494d5294924e907a9.mp3",
+      "originalSha256": "5a9e1a07534562f333b31f915f0c68323ab827634f2a2664959c5d97bac960cb",
+      "fadeStart": 0.6475,
+      "trimEnd": 0.6625,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15540,
+      "preservedPrefixSha256": "d0bc733d757bccd97c2e1f2f610b342ea9b44ad4b16762757b87437e7baa2ac3",
+      "prefixMaxAbsoluteError": 1.1895463103428483e-07
+    }
   },
   "醒|xǐng": {
-    "src": "./assets/speech/08f93bf9dc83b5e76624.mp3",
-    "duration": 0.9,
+    "src": "./assets/speech/tail-74fb29cf3e63da094b2df0a8.wav",
+    "duration": 0.7525,
     "hanzi": "醒",
     "pinyin": "xǐng",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ应3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.9,
+      "originalSrc": "./assets/speech/08f93bf9dc83b5e76624.mp3",
+      "originalSha256": "b5006ce449976a882afbe01496a0b4d895a1e21143907cb16c6b5b7e8abfdc8e",
+      "fadeStart": 0.6975,
+      "trimEnd": 0.7125,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16740,
+      "preservedPrefixSha256": "1f00b63a4fbf698a50439d43b7ea31352a495bc9a3df11b8c6dcfe91f2b0b4dc",
+      "prefixMaxAbsoluteError": 1.1891825124621391e-07
+    }
   },
   "早起|zǎo qǐ": {
     "src": "./assets/speech/985658dd613b1d525989.mp3",
@@ -1208,7 +2421,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄗㄠ2ㄑㄧ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.175,
+      "originalSrc": "./assets/speech/985658dd613b1d525989.mp3",
+      "originalSha256": "2dea8b4b630f075efb7d00b4d5b4ba9b40e41bc6ee27215ac0624117cf591e03",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "起床|qǐ chuáng": {
     "src": "./assets/speech/aa9093a4804bce1db968.mp3",
@@ -1219,7 +2442,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄑㄧ3ㄔ王2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/aa9093a4804bce1db968.mp3",
+      "originalSha256": "188be69d1de38fda7c8ebe757b816a5ffda910f854390eaa9ca80bfaf1397573",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "睡|shuì": {
     "src": "./assets/speech/fa30d7eead5d111c3bff.mp3",
@@ -1230,7 +2463,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕ为4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.9,
+      "originalSrc": "./assets/speech/fa30d7eead5d111c3bff.mp3",
+      "originalSha256": "e4f8c054b7ae6a7f02ad0e87a5100a0428fe1f52fc7999b4d06731eff4eb5953",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "睡觉|shuì jiào": {
     "src": "./assets/speech/5deb97fc47152992ed59.mp3",
@@ -1241,18 +2484,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕ为4ㄐ要4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/5deb97fc47152992ed59.mp3",
+      "originalSha256": "f1f4ec133ffb3a387e3e784c5bd3e37fe25928b59e31fbf4f417b6e33b33fea6",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "洗|xǐ": {
-    "src": "./assets/speech/1cc0fadf702d112fe571.mp3",
-    "duration": 0.9,
+    "src": "./assets/speech/tail-67645d7816cce2544ce0be60.wav",
+    "duration": 0.7375,
     "hanzi": "洗",
     "pinyin": "xǐ",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒㄧ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.9,
+      "originalSrc": "./assets/speech/1cc0fadf702d112fe571.mp3",
+      "originalSha256": "5bac6093d2cc3c4e901aa42e65ad26626fb34b5edea74ac254b03f7e34fcb65d",
+      "fadeStart": 0.6825,
+      "trimEnd": 0.6975,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16380,
+      "preservedPrefixSha256": "754e5caae6effe6f0d135430be7574877164c5ee9906bb49e7186f0a9de3e2e9",
+      "prefixMaxAbsoluteError": 1.1896963769686408e-07
+    }
   },
   "洗脸|xǐ liǎn": {
     "src": "./assets/speech/bec39569efdfb5960ee4.mp3",
@@ -1263,7 +2529,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒㄧ2ㄌ言3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/bec39569efdfb5960ee4.mp3",
+      "originalSha256": "85b0556d886e3ff7642222f8f15a4faabde4c8cc0d75b3ad91a53cc623fe003b",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "洗澡|xǐ zǎo": {
     "src": "./assets/speech/5ed9e9f32c4d476ca45a.mp3",
@@ -1274,7 +2550,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒㄧ2ㄗㄠ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/5ed9e9f32c4d476ca45a.mp3",
+      "originalSha256": "0030e546763f6870f4478d0a069240539945e777f7b4a4093aa3e5314a8d52c1",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "刷牙|shuā yá": {
     "src": "./assets/speech/a47791bc43588b589b35.mp3",
@@ -1285,7 +2571,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕ穵1压2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/a47791bc43588b589b35.mp3",
+      "originalSha256": "a4a80e3df1405f9d36b55ff44a3cf4227714da86e6212c175ffdc0e65c950f1b",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "漱口|shù kǒu": {
     "src": "./assets/speech/2d35080956a98bc9987a.mp3",
@@ -1296,7 +2592,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕㄨ4ㄎㄡ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/2d35080956a98bc9987a.mp3",
+      "originalSha256": "0c2458129f38681b0bf300aa8dd8651214f367b2e0c47608239e1e4273826476",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "化妆|huà zhuāng": {
     "src": "./assets/speech/68a2f343d42430e5ebd5.mp3",
@@ -1307,7 +2613,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏ穵4ㄓ王1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/68a2f343d42430e5ebd5.mp3",
+      "originalSha256": "5dd8302bbd9ae2da818f629dcdef5665a177fbe1a9e230e428a561f322030f0b",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "打扮|dǎ ban": {
     "src": "./assets/speech/c2c4011ece639d4c43f3.mp3",
@@ -1318,18 +2634,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉㄚ3ㄅㄢ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/c2c4011ece639d4c43f3.mp3",
+      "originalSha256": "0db4d0bf5aeeab6953b0f0089d2e74057632054ce3db3001fa1063890d7b6879",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "买|mǎi": {
-    "src": "./assets/speech/37c1c7bb2b911b30b170.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-4a8dd95e75bfa6f822fb425c.wav",
+    "duration": 0.7225,
     "hanzi": "买",
     "pinyin": "mǎi",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄇㄞ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/37c1c7bb2b911b30b170.mp3",
+      "originalSha256": "1a0781968f386be22c184b355edcd44707a734740a320328a94a6c44666c7d06",
+      "fadeStart": 0.6675,
+      "trimEnd": 0.6825,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16020,
+      "preservedPrefixSha256": "97007d205b7a1801eeb24fcb4ef981f87c567b4ad6571ca2beab82de00261eb3",
+      "prefixMaxAbsoluteError": 1.189555405289866e-07
+    }
   },
   "买东西|mǎi dōng xi": {
     "src": "./assets/speech/6172faeab81b41169bfe.mp3",
@@ -1340,29 +2679,65 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄇㄞ3ㄉ中1ㄒㄧ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.625,
+      "originalSrc": "./assets/speech/6172faeab81b41169bfe.mp3",
+      "originalSha256": "68cf715448b1a37e8cff926213fc0ddf872de978c78a375b3577a30a7d4c1768",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "玩|wán": {
-    "src": "./assets/speech/a1d58135dc9b3f687f72.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-e5326cbb1f6de47a6df28b58.wav",
+    "duration": 0.6975,
     "hanzi": "玩",
     "pinyin": "wán",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "万2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/a1d58135dc9b3f687f72.mp3",
+      "originalSha256": "e830cb03d2b19e113dd6b60cf79af9710b2a6509fb91362cfdff731d6cc2b752",
+      "fadeStart": 0.6425,
+      "trimEnd": 0.6575,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15420,
+      "preservedPrefixSha256": "8ef2409b4d822885d21b02383d990a23e2389202e9d6e2389ff0695512b71e3c",
+      "prefixMaxAbsoluteError": 1.1896190699189901e-07
+    }
   },
   "用|yòng": {
-    "src": "./assets/speech/a5fd42855b549c71bcf6.mp3",
-    "duration": 0.825,
+    "src": "./assets/speech/tail-9f8d279e2fe1c80f7137593b.wav",
+    "duration": 0.6625,
     "hanzi": "用",
     "pinyin": "yòng",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "用4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.825,
+      "originalSrc": "./assets/speech/a5fd42855b549c71bcf6.mp3",
+      "originalSha256": "6400ba81fb17fd28f835ebac63c6e79c2e5fbcb88133f3c3702db872bf079502",
+      "fadeStart": 0.6075,
+      "trimEnd": 0.6225,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 14580,
+      "preservedPrefixSha256": "8b83df3f7e6e4dc160a94a19a364b449379cc17694f7cc3e40df573e1fb365c1",
+      "prefixMaxAbsoluteError": 1.1894735507667065e-07
+    }
   },
   "使用|shǐ yòng": {
     "src": "./assets/speech/1bbbe47200b6053973c2.mp3",
@@ -1373,29 +2748,65 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕ十3用4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/1bbbe47200b6053973c2.mp3",
+      "originalSha256": "2a4c300bc23b4849e2ac0e585deb079a523e749dc7e5923382afdd85ae99096b",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "还|huán": {
-    "src": "./assets/speech/ff277c3976ae813b289b.mp3",
-    "duration": 0.9,
+    "src": "./assets/speech/tail-d302a6647079ba0d3a2bde74.wav",
+    "duration": 0.7525,
     "hanzi": "还",
     "pinyin": "huán",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏ万2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.9,
+      "originalSrc": "./assets/speech/ff277c3976ae813b289b.mp3",
+      "originalSha256": "88938a538bf805b44959f74c51eee0845716775f621de96f88b4a967d6a2a96b",
+      "fadeStart": 0.6975,
+      "trimEnd": 0.7125,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16740,
+      "preservedPrefixSha256": "3038e38b219bb97fa8605fe90bb8f5ee77f003e326021bd018593265ee3c356a",
+      "prefixMaxAbsoluteError": 1.1897463991772383e-07
+    }
   },
   "还|hái": {
-    "src": "./assets/speech/70c74d2d06c024a1152d.mp3",
-    "duration": 0.825,
+    "src": "./assets/speech/tail-cf9470ef3f16acecdb2bddf5.wav",
+    "duration": 0.7375,
     "hanzi": "还",
     "pinyin": "hái",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏㄞ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.825,
+      "originalSrc": "./assets/speech/70c74d2d06c024a1152d.mp3",
+      "originalSha256": "6ecf2399a44eb668d96b9c013ecee9e9a7e7ec2b98af40e0ff197c36fdaafe73",
+      "fadeStart": 0.6825,
+      "trimEnd": 0.6975,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16380,
+      "preservedPrefixSha256": "6730e12309985d2d58e6596e360017d58916f30fcb2c277b665acd3aab39d112",
+      "prefixMaxAbsoluteError": 1.189691829495132e-07
+    }
   },
   "还给|huán gěi": {
     "src": "./assets/speech/c75321c004903336dd12.mp3",
@@ -1406,18 +2817,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏ万2ㄍㄟ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/c75321c004903336dd12.mp3",
+      "originalSha256": "bc36f53bafc9b60055cdbf5a13af4690ceff635be6c726552047e8a0f22d2633",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "借|jiè": {
-    "src": "./assets/speech/e96387aba624c9d674a0.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-5bdc06d788b782193a063ef7.wav",
+    "duration": 0.7025,
     "hanzi": "借",
     "pinyin": "jiè",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐㄝ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/e96387aba624c9d674a0.mp3",
+      "originalSha256": "ded4d52342e16700be2cb8a2198de0213675e8b691b65db6da62714697266df0",
+      "fadeStart": 0.6475,
+      "trimEnd": 0.6625,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15540,
+      "preservedPrefixSha256": "23c8f6ba9ca776afd7bd4b4d8b53607dd7dd4cad0a03e62b0b08d169d52a08e9",
+      "prefixMaxAbsoluteError": 1.1894735507667065e-07
+    }
   },
   "借给|jiè gěi": {
     "src": "./assets/speech/2a07db11fbade3f52905.mp3",
@@ -1428,7 +2862,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐㄝ4ㄍㄟ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/2a07db11fbade3f52905.mp3",
+      "originalSha256": "f434dcaafb555b52b52f86f7448a25e468e78623ce419539b40fdda615d484b9",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "休息|xiū xi": {
     "src": "./assets/speech/c8927334a4163da07ec7.mp3",
@@ -1439,7 +2883,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ又1ㄒㄧ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/c8927334a4163da07ec7.mp3",
+      "originalSha256": "dea8887d12e993612750cc527e65bb985257be3e59af69efc2c8af9d7914c12a",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "打扫|dǎ sǎo": {
     "src": "./assets/speech/17be6a40b1b467e936de.mp3",
@@ -1450,7 +2904,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉㄚ2ㄙㄠ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/17be6a40b1b467e936de.mp3",
+      "originalSha256": "8713a64be82804fdc8631c866a89e4898712e493af8d053adfaca5b7d13e02f1",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "收拾|shōu shi": {
     "src": "./assets/speech/ae6492d252c25361c3ab.mp3",
@@ -1461,7 +2925,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕㄡ1ㄕ十5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/ae6492d252c25361c3ab.mp3",
+      "originalSha256": "46312ed2330dc9fb01d148a1d4ce5e9b87b6dd343e39509cfd22257ae2d77db1",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "整理|zhěng lǐ": {
     "src": "./assets/speech/5123c1c5b02a4a2413a6.mp3",
@@ -1472,7 +2946,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄓㄥ2ㄌㄧ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/5123c1c5b02a4a2413a6.mp3",
+      "originalSha256": "2e535f9f644b3ecd2a24b430d6f55bf30a853344b49258c762f70c3d692147a9",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "搬家|bān jiā": {
     "src": "./assets/speech/0aaf7b5e52e05e4aff7a.mp3",
@@ -1483,7 +2967,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄅㄢ1ㄐ压1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/0aaf7b5e52e05e4aff7a.mp3",
+      "originalSha256": "756c50d72e970cc185885baf77e8ba4214753acbfd6b66858541026f1401ef16",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "预订|yù dìng": {
     "src": "./assets/speech/aa04d8864f21d7706416.mp3",
@@ -1494,7 +2988,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄩ4ㄉ应4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.175,
+      "originalSrc": "./assets/speech/aa04d8864f21d7706416.mp3",
+      "originalSha256": "9b1398eadec275a6e6968ef01275a19f7eca1a5bda9c28a0c5001217e191a10b",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "刷卡|shuā kǎ": {
     "src": "./assets/speech/f8f7d1683daeee06d026.mp3",
@@ -1505,7 +3009,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕ穵1ㄎㄚ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/f8f7d1683daeee06d026.mp3",
+      "originalSha256": "8f086407ddc7dbc882e13fcab407b29e3480b68b3afc174e595d47eea446eac7",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "穿|chuān": {
     "src": "./assets/speech/86626785ee8022632ea5.mp3",
@@ -1516,7 +3030,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔ万1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.9,
+      "originalSrc": "./assets/speech/86626785ee8022632ea5.mp3",
+      "originalSha256": "12b0bb4845b1a4e34b96154f1483482379d524dab42f646bbf678ea6f24e0e3f",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "脱|tuō": {
     "src": "./assets/speech/81d37533dd18f8d9aee9.mp3",
@@ -1527,18 +3051,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊ我1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.9,
+      "originalSrc": "./assets/speech/81d37533dd18f8d9aee9.mp3",
+      "originalSha256": "eeccc3c10512e010fce07bb7d0b49edf4a9cfa4e6973a5b10ed9bd9dda660c7a",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "戴|dài": {
-    "src": "./assets/speech/4c22a51d9807d2a6c4f9.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-8e171923130cf9b37c22035c.wav",
+    "duration": 0.6725,
     "hanzi": "戴",
     "pinyin": "dài",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉㄞ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/4c22a51d9807d2a6c4f9.mp3",
+      "originalSha256": "ef643398831c88be3577beb8bfb58bacfc9b57da4fea64f020c3776a95a8c362",
+      "fadeStart": 0.6175,
+      "trimEnd": 0.6325,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 14820,
+      "preservedPrefixSha256": "b61b3a825f89060a2474e4d1c1e575d3ac4df8a11107cb5f93ae13f0071e429e",
+      "prefixMaxAbsoluteError": 1.1896190699189901e-07
+    }
   },
   "吃|chī": {
     "src": "./assets/speech/dec19a6f44051f4758c6.mp3",
@@ -1549,7 +3096,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔ十1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.9,
+      "originalSrc": "./assets/speech/dec19a6f44051f4758c6.mp3",
+      "originalSha256": "cbf0791ac34a2fcba581f2ac2ab1713f63c7178df5ec9d93e5b8f32c92cce462",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "吃饭|chī fàn": {
     "src": "./assets/speech/e781b6250b080142ee4a.mp3",
@@ -1560,29 +3117,65 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔ十1ㄈㄢ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.175,
+      "originalSrc": "./assets/speech/e781b6250b080142ee4a.mp3",
+      "originalSha256": "3be042596b3b9aa3e579db661575a276a29d585ab0fdd31e2eece273f81875d3",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "尝|cháng": {
-    "src": "./assets/speech/42296d7bd138b9c81c8a.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-22e3929a157d748f3cfb7b1e.wav",
+    "duration": 0.6975,
     "hanzi": "尝",
     "pinyin": "cháng",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔㄤ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/42296d7bd138b9c81c8a.mp3",
+      "originalSha256": "51f80b387c7b2d5ecc443e1871ed188a7b196292707ec1ee5b3feb453805c6fa",
+      "fadeStart": 0.6425,
+      "trimEnd": 0.6575,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15420,
+      "preservedPrefixSha256": "a5cd454b9c1d6505c968a92b1e2ffc12e52071c63d92587bd51259ad9cdf318d",
+      "prefixMaxAbsoluteError": 1.1894917406607419e-07
+    }
   },
   "喝|hē": {
-    "src": "./assets/speech/8a11807778db5dfc5966.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-6d1e1420808cb05dcbb38b5c.wav",
+    "duration": 0.7375,
     "hanzi": "喝",
     "pinyin": "hē",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏㄜ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/8a11807778db5dfc5966.mp3",
+      "originalSha256": "b2ba43eb1d1b98a83128e7c234da8bc0ae908ce11a9fe7bdf479ed9f1fa34e75",
+      "fadeStart": 0.6825,
+      "trimEnd": 0.6975,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16380,
+      "preservedPrefixSha256": "a8ef2bca835f5f5079435b1842b9a47d49e3cb432c42c66277a94aa9e427a967",
+      "prefixMaxAbsoluteError": 1.1896190699189901e-07
+    }
   },
   "减肥|jiǎn féi": {
     "src": "./assets/speech/c3aa305a8e1737a1c42a.mp3",
@@ -1593,18 +3186,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ言3ㄈㄟ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/c3aa305a8e1737a1c42a.mp3",
+      "originalSha256": "619796eb9465868630bb79f18a5732a3378cf84f292cc188de297d72263f679e",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "住|zhù": {
-    "src": "./assets/speech/e37ff95c1af8faea7210.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-96575271e74237d5eefd02ff.wav",
+    "duration": 0.7025,
     "hanzi": "住",
     "pinyin": "zhù",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄓㄨ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/e37ff95c1af8faea7210.mp3",
+      "originalSha256": "d57a0de14ee3806f8c7d65f8632a99e9a108af284822d74494ab8c1c55d3f191",
+      "fadeStart": 0.6475,
+      "trimEnd": 0.6625,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15540,
+      "preservedPrefixSha256": "c08ed86e078e0ab363a7ea18d8de3c0453e59e48f61a9659880b4315e3dc9dcd",
+      "prefixMaxAbsoluteError": 1.1896736396010965e-07
+    }
   },
   "住在|zhù zài": {
     "src": "./assets/speech/5fd0714da3e07c98fb26.mp3",
@@ -1615,40 +3231,89 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄓㄨ4ㄗㄞ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/5fd0714da3e07c98fb26.mp3",
+      "originalSha256": "e0a73b02d7499640d49102d6187d9c9d7d52c5a5190f5770103eaa71361c4751",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "姓|xìng": {
-    "src": "./assets/speech/6e6e9122e020d652d254.mp3",
-    "duration": 0.925,
+    "src": "./assets/speech/tail-7a22b5826194b70ded2947c5.wav",
+    "duration": 0.7475,
     "hanzi": "姓",
     "pinyin": "xìng",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ应4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.925,
+      "originalSrc": "./assets/speech/6e6e9122e020d652d254.mp3",
+      "originalSha256": "d7722881aa0a65cda61e24e64c9549b4b595c34eae38177e25be2302268e794f",
+      "fadeStart": 0.6925,
+      "trimEnd": 0.7075,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16620,
+      "preservedPrefixSha256": "bfb7aa6f7f901cd682c95cbeefd173bf61dec2ba22bb141c2b91230fd4f1b21c",
+      "prefixMaxAbsoluteError": 1.1890551832038909e-07
+    }
   },
   "叫|jiào": {
-    "src": "./assets/speech/c1dbbfcd6db156acf33e.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-5551a465f9bc10997e4cd768.wav",
+    "duration": 0.7275,
     "hanzi": "叫",
     "pinyin": "jiào",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ要4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/c1dbbfcd6db156acf33e.mp3",
+      "originalSha256": "14143a7c51c4e33e9479351b6c8138c9a1f2c7fb6b1dd72739afaa180b7e1465",
+      "fadeStart": 0.6725,
+      "trimEnd": 0.6875,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16140,
+      "preservedPrefixSha256": "15090113265591392dac79541db7968505b1c4d93b5ecccfa6585d0bf9be6216",
+      "prefixMaxAbsoluteError": 1.1893325790879317e-07
+    }
   },
   "等|děng": {
-    "src": "./assets/speech/4e426c719b76a610f8cc.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-3028bad0877b019c93bf2254.wav",
+    "duration": 0.6725,
     "hanzi": "等",
     "pinyin": "děng",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉㄥ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/4e426c719b76a610f8cc.mp3",
+      "originalSha256": "a332258061bbd756e9f6e56ca19d92cfab784fbdd8db9e30c5fade13dd6eca47",
+      "fadeStart": 0.6175,
+      "trimEnd": 0.6325,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 14820,
+      "preservedPrefixSha256": "3b2d413645124831f3ea825e7fa527917edc38a4c50f06a7614a52ba8cdacac3",
+      "prefixMaxAbsoluteError": 1.1895826901309192e-07
+    }
   },
   "参加|cān jiā": {
     "src": "./assets/speech/e1a88c63664a7c133b71.mp3",
@@ -1659,7 +3324,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄘㄢ1ㄐ压1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/e1a88c63664a7c133b71.mp3",
+      "originalSha256": "6d6ab4629489e8d7a6693b3ed8c8b0b9e64e39bcd657ba92cd1d370c439e2946",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "认识|rèn shi": {
     "src": "./assets/speech/3eca3ba24651bd732fb6.mp3",
@@ -1670,7 +3345,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄖㄣ4ㄕ十5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/3eca3ba24651bd732fb6.mp3",
+      "originalSha256": "20d5a94c44ff8d42ff2c03164871c4f95a01fbf7522de6cf709bcab6416e249d",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "碰见|pèng jiàn": {
     "src": "./assets/speech/39367d4ec37b69d3fd16.mp3",
@@ -1681,7 +3366,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄆㄥ4ㄐ言4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/39367d4ec37b69d3fd16.mp3",
+      "originalSha256": "a9cc3bb34f99ab3ff4fdd35d545d93da73f14316ab0498dc05871929e57074b4",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "介绍|jiè shào": {
     "src": "./assets/speech/4055d9a14a828c02764c.mp3",
@@ -1692,7 +3387,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐㄝ4ㄕㄠ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/4055d9a14a828c02764c.mp3",
+      "originalSha256": "11c524c139ce287ba6a1735f7574a50fb5da4c578db816ab5b5fc3d791b2870a",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "请客|qǐng kè": {
     "src": "./assets/speech/9761b29dd6813510e632.mp3",
@@ -1703,18 +3408,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄑ应3ㄎㄜ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/9761b29dd6813510e632.mp3",
+      "originalSha256": "5e5967cb5628ccb4a5e3a4552d5438adc8d4df5b68efc6e82316d9b5c6817bf8",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "送|sòng": {
-    "src": "./assets/speech/1d422c7f8391637c2b31.mp3",
-    "duration": 0.9,
+    "src": "./assets/speech/tail-690712775361b7be02141c59.wav",
+    "duration": 0.7525,
     "hanzi": "送",
     "pinyin": "sòng",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄙ中4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.9,
+      "originalSrc": "./assets/speech/1d422c7f8391637c2b31.mp3",
+      "originalSha256": "f836db8afd898efe1ae32c733e4bec63a709040466ac9d634131e06da13caf17",
+      "fadeStart": 0.6975,
+      "trimEnd": 0.7125,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16740,
+      "preservedPrefixSha256": "271ce4982a74b5bb2b96c85bacdfd2fd32ac03813254ed3f17c978dc46b5ca83",
+      "prefixMaxAbsoluteError": 1.1891324902535416e-07
+    }
   },
   "送给|sòng gěi": {
     "src": "./assets/speech/3979709a09bcfe60696d.mp3",
@@ -1725,7 +3453,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄙ中4ㄍㄟ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/3979709a09bcfe60696d.mp3",
+      "originalSha256": "5c9732ec67d9511bee947549c624360355b49688d11d374b4bbbfeff45068b81",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "送礼|sòng lǐ": {
     "src": "./assets/speech/f372286620392f5b139e.mp3",
@@ -1736,7 +3474,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄙ中4ㄌㄧ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.2,
+      "originalSrc": "./assets/speech/f372286620392f5b139e.mp3",
+      "originalSha256": "e02e5fd9943e7620fa2ea5fe3446b136fff25a65aaa21184e2c7c7539f66dd53",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "关照|guān zhào": {
     "src": "./assets/speech/3dd6e110a9d95c3c180f.mp3",
@@ -1747,7 +3495,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍ万1ㄓㄠ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/3dd6e110a9d95c3c180f.mp3",
+      "originalSha256": "e5e4a6734c452edaf776b61b9a40d8ad5676073da621ac06185d08ee65622be2",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "欢迎|huān yíng": {
     "src": "./assets/speech/c47aaf781d0aa32be96b.mp3",
@@ -1758,7 +3516,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏ万1应2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/c47aaf781d0aa32be96b.mp3",
+      "originalSha256": "d2df2854b75a080a14db3deb9399ec64a4c5bdc42a7e798bfbe9236198f1a31a",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "看望|kàn wàng": {
     "src": "./assets/speech/6a951c6fed53637987d9.mp3",
@@ -1769,29 +3537,65 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄎㄢ4王4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/6a951c6fed53637987d9.mp3",
+      "originalSha256": "dd4bbb3eb9696c6566d633156b07cd6cbc3b79ac6eb148e331db761d100d253e",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "读|dú": {
-    "src": "./assets/speech/46f23a82dc7992d8b798.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-268adb421570f0e1411efd08.wav",
+    "duration": 0.7275,
     "hanzi": "读",
     "pinyin": "dú",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉㄨ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/46f23a82dc7992d8b798.mp3",
+      "originalSha256": "2dcd6b3b529191685c1bbc9c46113d5ce205a4d1ceeb5f245fd9407850df29d1",
+      "fadeStart": 0.6725,
+      "trimEnd": 0.6875,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16140,
+      "preservedPrefixSha256": "32921b104813ac811da43d429a2cfe4b61f83ccbf8e3c2a637d44b3f05126a7c",
+      "prefixMaxAbsoluteError": 1.1897282092832029e-07
+    }
   },
   "写|xiě": {
-    "src": "./assets/speech/f16f2b8794dda51bacff.mp3",
-    "duration": 0.9,
+    "src": "./assets/speech/tail-732a989833dffafec97b1be2.wav",
+    "duration": 0.7375,
     "hanzi": "写",
     "pinyin": "xiě",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒㄝ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.9,
+      "originalSrc": "./assets/speech/f16f2b8794dda51bacff.mp3",
+      "originalSha256": "0055d084e7b69c93b5fc1142284ac7b7233c4e4837abd4618ca1ee86e259c2d3",
+      "fadeStart": 0.6825,
+      "trimEnd": 0.6975,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16380,
+      "preservedPrefixSha256": "3584476bec3102bac9b08e683500d8bf806d4bce770ced8c212be9a9af85ed3b",
+      "prefixMaxAbsoluteError": 1.189187059935648e-07
+    }
   },
   "抄写|chāo xiě": {
     "src": "./assets/speech/da0f7e52316be7eb5b05.mp3",
@@ -1802,18 +3606,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔㄠ1ㄒㄝ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.2,
+      "originalSrc": "./assets/speech/da0f7e52316be7eb5b05.mp3",
+      "originalSha256": "d1386b314c10bc624757de74ec01e1ca286a6c5d2f40283bb0b0e49dae43e607",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "念|niàn": {
-    "src": "./assets/speech/5d14c723f887ab760241.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-d5fa9731ddc2a228d7e795ab.wav",
+    "duration": 0.6725,
     "hanzi": "念",
     "pinyin": "niàn",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄋ言4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/5d14c723f887ab760241.mp3",
+      "originalSha256": "81f41aa9c1d71952abb6a5698b6a466786d8af42e5b118e35d3544e5dda165c2",
+      "fadeStart": 0.6175,
+      "trimEnd": 0.6325,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 14820,
+      "preservedPrefixSha256": "ba595a6b49325c644e2d502a29cbe2c3fe0c9991488bef74c4df5cde39037c68",
+      "prefixMaxAbsoluteError": 1.1895645002368838e-07
+    }
   },
   "学|xué": {
     "src": "./assets/speech/d0c86b8eb30d19e7e31b.mp3",
@@ -1824,7 +3651,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ月2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.9,
+      "originalSrc": "./assets/speech/d0c86b8eb30d19e7e31b.mp3",
+      "originalSha256": "15676facef14bb76e985d0409d5faeb0b80f30c1ee004143d87350eebf21115f",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "学习|xué xí": {
     "src": "./assets/speech/f2552357633a143bb46d.mp3",
@@ -1835,7 +3672,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ月2ㄒㄧ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/f2552357633a143bb46d.mp3",
+      "originalSha256": "7ea673b9949ed1f3b5c254717bc9886aa42efd23295c313fc985f563d2aab527",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "教|jiāo": {
     "src": "./assets/speech/eb334c760774c87a1eb4.mp3",
@@ -1846,7 +3693,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ要1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/eb334c760774c87a1eb4.mp3",
+      "originalSha256": "60082d2decc28b4171a20294836b40ddbf12e13e5ee7e37e75b6c5bc04b51493",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "上学|shàng xué": {
     "src": "./assets/speech/7b1546c2a511a63f9a07.mp3",
@@ -1857,7 +3714,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕㄤ4ㄒ月2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/7b1546c2a511a63f9a07.mp3",
+      "originalSha256": "06e813b5a24cf1ffe3e62ad053d607fdc603c04190a93adaecf4b6ad31f3d393",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "下学|xià xué": {
     "src": "./assets/speech/3c77c68ba14b30f7f44c.mp3",
@@ -1868,7 +3735,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ压4ㄒ月2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/3c77c68ba14b30f7f44c.mp3",
+      "originalSha256": "5ae14229d77e06968cfc31a4b4c78b6fc20883339ae4c0733e18715a5bdb48fd",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "留学|liú xué": {
     "src": "./assets/speech/27be6bd13d4c4cb87b63.mp3",
@@ -1879,7 +3756,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌ又2ㄒ月2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/27be6bd13d4c4cb87b63.mp3",
+      "originalSha256": "108bfbffd2ccb3c6015dd5c9ab19885ae1013984ff15af729e118a813599b3b3",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "进修|jìn xiū": {
     "src": "./assets/speech/a24cb2a71754c7e2ee1f.mp3",
@@ -1890,7 +3777,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ阴4ㄒ又1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/a24cb2a71754c7e2ee1f.mp3",
+      "originalSha256": "c608f23005415e932d985cb673004cd3d6a607d423a732b42cacbb764fc5b628",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "考试|kǎo shì": {
     "src": "./assets/speech/8b52c82d745df385b271.mp3",
@@ -1901,7 +3798,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄎㄠ3ㄕ十4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.175,
+      "originalSrc": "./assets/speech/8b52c82d745df385b271.mp3",
+      "originalSha256": "6e4c55cfac2991bfed45436fb92cb9c70d7a57055d2e53ace547cc26edba20dd",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "工作|gōng zuò": {
     "src": "./assets/speech/be1b9921ee05c3d1fe0f.mp3",
@@ -1912,7 +3819,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍ中1ㄗ我4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/be1b9921ee05c3d1fe0f.mp3",
+      "originalSha256": "da19546117d514a6475263074f7b6449cb33d0e673ce667077ff2a19d407042e",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "开会|kāi huì": {
     "src": "./assets/speech/a9e0e4b80803100d5aab.mp3",
@@ -1923,7 +3840,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄎㄞ1ㄏ为4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/a9e0e4b80803100d5aab.mp3",
+      "originalSha256": "0b614652d92a5a6a535fcf7d69ee30539e83bb7a24ace2c3f3566d96547bf5d3",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "商量|shāng liang": {
     "src": "./assets/speech/2be7da77a3f3b70c8a14.mp3",
@@ -1934,7 +3861,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕㄤ1ㄌ阳5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/2be7da77a3f3b70c8a14.mp3",
+      "originalSha256": "307636ccbe6996a9619a9cab8b703a47a4033adaa0d79dba8abf6d8c3c19515d",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "负责|fù zé": {
     "src": "./assets/speech/d121412f73b50962ef51.mp3",
@@ -1945,7 +3882,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄈㄨ4ㄗㄜ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/d121412f73b50962ef51.mp3",
+      "originalSha256": "4593bfa32021f4574356fc3a98c9c6b77c1e61438b76828deb9e1dd6c4a048f2",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "出差|chū chāi": {
     "src": "./assets/speech/fa90e63081a1465557da.mp3",
@@ -1956,7 +3903,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔㄨ1ㄔㄞ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/fa90e63081a1465557da.mp3",
+      "originalSha256": "704fe1fde4b8be6845bd79e389685f983add66522d3304e4051f9015e3909837",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "上班|shàng bān": {
     "src": "./assets/speech/ee18a14ada0f9837eb94.mp3",
@@ -1967,7 +3924,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕㄤ4ㄅㄢ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/ee18a14ada0f9837eb94.mp3",
+      "originalSha256": "f3c7260afc4760eaa993ee17921bff5dcebc50a39418dbd227b5275a1e9a7c9e",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "下班|xià bān": {
     "src": "./assets/speech/4e209faa4f7ca72e73b1.mp3",
@@ -1978,7 +3945,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ压4ㄅㄢ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.175,
+      "originalSrc": "./assets/speech/4e209faa4f7ca72e73b1.mp3",
+      "originalSha256": "8c94bc6313dea408acdf16bc6fc05b3ebfcd5188c065e7ebb98b4f4ad4a9815b",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "加班|jiā bān": {
     "src": "./assets/speech/364bf02c90cf4579d82a.mp3",
@@ -1989,7 +3966,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ压1ㄅㄢ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/364bf02c90cf4579d82a.mp3",
+      "originalSha256": "865d3380b388bca50000656e8fa43a2e0d98148a243f21a2552f2f4c5842fdd6",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "参观|cān guān": {
     "src": "./assets/speech/5702b11b6db93e604b87.mp3",
@@ -2000,7 +3987,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄘㄢ1ㄍ万1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/5702b11b6db93e604b87.mp3",
+      "originalSha256": "22aec6252b6ec67aaf24e0e6c9614c061142f8acfaa3831ee180ed0e215f79b4",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "迟到|chí dào": {
     "src": "./assets/speech/a97a58f9758e5dbd7fbd.mp3",
@@ -2011,7 +4008,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔ十2ㄉㄠ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/a97a58f9758e5dbd7fbd.mp3",
+      "originalSha256": "f28f46301f59203331a4b98b7d3d085c6f0945bfb41db8af4c59e3029ab0dae9",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "请假|qǐng jià": {
     "src": "./assets/speech/ec6bf3a7ef6367899b54.mp3",
@@ -2022,7 +4029,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄑ应3ㄐ压4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/ec6bf3a7ef6367899b54.mp3",
+      "originalSha256": "66ddeaff676b8bb714c57152dc5bcd32c1fe6d14f252c6e8645d84b032e988a7",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "放假|fàng jià": {
     "src": "./assets/speech/017d3fc2fb671ce3a7eb.mp3",
@@ -2033,7 +4050,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄈㄤ4ㄐ压4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/017d3fc2fb671ce3a7eb.mp3",
+      "originalSha256": "4fd4949ab0544dcb764648d4ec25c06cd7d4d390f4af3cf086966b479983e43f",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "发生|fā shēng": {
     "src": "./assets/speech/71a46b8e68f74fc014e6.mp3",
@@ -2044,7 +4071,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄈㄚ1ㄕㄥ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/71a46b8e68f74fc014e6.mp3",
+      "originalSha256": "acc21646c9bfd1061c80a9966bc12869a59e0c658ef0ce00a8457dda2985c418",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "下雨|xià yǔ": {
     "src": "./assets/speech/b9babc8bd05398907c16.mp3",
@@ -2055,7 +4092,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ压4ㄩ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.175,
+      "originalSrc": "./assets/speech/b9babc8bd05398907c16.mp3",
+      "originalSha256": "9edb46771d17b5f88e92cf39e3a792d826f46df328d57491e1497b9df495d34c",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "下雪|xià xuě": {
     "src": "./assets/speech/c32ab5537afe14281fbe.mp3",
@@ -2066,7 +4113,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ压4ㄒ月3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.2259583333333333,
+      "originalSrc": "./assets/speech/c32ab5537afe14281fbe.mp3",
+      "originalSha256": "e5526fde8acf47745415afe94134064d68705c3a51a6648946d157140d0b5d85",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "刮风|guā fēng": {
     "src": "./assets/speech/674e4a3982d8b5749287.mp3",
@@ -2077,7 +4134,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍ穵1ㄈㄥ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/674e4a3982d8b5749287.mp3",
+      "originalSha256": "49700f86747cdaa86f695fab8421cfbc2912d85614ec99486bc6e03062cca255",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "打雷|dǎ léi": {
     "src": "./assets/speech/fc6bdd17a7f64c3866a6.mp3",
@@ -2088,7 +4155,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉㄚ3ㄌㄟ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/fc6bdd17a7f64c3866a6.mp3",
+      "originalSha256": "209115f4205460abb9d931e9950b68a393ac0be670f35c99c6cf421eac04127c",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "下冰雹|xià bīng báo": {
     "src": "./assets/speech/ec90d053c808059aaee1.mp3",
@@ -2099,7 +4176,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ压4ㄅ应1ㄅㄠ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.575,
+      "originalSrc": "./assets/speech/ec90d053c808059aaee1.mp3",
+      "originalSha256": "2ac3d8b8511054b25630e37e274f665cbc9a512c1552fea0988bd9d524749f5e",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "生病|shēng bìng": {
     "src": "./assets/speech/c2fc26767c42c56bcd82.mp3",
@@ -2110,7 +4197,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕㄥ1ㄅ应4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.2,
+      "originalSrc": "./assets/speech/c2fc26767c42c56bcd82.mp3",
+      "originalSha256": "f1839e042accaf28738badba037e6e61c7d0b3c834917bddbf050b066a3a1c36",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "看病|kàn bìng": {
     "src": "./assets/speech/006a1f8d5d82fda61754.mp3",
@@ -2121,7 +4218,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄎㄢ4ㄅ应4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.2,
+      "originalSrc": "./assets/speech/006a1f8d5d82fda61754.mp3",
+      "originalSha256": "50c3f6bab7f6f00892484a472185a6af6a0cb413e1b9b078577c42462aef73ea",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "治疗|zhì liáo": {
     "src": "./assets/speech/68ad4ddb4528f23277fd.mp3",
@@ -2132,7 +4239,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄓ十4ㄌ要2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/68ad4ddb4528f23277fd.mp3",
+      "originalSha256": "05c9eda82900df958cf6302721ee4d9df0f5e05deff34672f426cae8253ebfcf",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "挂号|guà hào": {
     "src": "./assets/speech/378e42f04ea28aacdcef.mp3",
@@ -2143,7 +4260,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍ穵4ㄏㄠ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/378e42f04ea28aacdcef.mp3",
+      "originalSha256": "69c16c3bf0375f7f2da50b4d3760c50e5e90107368980f257a4ec8d39ebcab61",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "感冒|gǎn mào": {
     "src": "./assets/speech/833b024cefbbc2d31907.mp3",
@@ -2154,7 +4281,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍㄢ3ㄇㄠ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/833b024cefbbc2d31907.mp3",
+      "originalSha256": "78d2706e01842b1df33c70b0d7c4f9b52fa51ad05fac736ded90c8c6974d6677",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "发烧|fā shāo": {
     "src": "./assets/speech/e5ba47bebf070a218be2.mp3",
@@ -2165,7 +4302,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄈㄚ1ㄕㄠ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/e5ba47bebf070a218be2.mp3",
+      "originalSha256": "cbc98301c01080a27d2b9074a2aac94e0903039787048061454e578fd25c8f91",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "咳嗽|ké sou": {
     "src": "./assets/speech/886086e19348b20d5259.mp3",
@@ -2176,7 +4323,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄎㄜ2ㄙㄡ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/886086e19348b20d5259.mp3",
+      "originalSha256": "364d781ac80fbf7659a952a26e0976288200b84293ee64f1ef8dfe8c247d577b",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "流鼻涕|liú bí tì": {
     "src": "./assets/speech/aca06ce9d52b5591275b.mp3",
@@ -2187,7 +4344,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌ又2ㄅㄧ2ㄊㄧ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.625,
+      "originalSrc": "./assets/speech/aca06ce9d52b5591275b.mp3",
+      "originalSha256": "b53d23608c50d90622449bc0c94c8ecd297fb44e7cf47a315d35701d81a220be",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "吃药|chī yào": {
     "src": "./assets/speech/dc1b28bd64ff82a1927b.mp3",
@@ -2198,7 +4365,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔ十1要4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/dc1b28bd64ff82a1927b.mp3",
+      "originalSha256": "70b71d00e0da545051404fb44e67e71b0542efbc654d37ab4c122c7c3857f98d",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "打针|dǎ zhēn": {
     "src": "./assets/speech/e9d122d7c45cc2ec7c2a.mp3",
@@ -2209,7 +4386,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉㄚ3ㄓㄣ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/e9d122d7c45cc2ec7c2a.mp3",
+      "originalSha256": "f56f4cbd03c4bc8bfe503b4cd48af4edb604f687ca4c6b4407fcd9a944e6a541",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "打点滴|dǎ diǎn dī": {
     "src": "./assets/speech/06879867cc3caaf7a708.mp3",
@@ -2220,7 +4407,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉㄚ2ㄉ言3ㄉㄧ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.45,
+      "originalSrc": "./assets/speech/06879867cc3caaf7a708.mp3",
+      "originalSha256": "c1bd3aa5bb07d6464502384944f3cca97dbf0ae314e07bf619601a9986a20509",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "动手术|dòng shǒu shù": {
     "src": "./assets/speech/4dcc61469a886ead4a28.mp3",
@@ -2231,7 +4428,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉ中4ㄕㄡ3ㄕㄨ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.75,
+      "originalSrc": "./assets/speech/4dcc61469a886ead4a28.mp3",
+      "originalSha256": "07d95598d45fb1cc806cf5cd8f342ce8c6369b1fd83867d703934ff764cb57f0",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "住院|zhù yuàn": {
     "src": "./assets/speech/1cbb5236e04c056079ab.mp3",
@@ -2242,7 +4449,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄓㄨ4元4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/1cbb5236e04c056079ab.mp3",
+      "originalSha256": "be014bb8ee63198de15be3f08b07f30ecff1441b54cd982fc54961b5cbfaab1a",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "出院|chū yuàn": {
     "src": "./assets/speech/5af1fcbc82d526bd612d.mp3",
@@ -2253,7 +4470,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔㄨ1元4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/5af1fcbc82d526bd612d.mp3",
+      "originalSha256": "4fee986a0eae568e25eb9d0b329ad56ccf64189e255648b4bc201cf35120c8df",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "大|dà": {
     "src": "./assets/speech/2174d49a1160e0652c6d.mp3",
@@ -2264,18 +4491,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉㄚ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.825,
+      "originalSrc": "./assets/speech/2174d49a1160e0652c6d.mp3",
+      "originalSha256": "7d0e7c205045277faa7cc9dfc41fbcd52ee18d82a9d55821a4acc7c718f1eff7",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "小|xiǎo": {
-    "src": "./assets/speech/e4d0c86cddd5da8b79a2.mp3",
-    "duration": 0.9,
+    "src": "./assets/speech/tail-025cafb8d6fc77b7ffbadb78.wav",
+    "duration": 0.7525,
     "hanzi": "小",
     "pinyin": "xiǎo",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ要3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.9,
+      "originalSrc": "./assets/speech/e4d0c86cddd5da8b79a2.mp3",
+      "originalSha256": "03462574568e806a172730121affdf89282d9cf1c06a85c500080776d8a6f10d",
+      "fadeStart": 0.6975,
+      "trimEnd": 0.7125,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16740,
+      "preservedPrefixSha256": "a6207e438e882fd712b78c436af933721ea7d7f9236cb3ea5ec7fa69908e4e65",
+      "prefixMaxAbsoluteError": 1.1894735507667065e-07
+    }
   },
   "多|duō": {
     "src": "./assets/speech/6f40b49f40ffff00bafe.mp3",
@@ -2286,7 +4536,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉ我1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/6f40b49f40ffff00bafe.mp3",
+      "originalSha256": "6eb357a4da5e4d7928f18be4276ad5b3fabe685e842d1ed86760d2ed307ac716",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "少|shǎo": {
     "src": "./assets/speech/2dd7f42ff2a4e0608553.mp3",
@@ -2297,128 +4557,281 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕㄠ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.9,
+      "originalSrc": "./assets/speech/2dd7f42ff2a4e0608553.mp3",
+      "originalSha256": "cc0223b0d4a4f4a4d04946a3334c0071f0300a216b8fe21a49bad4e06685f341",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "长|cháng": {
-    "src": "./assets/speech/e9edc0e4eab1b760e782.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-3b78597953603c43d84b9aba.wav",
+    "duration": 0.7375,
     "hanzi": "长",
     "pinyin": "cháng",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔㄤ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/e9edc0e4eab1b760e782.mp3",
+      "originalSha256": "4f0aafc639b4c1526661c597a31cb70d438502efc47ac193f454085fcb13ce56",
+      "fadeStart": 0.6825,
+      "trimEnd": 0.6975,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16380,
+      "preservedPrefixSha256": "a793e21e12dcebfaf39ebaf7f334586ed60893b730b138ad421be50206d3fee4",
+      "prefixMaxAbsoluteError": 1.189255272038281e-07
+    }
   },
   "短|duǎn": {
-    "src": "./assets/speech/f9a030dde1d33eb6d66c.mp3",
-    "duration": 0.825,
+    "src": "./assets/speech/tail-0c3564ca69b82e00fbaebf68.wav",
+    "duration": 0.6475,
     "hanzi": "短",
     "pinyin": "duǎn",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉ万3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.825,
+      "originalSrc": "./assets/speech/f9a030dde1d33eb6d66c.mp3",
+      "originalSha256": "d4074b9ab29b97048163a064aa4fa73f4bb93e834c9312ea5791a176d37ea98e",
+      "fadeStart": 0.5925,
+      "trimEnd": 0.6075,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 14220,
+      "preservedPrefixSha256": "0e4163a209ec4906d1ac9b1098d25416acff1071637a065d10cd919758051c35",
+      "prefixMaxAbsoluteError": 1.1897100193891674e-07
+    }
   },
   "轻|qīng": {
-    "src": "./assets/speech/7567f45453d5ad4ae3c5.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-90ba75d45861bf17f23d2286.wav",
+    "duration": 0.7625,
     "hanzi": "轻",
     "pinyin": "qīng",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄑ应1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/7567f45453d5ad4ae3c5.mp3",
+      "originalSha256": "34000c3aa98d91c481bcfb79506cf7f0436fd4560cbfdfbab727f8eb6300bf21",
+      "fadeStart": 0.7075,
+      "trimEnd": 0.7225,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16980,
+      "preservedPrefixSha256": "b865651bab9613139804196d021a4058484debb7385b31c9039604e2a57015d4",
+      "prefixMaxAbsoluteError": 1.1897282092832029e-07
+    }
   },
   "重|zhòng": {
-    "src": "./assets/speech/e8503ad8f5722dfdf2ef.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-cb7a9f9d6ff0bbec39fdfbd5.wav",
+    "duration": 0.7025,
     "hanzi": "重",
     "pinyin": "zhòng",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄓ中4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/e8503ad8f5722dfdf2ef.mp3",
+      "originalSha256": "373028f31c5525d6442b64b06aba26a753e95f1764a2cccb8cfd7b50ecf5374d",
+      "fadeStart": 0.6475,
+      "trimEnd": 0.6625,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15540,
+      "preservedPrefixSha256": "9e315b544af8bbe272fc7a80c371de57497301dd0f700e16d99a61186a6269bc",
+      "prefixMaxAbsoluteError": 1.189691829495132e-07
+    }
   },
   "高|gāo": {
-    "src": "./assets/speech/b50024726661dba66bfe.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-71d7db4f922acf6f5a679c6c.wav",
+    "duration": 0.6725,
     "hanzi": "高",
     "pinyin": "gāo",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍㄠ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/b50024726661dba66bfe.mp3",
+      "originalSha256": "eab18b5a23fd36d315e3caf862468b937201a620325e182b010fa2c168c600d2",
+      "fadeStart": 0.6175,
+      "trimEnd": 0.6325,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 14820,
+      "preservedPrefixSha256": "ac7ea92f328edf168b1adf652f17b875064b263179225f899a51884dad077706",
+      "prefixMaxAbsoluteError": 1.1890733730979264e-07
+    }
   },
   "低|dī": {
-    "src": "./assets/speech/2cc19b887c9fe64e9d91.mp3",
-    "duration": 0.8,
+    "src": "./assets/speech/tail-2ce474542a329ed436595dce.wav",
+    "duration": 0.6225,
     "hanzi": "低",
     "pinyin": "dī",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉㄧ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.8,
+      "originalSrc": "./assets/speech/2cc19b887c9fe64e9d91.mp3",
+      "originalSha256": "2da3edce37004467244e51316045c47735a142bb8b5e215dc22929dbdf1c8313",
+      "fadeStart": 0.5675,
+      "trimEnd": 0.5825,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 13620,
+      "preservedPrefixSha256": "ed2a88317de75b21000749369636136fabcd5da78dd8f26362b3b40e84358373",
+      "prefixMaxAbsoluteError": 1.1889642337337136e-07
+    }
   },
   "粗|cū": {
-    "src": "./assets/speech/7f420e9103e51ae75a21.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-cf8af35470094dbe63253638.wav",
+    "duration": 0.7025,
     "hanzi": "粗",
     "pinyin": "cū",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄘㄨ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/7f420e9103e51ae75a21.mp3",
+      "originalSha256": "b6a5420e98f6e19e23bbdab9b01e323e3c4de580864121fb287c3e6beb1f0730",
+      "fadeStart": 0.6475,
+      "trimEnd": 0.6625,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15540,
+      "preservedPrefixSha256": "e69ee8248b5db041f7dac14bc0cd6a30cdd8ec6e6814b69e851b48890ea47767",
+      "prefixMaxAbsoluteError": 1.189655449707061e-07
+    }
   },
   "细|xì": {
-    "src": "./assets/speech/016f5868bb1fdfbf1982.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-f4d031396ec850d8b9bebfd5.wav",
+    "duration": 0.7575,
     "hanzi": "细",
     "pinyin": "xì",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒㄧ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/016f5868bb1fdfbf1982.mp3",
+      "originalSha256": "83ff58a3dd73f2672bf6b8261efa4f20fb028d37e5ff79799da257bb09a20413",
+      "fadeStart": 0.7025,
+      "trimEnd": 0.7175,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16860,
+      "preservedPrefixSha256": "ac99ade203c7880c6df848b129eedd16498f592a81132e53448a25fa48d6f69a",
+      "prefixMaxAbsoluteError": 1.1896190699189901e-07
+    }
   },
   "好|hǎo": {
-    "src": "./assets/speech/f8336c36a13c7a6c8b23.mp3",
-    "duration": 0.9,
+    "src": "./assets/speech/tail-b0a103d1e22815b4dfc2b58c.wav",
+    "duration": 0.7525,
     "hanzi": "好",
     "pinyin": "hǎo",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏㄠ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.9,
+      "originalSrc": "./assets/speech/f8336c36a13c7a6c8b23.mp3",
+      "originalSha256": "74f4214af599666e325437aca2e64e451994a097c4061b0709ac686f65966ecb",
+      "fadeStart": 0.6975,
+      "trimEnd": 0.7125,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16740,
+      "preservedPrefixSha256": "297fde0026051163e9296c7a9ce22915b3616df00c15a46e580c534edef8c751",
+      "prefixMaxAbsoluteError": 1.1895463103428483e-07
+    }
   },
   "坏|huài": {
-    "src": "./assets/speech/7d3d3e6d94c024c0aeca.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-6202c41d319aef65b11ca730.wav",
+    "duration": 0.7625,
     "hanzi": "坏",
     "pinyin": "huài",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏ外4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/7d3d3e6d94c024c0aeca.mp3",
+      "originalSha256": "64d12a7e3b3cb57e824ef9bc198afb2bac3637ece140fbb26e2e56c693021328",
+      "fadeStart": 0.7075,
+      "trimEnd": 0.7225,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16980,
+      "preservedPrefixSha256": "d310e0a657e35b4dbf1d3139e80d35e340b364288ed7fe47e17a41fbbe9bde03",
+      "prefixMaxAbsoluteError": 1.1894735507667065e-07
+    }
   },
   "贵|guì": {
-    "src": "./assets/speech/67ff9d4660de9f60d707.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-d320770d8cc39935d0271701.wav",
+    "duration": 0.7025,
     "hanzi": "贵",
     "pinyin": "guì",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍ为4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/67ff9d4660de9f60d707.mp3",
+      "originalSha256": "5681c7ca23c1e9b326b1150cb178bd04cd9d9d92e0a9c99797d707db84a13af5",
+      "fadeStart": 0.6475,
+      "trimEnd": 0.6625,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15540,
+      "preservedPrefixSha256": "cd1f502e3f845d6c8633fb574ee3ad4489f1ebe5141c157fde1fa6207506f923",
+      "prefixMaxAbsoluteError": 1.189655449707061e-07
+    }
   },
   "便宜|pián yi": {
     "src": "./assets/speech/7ee6140d0332c686f374.mp3",
@@ -2429,7 +4842,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄆ言2ㄧ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/7ee6140d0332c686f374.mp3",
+      "originalSha256": "41c73b8be4a86177a7187f4bbe755c69212730cefb087c4b9dbe9a0daa797b5e",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "有意思|yǒu yì si": {
     "src": "./assets/speech/13104235ebedec2ce425.mp3",
@@ -2440,7 +4863,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "又3ㄧ4ㄙㄭ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.45,
+      "originalSrc": "./assets/speech/13104235ebedec2ce425.mp3",
+      "originalSha256": "55b0223454409dbc874f61177623ab342e070d8f14368388b1562fee0ee0c252",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "好玩|hǎo wán": {
     "src": "./assets/speech/14e2365bbbb364f373ad.mp3",
@@ -2451,29 +4884,65 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏㄠ3万2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/14e2365bbbb364f373ad.mp3",
+      "originalSha256": "64d076179d99cfd4ccc56f87376b633a48ee2728962ac073e7bf1a0a7e0bf04f",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "早|zǎo": {
-    "src": "./assets/speech/eaed665cb98bb00a62a6.mp3",
-    "duration": 0.9,
+    "src": "./assets/speech/tail-131d2b2f4356e14793a4dfd7.wav",
+    "duration": 0.8475,
     "hanzi": "早",
     "pinyin": "zǎo",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄗㄠ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.9,
+      "originalSrc": "./assets/speech/eaed665cb98bb00a62a6.mp3",
+      "originalSha256": "3ee9852ea7e779e50d3708aa25ffc3f70ea643ca732ad0ff89970584dafe0e8e",
+      "fadeStart": 0.7925,
+      "trimEnd": 0.8075,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 19020,
+      "preservedPrefixSha256": "a2da182f9439dee028eb9b57c07fb9e2258db4aaa7aa08c2026561651cdb480e",
+      "prefixMaxAbsoluteError": 1.189691829495132e-07
+    }
   },
   "晚|wǎn": {
-    "src": "./assets/speech/6524b0f24fc651509297.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-29b91ac718bbacf1fbbdbebc.wav",
+    "duration": 0.6975,
     "hanzi": "晚",
     "pinyin": "wǎn",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "万3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/6524b0f24fc651509297.mp3",
+      "originalSha256": "d6a40bcf0f25b62a978cc455e80773a61650bd091fb74a4aeaadc05f3d3c6b95",
+      "fadeStart": 0.6425,
+      "trimEnd": 0.6575,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15420,
+      "preservedPrefixSha256": "a94d35f783cb66114f3048840fff9f298dd02cb42a1b8e8451b95a80a4fa89e4",
+      "prefixMaxAbsoluteError": 1.1895735951839015e-07
+    }
   },
   "湿|shī": {
     "src": "./assets/speech/16e19318cdebe675d595.mp3",
@@ -2484,7 +4953,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕ十1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/16e19318cdebe675d595.mp3",
+      "originalSha256": "75aa04ffa7f68b32ec55ae5790f3dcf2db95819d893ab1187794f28d5797feac",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "简单|jiǎn dān": {
     "src": "./assets/speech/a9fe33c94aa75de36a93.mp3",
@@ -2495,7 +4974,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ言3ㄉㄢ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/a9fe33c94aa75de36a93.mp3",
+      "originalSha256": "02fa650b49a5474a6498a37d6a3d142a0b81ac9aa08b92fdf36844e583a5dcaa",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "复杂|fù zá": {
     "src": "./assets/speech/21b2bd80b3b8872918c2.mp3",
@@ -2506,7 +4995,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄈㄨ4ㄗㄚ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/21b2bd80b3b8872918c2.mp3",
+      "originalSha256": "ab0e3677fed3cd19852fce359c09878f20b67aaa2302a070ccdc4d6053328377",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "难|nán": {
     "src": "./assets/speech/3a1eb4390f38704a2dd9.mp3",
@@ -2517,7 +5016,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄋㄢ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/3a1eb4390f38704a2dd9.mp3",
+      "originalSha256": "4244cc20dbdcca76dcb2b9eb8902d59dd04fe201c750a67aa7fada970465805a",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "容易|róng yì": {
     "src": "./assets/speech/73e13f1e454eb166fb1c.mp3",
@@ -2528,18 +5037,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄖ中2ㄧ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/73e13f1e454eb166fb1c.mp3",
+      "originalSha256": "51dee4096d6c0be101b9e7b72e73b79e476e9e156144eeddf031e3b85b889e2d",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "对|duì": {
-    "src": "./assets/speech/2ce0f21b73a6c5ea1bf5.mp3",
-    "duration": 0.825,
+    "src": "./assets/speech/tail-7cdf296369008cc83a19dbe6.wav",
+    "duration": 0.6725,
     "hanzi": "对",
     "pinyin": "duì",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉ为4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.825,
+      "originalSrc": "./assets/speech/2ce0f21b73a6c5ea1bf5.mp3",
+      "originalSha256": "12fc1692de6d63a12323ab4f0f5595c9b3e0892ce1c3ec8b2d9dd969ef306351",
+      "fadeStart": 0.6175,
+      "trimEnd": 0.6325,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 14820,
+      "preservedPrefixSha256": "863e9e2b384096535c41249f1e6fad34d8b482b8a411ddc705c65f69ea7266be",
+      "prefixMaxAbsoluteError": 1.1895463103428483e-07
+    }
   },
   "正确|zhèng què": {
     "src": "./assets/speech/5bd4eaa3de7c39c46906.mp3",
@@ -2550,7 +5082,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄓㄥ4ㄑ月4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/5bd4eaa3de7c39c46906.mp3",
+      "originalSha256": "df747e64a80481c77a1f3fb76881852f3e0e9689601cd629085cf8406b656042",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "错误|cuò wù": {
     "src": "./assets/speech/8a742977c872401972df.mp3",
@@ -2561,29 +5103,65 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄘ我4ㄨ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/8a742977c872401972df.mp3",
+      "originalSha256": "01e001d6e3240fa1617ab3a510ae6f39c8a751524340edce5c7229f9ac86d900",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "快|kuài": {
-    "src": "./assets/speech/98d0d353832b5cdab565.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-b22c88d5c775c40f27362238.wav",
+    "duration": 0.6975,
     "hanzi": "快",
     "pinyin": "kuài",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄎ外4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/98d0d353832b5cdab565.mp3",
+      "originalSha256": "992b1291e615460380d632cee40de5767320c06c8711055bc1091e8c4799156a",
+      "fadeStart": 0.6425,
+      "trimEnd": 0.6575,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15420,
+      "preservedPrefixSha256": "732465562f44a43eff66d8bf75395ae88f2e9b1ee50722cb5a84352007997742",
+      "prefixMaxAbsoluteError": 1.1895463103428483e-07
+    }
   },
   "慢|màn": {
-    "src": "./assets/speech/5b4f26be4b4bd3a57528.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-da8f1fc366fadcdc50630f35.wav",
+    "duration": 0.7275,
     "hanzi": "慢",
     "pinyin": "màn",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄇㄢ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/5b4f26be4b4bd3a57528.mp3",
+      "originalSha256": "a1482b2f2edb58e918af5d413bf8636f2b952a82aef4e1acf7e043993d07075b",
+      "fadeStart": 0.6725,
+      "trimEnd": 0.6875,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16140,
+      "preservedPrefixSha256": "8e9dd81dd25d354aac0e58ba142c786584ac9fb52e9e027a82bea164f49e8fe8",
+      "prefixMaxAbsoluteError": 1.1895645002368838e-07
+    }
   },
   "干净|gān jìng": {
     "src": "./assets/speech/f8872d579dd6315f720f.mp3",
@@ -2594,7 +5172,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍㄢ1ㄐ应4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/f8872d579dd6315f720f.mp3",
+      "originalSha256": "ecbf3eba2307c2c6d98db79a8653a7be1eacfabe77fac88eb036ab67858436f0",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "热闹|rè nao": {
     "src": "./assets/speech/295ebe3b9412ec7fdbf0.mp3",
@@ -2605,7 +5193,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄖㄜ4ㄋㄠ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/295ebe3b9412ec7fdbf0.mp3",
+      "originalSha256": "c9efc6d0c162a82dd555a1862b4e0e3ec503b887ab2f3d1e13f801819c7c41d9",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "流利|liú lì": {
     "src": "./assets/speech/efea97afe95187154064.mp3",
@@ -2616,7 +5214,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌ又2ㄌㄧ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/efea97afe95187154064.mp3",
+      "originalSha256": "efbab776039f1de8fb53d374defd37191107372f189cfbbc5788b263b4c2a05d",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "精彩|jīng cǎi": {
     "src": "./assets/speech/8fc7f869c1319e55f375.mp3",
@@ -2627,7 +5235,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ应1ㄘㄞ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/8fc7f869c1319e55f375.mp3",
+      "originalSha256": "6bf279da659482ea59d1af4c27313938761d8dda5e1b95c0140b10032b6c0118",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "瘦|shòu": {
     "src": "./assets/speech/c77d261111f65c37303f.mp3",
@@ -2638,73 +5256,161 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕㄡ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.9,
+      "originalSrc": "./assets/speech/c77d261111f65c37303f.mp3",
+      "originalSha256": "2bcfe73b7a8b31fe9d84832c68738250a76233e1927fd612a9ec468998eae9d8",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "胖|pàng": {
-    "src": "./assets/speech/2bcaaf7a6f2215a5a1e0.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-18beb8a96715b5aaf06550e1.wav",
+    "duration": 0.6875,
     "hanzi": "胖",
     "pinyin": "pàng",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄆㄤ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/2bcaaf7a6f2215a5a1e0.mp3",
+      "originalSha256": "757430c9fca069a454db385db12b2504c47f9d619f980f596693a952400ce951",
+      "fadeStart": 0.6325,
+      "trimEnd": 0.6475,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15180,
+      "preservedPrefixSha256": "a28041069c28a6aa8107062410d3c8b41494a584c7024a3a27568c9d083db624",
+      "prefixMaxAbsoluteError": 1.1892916518263519e-07
+    }
   },
   "矮|ǎi": {
-    "src": "./assets/speech/c52f8467e66f5cfe426e.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-9fce1e1ad946c983e95abfea.wav",
+    "duration": 0.6725,
     "hanzi": "矮",
     "pinyin": "ǎi",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄞ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/c52f8467e66f5cfe426e.mp3",
+      "originalSha256": "79d6941435f5c4600057e4915e569c4ca7faec7a408838333c680fd99a9e15bd",
+      "fadeStart": 0.6175,
+      "trimEnd": 0.6325,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 14820,
+      "preservedPrefixSha256": "2c9cb3eb1d2abf920ca591f935e25a4073a00f7f4a01ffaad7630e522c7c4394",
+      "prefixMaxAbsoluteError": 1.189691829495132e-07
+    }
   },
   "忙|máng": {
-    "src": "./assets/speech/d2fd8a77c45dd7f79dac.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-217b88351f80cb91d1cc732c.wav",
+    "duration": 0.6875,
     "hanzi": "忙",
     "pinyin": "máng",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄇㄤ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/d2fd8a77c45dd7f79dac.mp3",
+      "originalSha256": "cd5a00ca6f943f5225e876afab89116e590fe18b726af4611d98b0de87d540f9",
+      "fadeStart": 0.6325,
+      "trimEnd": 0.6475,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15180,
+      "preservedPrefixSha256": "60f2e2982056afff3f36b1298b650233e28286d7aa39ddc1453107a1c608f3a1",
+      "prefixMaxAbsoluteError": 1.1896145224454813e-07
+    }
   },
   "饿|è": {
-    "src": "./assets/speech/f868447dd4538ce839e5.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-8811f542fcf338fa9abb09e8.wav",
+    "duration": 0.6725,
     "hanzi": "饿",
     "pinyin": "è",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄜ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/f868447dd4538ce839e5.mp3",
+      "originalSha256": "0436582a99eeec3b3d2c419a27591c6e1ec1164b13be6b246021b1491896c4a8",
+      "fadeStart": 0.6175,
+      "trimEnd": 0.6325,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 14820,
+      "preservedPrefixSha256": "0776fae99f521e0f80211c6ffdfd6b0e3a2c0c87fb11bd5af29647bbf122a0df",
+      "prefixMaxAbsoluteError": 1.1895281204488128e-07
+    }
   },
   "渴|kě": {
-    "src": "./assets/speech/f3462c2d5eb74ee7434e.mp3",
-    "duration": 0.9,
+    "src": "./assets/speech/tail-ce5d54659ca253ae7d19af41.wav",
+    "duration": 0.7275,
     "hanzi": "渴",
     "pinyin": "kě",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄎㄜ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.9,
+      "originalSrc": "./assets/speech/f3462c2d5eb74ee7434e.mp3",
+      "originalSha256": "f17e19122665e48a9050ccfc3916bbb2ca271dbeb5f221c229cf5a2fb84971a9",
+      "fadeStart": 0.6725,
+      "trimEnd": 0.6875,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16140,
+      "preservedPrefixSha256": "bbd391abe2a69fe9ca0f02ec0e7156b7e0dc73cd251c2d83464becb7f5d508d1",
+      "prefixMaxAbsoluteError": 1.189591785077937e-07
+    }
   },
   "老|lǎo": {
-    "src": "./assets/speech/e7d4aaf2ab2556b1ac1b.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-fe30c8b366439697399957b1.wav",
+    "duration": 0.6725,
     "hanzi": "老",
     "pinyin": "lǎo",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌㄠ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/e7d4aaf2ab2556b1ac1b.mp3",
+      "originalSha256": "505e80049a7b2b5c80cc1e12787aae56fdc6573540af7c3fbc7342ff9d595265",
+      "fadeStart": 0.6175,
+      "trimEnd": 0.6325,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 14820,
+      "preservedPrefixSha256": "d0d1c1549bcaaa68683daac30a67f7b7c44d2a1e566077e159b6c74c25f19a89",
+      "prefixMaxAbsoluteError": 1.1895099305547774e-07
+    }
   },
   "年轻|nián qīng": {
     "src": "./assets/speech/4df126472d188eb55864.mp3",
@@ -2715,7 +5421,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄋ言2ㄑ应1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/4df126472d188eb55864.mp3",
+      "originalSha256": "6bba946619696b192f4e3dd835dc262f243d67ea5773aa8b8ea3134599b80124",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "好看|hǎo kàn": {
     "src": "./assets/speech/018335e1206a17e5a10a.mp3",
@@ -2726,7 +5442,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏㄠ3ㄎㄢ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/018335e1206a17e5a10a.mp3",
+      "originalSha256": "df16236093dca4154430d1053a0eb5428301ea969b21b89be789ec282346a232",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "难看|nán kàn": {
     "src": "./assets/speech/e61a8e77a0d507934df5.mp3",
@@ -2737,7 +5463,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄋㄢ2ㄎㄢ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/e61a8e77a0d507934df5.mp3",
+      "originalSha256": "a58754cef39d65742a20587ec0693c2c66777785d0c7b4b9fde0373b637818be",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "漂亮|piào liang": {
     "src": "./assets/speech/d5d825a856be63c5a38d.mp3",
@@ -2748,7 +5484,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄆ要4ㄌ阳5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/d5d825a856be63c5a38d.mp3",
+      "originalSha256": "db90a90dca6031f84015e7edfbb5c83d80e72c5b169db7abf86fae56f72f4588",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "可爱|kě ài": {
     "src": "./assets/speech/bb759b887ac61942d75c.mp3",
@@ -2759,7 +5505,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄎㄜ3ㄞ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/bb759b887ac61942d75c.mp3",
+      "originalSha256": "18b177c7bde00b2b3b28896aaab672e0bebdda0d401da2fdafdd794b4811b8f2",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "苗条|miáo tiáo": {
     "src": "./assets/speech/2a5c732f9c45a5153920.mp3",
@@ -2770,18 +5526,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄇ要2ㄊ要2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/2a5c732f9c45a5153920.mp3",
+      "originalSha256": "bf7aa6423cad873e93bdcc98e5e939f5ed022e52abdb6e5cf1bb7596283d6dc9",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "丑|chǒu": {
-    "src": "./assets/speech/a48b50cbd070ef437b15.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-3363a6fc9552a8a783ac01bc.wav",
+    "duration": 0.7025,
     "hanzi": "丑",
     "pinyin": "chǒu",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔㄡ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/a48b50cbd070ef437b15.mp3",
+      "originalSha256": "b50792915e529055e91936aec91a7f7567009c0eb9e2f7459dc3794fca173b2e",
+      "fadeStart": 0.6475,
+      "trimEnd": 0.6625,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15540,
+      "preservedPrefixSha256": "570de4f961511c6e26e3a3df9e0d7b3f3b77281c481d12e0a4dcf820f974d959",
+      "prefixMaxAbsoluteError": 1.1895826901309192e-07
+    }
   },
   "聪明|cōng míng": {
     "src": "./assets/speech/7942bc72dabd6b3a0deb.mp3",
@@ -2792,18 +5571,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄘ中1ㄇ应2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/7942bc72dabd6b3a0deb.mp3",
+      "originalSha256": "dfcf485db3a8f383ac7d6ab00b3b5fca76fa6ac6a84079c85594bca4828e64f5",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "笨|bèn": {
-    "src": "./assets/speech/45871444a980f13e4499.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-8c6c475b1c5eefbdce400c75.wav",
+    "duration": 0.6725,
     "hanzi": "笨",
     "pinyin": "bèn",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄅㄣ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/45871444a980f13e4499.mp3",
+      "originalSha256": "fd9103b78e8e03ccb9f70595df3574eb836e5ac0f4863006027f955a8214e5de",
+      "fadeStart": 0.6175,
+      "trimEnd": 0.6325,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 14820,
+      "preservedPrefixSha256": "830bf2c8a9d5c0c1266f37bf93c3b311d90b059fc4651bcc9efd7069b8406283",
+      "prefixMaxAbsoluteError": 1.1888550943695009e-07
+    }
   },
   "认真|rèn zhēn": {
     "src": "./assets/speech/30b9e80f1f46b5973b67.mp3",
@@ -2814,7 +5616,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄖㄣ4ㄓㄣ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/30b9e80f1f46b5973b67.mp3",
+      "originalSha256": "4575a7fa97929d2e51f022c0a6c9c9bfef28afbd0d8db39bbbc708d660eb697c",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "努力|nǔ lì": {
     "src": "./assets/speech/49287dd04806219bbccd.mp3",
@@ -2825,7 +5637,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄋㄨ3ㄌㄧ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/49287dd04806219bbccd.mp3",
+      "originalSha256": "11acd438e86599a538002c3e9ead679c3456667a15d6af00e5d91012b05b0ff0",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "老实|lǎo shi": {
     "src": "./assets/speech/f239b35fc00314e93f8a.mp3",
@@ -2836,7 +5658,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌㄠ3ㄕ十5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/f239b35fc00314e93f8a.mp3",
+      "originalSha256": "42e5c4f48180b88ec03eb3b9eb14abe1932791a8b5bcdf81037d98035b7ecd84",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "谦虚|qiān xu": {
     "src": "./assets/speech/d59bd1cc47070b7776f4.mp3",
@@ -2847,7 +5679,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄑ言1ㄒㄩ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.175,
+      "originalSrc": "./assets/speech/d59bd1cc47070b7776f4.mp3",
+      "originalSha256": "53f467affcaf423d9e17efd841582f1ebf5d994225c8ba9ec77c1acf7ce93df7",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "勤快|qín kuai": {
     "src": "./assets/speech/76ff2e3a867f8885e5f8.mp3",
@@ -2858,18 +5700,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄑ阴2ㄎ外5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/76ff2e3a867f8885e5f8.mp3",
+      "originalSha256": "94e850684fb8edc794a02ffad44257b9baeda16b2282ee853f965fa0e53c145b",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "懒|lǎn": {
-    "src": "./assets/speech/928b15e284384d005b9c.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-09f708f4666d6a7f622a4f10.wav",
+    "duration": 0.6975,
     "hanzi": "懒",
     "pinyin": "lǎn",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌㄢ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/928b15e284384d005b9c.mp3",
+      "originalSha256": "7697033f306e27ce0d2a24b49e96a94e2d18ec07a965bb8a1ca65889be87aac9",
+      "fadeStart": 0.6425,
+      "trimEnd": 0.6575,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15420,
+      "preservedPrefixSha256": "299212ad524b10c188f714705c71555880eb754a28419f2813ff0d9a4623f2a6",
+      "prefixMaxAbsoluteError": 1.189655449707061e-07
+    }
   },
   "高兴|gāo xìng": {
     "src": "./assets/speech/73b131cc30159a816239.mp3",
@@ -2880,7 +5745,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍㄠ1ㄒ应4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.2,
+      "originalSrc": "./assets/speech/73b131cc30159a816239.mp3",
+      "originalSha256": "cf61c5ebbb0128e2b92a06d96c2420edfda225fea1522b3de9c93d714f61976d",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "愉快|yú kuài": {
     "src": "./assets/speech/dfb7c2bf55ae480adec9.mp3",
@@ -2891,7 +5766,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄩ2ㄎ外4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.025,
+      "originalSrc": "./assets/speech/dfb7c2bf55ae480adec9.mp3",
+      "originalSha256": "32d2d95d6c59864f8ee49e453213a609d6cbe9c45e6e5588a0f9475de16a8ea6",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "快乐|kuài lè": {
     "src": "./assets/speech/1fb7cfea6fe253cfabbe.mp3",
@@ -2902,7 +5787,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄎ外4ㄌㄜ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/1fb7cfea6fe253cfabbe.mp3",
+      "originalSha256": "b45b7461879413313bafe81bed48f80e26bc5ccf092d598b5134ca903349af8e",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "开心|kāi xīn": {
     "src": "./assets/speech/8c377517c5ffd3b9433b.mp3",
@@ -2913,7 +5808,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄎㄞ1ㄒ阴1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/8c377517c5ffd3b9433b.mp3",
+      "originalSha256": "aae1459ff1f2fe0057bfff9a72ad8815649ecca097fbfb30ee37c339719e11f2",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "幸福|xìng fú": {
     "src": "./assets/speech/c3fdb09ce0d6b596ef7a.mp3",
@@ -2924,7 +5829,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ应4ㄈㄨ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.175,
+      "originalSrc": "./assets/speech/c3fdb09ce0d6b596ef7a.mp3",
+      "originalSha256": "dcfd8c3139ada1403d1c6d1823aaad0ac69edd84f5f6363b2b35bfefe4e0efe2",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "难过|nán guò": {
     "src": "./assets/speech/542695ff3f2b6d5baf3b.mp3",
@@ -2935,7 +5850,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄋㄢ2ㄍ我4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/542695ff3f2b6d5baf3b.mp3",
+      "originalSha256": "877dd3197c44ce3b79bc0fbb170260d1fe9fd2235c96126e56496e62774202a2",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "冷静|lěng jìng": {
     "src": "./assets/speech/b3771313ee4bdd9415b5.mp3",
@@ -2946,7 +5871,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌㄥ3ㄐ应4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/b3771313ee4bdd9415b5.mp3",
+      "originalSha256": "8b63f8a8a69180d0804265bd518dd740ddb8f387e76caf79d94bd417fd47be72",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "寂寞|jì mò": {
     "src": "./assets/speech/0523caaf8c1850f0b6a9.mp3",
@@ -2957,7 +5892,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐㄧ4ㄇㄛ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/0523caaf8c1850f0b6a9.mp3",
+      "originalSha256": "e18193e2765e9e92b223cc8394ed5e1283a5e8e35153997981620129b9907546",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "激动|jī dòng": {
     "src": "./assets/speech/992021309c71664e2dec.mp3",
@@ -2968,7 +5913,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐㄧ1ㄉ中4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/992021309c71664e2dec.mp3",
+      "originalSha256": "8f9573f7afb8a5e34bfc0708ac16e6971487fbcea5453c38104191123593941c",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "抱歉|bào qiàn": {
     "src": "./assets/speech/69283826ef2b727a7723.mp3",
@@ -2979,18 +5934,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄅㄠ4ㄑ言4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.2,
+      "originalSrc": "./assets/speech/69283826ef2b727a7723.mp3",
+      "originalSha256": "00778c2d091d03be88558d78d63c5d9b1165663ec73fa65b4c37b78f7fe904f9",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "酸|suān": {
-    "src": "./assets/speech/c065418d899904a8b70e.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-a145cbcaf58a93bddd47f279.wav",
+    "duration": 0.7275,
     "hanzi": "酸",
     "pinyin": "suān",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄙ万1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/c065418d899904a8b70e.mp3",
+      "originalSha256": "f2fab211ef0fd80e5957a3f5a0ab78a2d80c1f198e7fb8abca33d943b5ae2a61",
+      "fadeStart": 0.6725,
+      "trimEnd": 0.6875,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16140,
+      "preservedPrefixSha256": "b5f68471e955bb82b2026e7fd289b5894c098ec9aaf7183a50270f322fa3a67d",
+      "prefixMaxAbsoluteError": 1.1895826901309192e-07
+    }
   },
   "甜|tián": {
     "src": "./assets/speech/927c67e20809283f8db5.mp3",
@@ -3001,40 +5979,89 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊ言2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.9,
+      "originalSrc": "./assets/speech/927c67e20809283f8db5.mp3",
+      "originalSha256": "886e96889f930699328462c0b96ca8a148825acd185d820d517d69b012a78a9a",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "苦|kǔ": {
-    "src": "./assets/speech/2e54f9150dcf32d666a9.mp3",
-    "duration": 0.9,
+    "src": "./assets/speech/tail-896d76407971f90669b545b8.wav",
+    "duration": 0.7275,
     "hanzi": "苦",
     "pinyin": "kǔ",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄎㄨ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.9,
+      "originalSrc": "./assets/speech/2e54f9150dcf32d666a9.mp3",
+      "originalSha256": "80cac6225a0e44e06fc68acb48635480ba01aa9bfb3cb1cf18ef16cb0fdc21ea",
+      "fadeStart": 0.6725,
+      "trimEnd": 0.6875,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16140,
+      "preservedPrefixSha256": "4a98a852e61d3c7ec30df371ebae03a59796427b7bb8c501caa72d9228b22d36",
+      "prefixMaxAbsoluteError": 1.189655449707061e-07
+    }
   },
   "辣|là": {
-    "src": "./assets/speech/ed6aba3ac4456a6a2b5c.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-02d2c798c958c35b65687205.wav",
+    "duration": 0.6725,
     "hanzi": "辣",
     "pinyin": "là",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌㄚ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/ed6aba3ac4456a6a2b5c.mp3",
+      "originalSha256": "5a4d675800f395122cfaffb3e1971c815c82cefd7f75c298f8670d51b23cf153",
+      "fadeStart": 0.6175,
+      "trimEnd": 0.6325,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 14820,
+      "preservedPrefixSha256": "83a7b6384e44b04a210012b274279ca01233b45fd5b849cc0bdd543c38be8c4d",
+      "prefixMaxAbsoluteError": 1.1892734619323164e-07
+    }
   },
   "咸|xián": {
-    "src": "./assets/speech/a8c5f33d7a79865c3dcf.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-913e9283e1223be2b7bd6019.wav",
+    "duration": 0.7625,
     "hanzi": "咸",
     "pinyin": "xián",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ言2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/a8c5f33d7a79865c3dcf.mp3",
+      "originalSha256": "b9fd79ff31f13215012aecee2ebc6e62990a0f6c0e579d3e1a24dcf3b5838811",
+      "fadeStart": 0.7075,
+      "trimEnd": 0.7225,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16980,
+      "preservedPrefixSha256": "b34f6198ce1802cd839d887e94e01d9938bece47ff2ebd616fa1cee04e17f2fd",
+      "prefixMaxAbsoluteError": 1.189691829495132e-07
+    }
   },
   "热|rè": {
     "src": "./assets/speech/aeb0582b061e0750e4f7.mp3",
@@ -3045,7 +6072,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄖㄜ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.9,
+      "originalSrc": "./assets/speech/aeb0582b061e0750e4f7.mp3",
+      "originalSha256": "1c26b9523af6028729217d2f5187af3a877315fffda0c807142efc7f0b54d44f",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "凉|liáng": {
     "src": "./assets/speech/2cf61bb75b86641f0e05.mp3",
@@ -3056,18 +6093,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌ阳2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/2cf61bb75b86641f0e05.mp3",
+      "originalSha256": "edb1391d6ebb84d4ba166b8928b758c2bd1d1a92e28b6fd7e05cb394d83c84cb",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "烫|tàng": {
-    "src": "./assets/speech/1bfaaeb2bcea48ef07c4.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-1267a09e2e1bccd9d6affa5e.wav",
+    "duration": 0.6975,
     "hanzi": "烫",
     "pinyin": "tàng",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊㄤ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/1bfaaeb2bcea48ef07c4.mp3",
+      "originalSha256": "4da2f1b2d5d099faa1622d23a1e7c9ee993b31db439c75e9b0b0c27dfe9d106d",
+      "fadeStart": 0.6425,
+      "trimEnd": 0.6575,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15420,
+      "preservedPrefixSha256": "8666007eaac9af4cff24b90218726fddce20e09e8a530068bdde488f7eda097f",
+      "prefixMaxAbsoluteError": 1.1894917406607419e-07
+    }
   },
   "好吃|hǎo chī": {
     "src": "./assets/speech/f6f8c76fe36f89a01704.mp3",
@@ -3078,7 +6138,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏㄠ3ㄔ十1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/f6f8c76fe36f89a01704.mp3",
+      "originalSha256": "b160ab087fac63dd41d785beb4f9475bf7a5c6eef0d776485514775ad10b2045",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "好喝|hǎo hē": {
     "src": "./assets/speech/559a2dbd200f52fe2aa4.mp3",
@@ -3089,7 +6159,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏㄠ3ㄏㄜ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/559a2dbd200f52fe2aa4.mp3",
+      "originalSha256": "08d89f0b9bbedf1cbf46bec798077c1f0670fd95999537c002dc1c6e989b8965",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "难吃|nán chī": {
     "src": "./assets/speech/9fb96a7c8bcfa34b9c3d.mp3",
@@ -3100,7 +6180,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄋㄢ2ㄔ十1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/9fb96a7c8bcfa34b9c3d.mp3",
+      "originalSha256": "87c9ebc408e5d29a65bf2ef6e7fb45671ec5f3ee08133f7beb73d2cf18225fe1",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "难喝|nán hē": {
     "src": "./assets/speech/00948c5ecf15d5161428.mp3",
@@ -3111,7 +6201,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄋㄢ2ㄏㄜ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/00948c5ecf15d5161428.mp3",
+      "originalSha256": "615d7a5fea2ec639afc3326cb99b0b8f2459e900f23430a7f83fee70ef8aef43",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "新鲜|xīn xiān": {
     "src": "./assets/speech/d27c8061a183eb7576b8.mp3",
@@ -3122,18 +6222,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ阴1ㄒ言1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/d27c8061a183eb7576b8.mp3",
+      "originalSha256": "cb5fa73bae232b8532204ab5d980f18f93bc35eae4fd4d5bb0823dee53ddf4eb",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "冷|lěng": {
-    "src": "./assets/speech/845998c37ccd58de5bf9.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-993b1f7e2b70639324f2e143.wav",
+    "duration": 0.6975,
     "hanzi": "冷",
     "pinyin": "lěng",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌㄥ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/845998c37ccd58de5bf9.mp3",
+      "originalSha256": "a514b74625d25e1293b953b9341c11df28cf56e0796d1376bc14c92d93203519",
+      "fadeStart": 0.6425,
+      "trimEnd": 0.6575,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15420,
+      "preservedPrefixSha256": "c778a4f803d2653336149a773bbe7e5a68fd08e13f0ed13482cdda98b7499760",
+      "prefixMaxAbsoluteError": 1.1895826901309192e-07
+    }
   },
   "凉快|liáng kuài": {
     "src": "./assets/speech/b7cbe48bd74ab60e25f6.mp3",
@@ -3144,7 +6267,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌ阳2ㄎ外4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/b7cbe48bd74ab60e25f6.mp3",
+      "originalSha256": "b62e4a75ffa4b4704c408455f8f2745525354e893b9067f84e22557e8766c79f",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "暖和|nuǎn huo": {
     "src": "./assets/speech/e1a7223efbd62c69ef9b.mp3",
@@ -3155,7 +6288,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄋ万3ㄏ我5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/e1a7223efbd62c69ef9b.mp3",
+      "originalSha256": "eba6aa27e6851ab652d92a8198f27b65101119eb39888282d2e1737e754d2083",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "闷热|mēn rè": {
     "src": "./assets/speech/a3c2cec2b12811c54383.mp3",
@@ -3166,7 +6309,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄇㄣ1ㄖㄜ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/a3c2cec2b12811c54383.mp3",
+      "originalSha256": "dd5b25f20ad3ebd7d1506c5cbdfdafe256aeb906202685f833a820e980a1ce28",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "干燥|gān zào": {
     "src": "./assets/speech/7950c68dcbe9b63f3b8d.mp3",
@@ -3177,7 +6330,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍㄢ1ㄗㄠ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/7950c68dcbe9b63f3b8d.mp3",
+      "originalSha256": "8633bea18646d413b91184e2b8cf3d189cddda6f12ecf84010ff0665020ce0be",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "潮湿|cháo shī": {
     "src": "./assets/speech/590646abb737f07edec8.mp3",
@@ -3188,29 +6351,65 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔㄠ2ㄕ十1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.175,
+      "originalSrc": "./assets/speech/590646abb737f07edec8.mp3",
+      "originalSha256": "08ca3a115807e8aa23bf9e0426ab1d062e00188a59fbd7b9e72e8ec0a13e8b69",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "近|jìn": {
-    "src": "./assets/speech/bc70f307db777f3bb1a9.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-9d74bb922e000d534fc6b9f3.wav",
+    "duration": 0.7125,
     "hanzi": "近",
     "pinyin": "jìn",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ阴4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/bc70f307db777f3bb1a9.mp3",
+      "originalSha256": "11d6ff5a99f4dac0c08ba503c49daefd452e03c962bcefb0a86eb31d845ac7db",
+      "fadeStart": 0.6575,
+      "trimEnd": 0.6725,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15780,
+      "preservedPrefixSha256": "594b9027bfc1a10fecadc73458c3d349937b9462a5585a79ecd9f1173d8b674e",
+      "prefixMaxAbsoluteError": 1.1895804163941648e-07
+    }
   },
   "远|yuǎn": {
-    "src": "./assets/speech/28a569afb2d06ba3d404.mp3",
-    "duration": 0.825,
+    "src": "./assets/speech/tail-cff4016d6f9fe32c1d512a69.wav",
+    "duration": 0.6725,
     "hanzi": "远",
     "pinyin": "yuǎn",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "元3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.825,
+      "originalSrc": "./assets/speech/28a569afb2d06ba3d404.mp3",
+      "originalSha256": "e1341f612cf63051b4b0fc0f28953b0a4a8b4962665132f8e7c3db0c3cd932f5",
+      "fadeStart": 0.6175,
+      "trimEnd": 0.6325,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 14820,
+      "preservedPrefixSha256": "1ff78cb148777664dd865f06b3369ff384586132971a6f805ad9456e0f1f7a05",
+      "prefixMaxAbsoluteError": 1.1893462215084583e-07
+    }
   },
   "方便|fāng biàn": {
     "src": "./assets/speech/c86dd923da03dc682951.mp3",
@@ -3221,7 +6420,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄈㄤ1ㄅ言4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/c86dd923da03dc682951.mp3",
+      "originalSha256": "95ad00036d3adbbb0fbb92919b0970b93ebf85833923af019e00817c948a7a02",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "好听|hǎo tīng": {
     "src": "./assets/speech/d4cc7111ac117ebaa996.mp3",
@@ -3232,7 +6441,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏㄠ3ㄊ应1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/d4cc7111ac117ebaa996.mp3",
+      "originalSha256": "ded39e7106cc1a81f3dedfb24188c0db68beaf9535397de40ee442e1410dafe1",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "突然|tū rán": {
     "src": "./assets/speech/becaeddad062e0644a7f.mp3",
@@ -3243,29 +6462,65 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊㄨ1ㄖㄢ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/becaeddad062e0644a7f.mp3",
+      "originalSha256": "83a7cf6240664dd70ef198c721f98932ddd976471b454c5fe0955f1f00940fd5",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "疼|téng": {
-    "src": "./assets/speech/561a3c0d588ff0063afa.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-a3a47040559c6528551ae53c.wav",
+    "duration": 0.6925,
     "hanzi": "疼",
     "pinyin": "téng",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊㄥ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/561a3c0d588ff0063afa.mp3",
+      "originalSha256": "b6dd46901d6938590f314dd9fa620bdeedb6f2ddddeeaf14b49e54dd6f3f44fe",
+      "fadeStart": 0.6375,
+      "trimEnd": 0.6525,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15300,
+      "preservedPrefixSha256": "2d204297a8f0f76a82cfb79c9ebd178cde3f9fe1c2ae0fc0527cc4024d3e778d",
+      "prefixMaxAbsoluteError": 1.189655449707061e-07
+    }
   },
   "累|lèi": {
-    "src": "./assets/speech/7868dd8760e55d179e9c.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-8f5eda59add7028bd4a2229f.wav",
+    "duration": 0.7275,
     "hanzi": "累",
     "pinyin": "lèi",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌㄟ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/7868dd8760e55d179e9c.mp3",
+      "originalSha256": "82a16e1ec4257ce4d8e7be683685fb1338685b5d88eb0ea6d15de4451af25f37",
+      "fadeStart": 0.6725,
+      "trimEnd": 0.6875,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16140,
+      "preservedPrefixSha256": "c8482c4756f57184b4534479fb3d9317cb3dd3c46817c5b70069ae1f2f8f64a7",
+      "prefixMaxAbsoluteError": 1.1894735507667065e-07
+    }
   },
   "才|cái": {
     "src": "./assets/speech/d68f555f014e3369f300.mp3",
@@ -3276,7 +6531,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄘㄞ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.9,
+      "originalSrc": "./assets/speech/d68f555f014e3369f300.mp3",
+      "originalSha256": "64a3adac4ad789a093bc715638d46aa7483d6c1ecd56877526694c5556e49e86",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "马上|mǎ shàng": {
     "src": "./assets/speech/11378899d818f683c02c.mp3",
@@ -3287,7 +6552,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄇㄚ3ㄕㄤ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/11378899d818f683c02c.mp3",
+      "originalSha256": "7e07dead6eae8f6a575d02b56e1c0b067a2cb8f3d7593e62de9dca0244646cdd",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "立刻|lì kè": {
     "src": "./assets/speech/b95c52ab6d35dc0d029f.mp3",
@@ -3298,7 +6573,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌㄧ4ㄎㄜ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/b95c52ab6d35dc0d029f.mp3",
+      "originalSha256": "28d9a0b2e9d437f1987174177d34d00952ffa21e0f207dd18f9d87d2ada84bfc",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "一会儿...一会儿...|yí huìr … yí huìr …": {
     "src": "./assets/speech/5e98f697a0c7f3f17b88.mp3",
@@ -3309,7 +6594,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄧ2ㄏ为R4,ㄧ2ㄏ为R4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 2.0,
+      "originalSrc": "./assets/speech/5e98f697a0c7f3f17b88.mp3",
+      "originalSha256": "b029febb147301af8a8f73cb9acd6738392a060fa3c30a7f71bbcc3f58e9e26c",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "快要|kuài yào": {
     "src": "./assets/speech/29aa090ca85b3f9c75d0.mp3",
@@ -3320,7 +6615,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄎ外4要4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/29aa090ca85b3f9c75d0.mp3",
+      "originalSha256": "6c3fc82e04ee130c96493841f893ea6af4e863246a50477c7872ff8d1a32e0d8",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "经常|jīng cháng": {
     "src": "./assets/speech/7cb7b5914b6952849930.mp3",
@@ -3331,7 +6636,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ应1ㄔㄤ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/7cb7b5914b6952849930.mp3",
+      "originalSha256": "a794111ec6fd13672beac2225c43960c689059bb682056c139d42cd11cdc5f77",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "一直|yì zhí": {
     "src": "./assets/speech/89d9b8a3ddec86a8540a.mp3",
@@ -3342,7 +6657,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄧ4ㄓ十2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/89d9b8a3ddec86a8540a.mp3",
+      "originalSha256": "f21260fef1aa5d05ee9412a548d1bf8b7ebca4defba8b264ec06bb892fa065cb",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "已经|yǐ jīng": {
     "src": "./assets/speech/89fe8b0ce5e1bd6b65b3.mp3",
@@ -3353,7 +6678,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄧ3ㄐ应1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/89fe8b0ce5e1bd6b65b3.mp3",
+      "originalSha256": "fed8056763ea0dfe80dd9dcbc647d5bb9fe27766ea0d0640a9577e42a32b55ea",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "随时|suí shí": {
     "src": "./assets/speech/098e2ccecd7d990b0ae9.mp3",
@@ -3364,7 +6699,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄙ为2ㄕ十2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/098e2ccecd7d990b0ae9.mp3",
+      "originalSha256": "6d4281e4f3e538119a297683c8954fa667538a2a27694c46d4ef4b387fe88ccc",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "永远|yǒng yuǎn": {
     "src": "./assets/speech/3bc2e7c8c1e9c5c20f41.mp3",
@@ -3375,7 +6720,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "用2元3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/3bc2e7c8c1e9c5c20f41.mp3",
+      "originalSha256": "1805aa3d8b65b275fcad97a4eb7b8a14d9aac9f265eaa5c88aa2613527d1a095",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "偶尔|ǒu ěr": {
     "src": "./assets/speech/3a36c9c7fc4ccefe2177.mp3",
@@ -3386,7 +6741,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄡ2ㄦ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/3a36c9c7fc4ccefe2177.mp3",
+      "originalSha256": "179f5342fffe7b9c6089895cd2fa4048098d9fc2b8f04ea834bb011a861ccaa9",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "赶快|gǎn kuài": {
     "src": "./assets/speech/fd8d16f55aba1a17df5a.mp3",
@@ -3397,7 +6762,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍㄢ3ㄎ外4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/fd8d16f55aba1a17df5a.mp3",
+      "originalSha256": "79f604fea6a6ab0d79e147ff7b73acd69c165824d3a13ce852ee6f7396e2049c",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "先后|xiān hòu": {
     "src": "./assets/speech/bf7e5120cd676f8a0c26.mp3",
@@ -3408,29 +6783,65 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ言1ㄏㄡ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/bf7e5120cd676f8a0c26.mp3",
+      "originalSha256": "bbfc351615a5609ee3184e5ab3b2f2ec377ece690ee57399ac3d2b13a9cf0793",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "刚|gāng": {
-    "src": "./assets/speech/ef9d23b466735a2724ad.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-efe73154f7971c00d6062460.wav",
+    "duration": 0.7025,
     "hanzi": "刚",
     "pinyin": "gāng",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍㄤ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/ef9d23b466735a2724ad.mp3",
+      "originalSha256": "a9a8088571016375ef5f5b5127b0730708ceff041a41e615ba43287fa00d7596",
+      "fadeStart": 0.6475,
+      "trimEnd": 0.6625,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15540,
+      "preservedPrefixSha256": "525dc9edf7215a8907a157fbf4b662ca788672a2615ba9fdd6493c4db52e6d05",
+      "prefixMaxAbsoluteError": 1.1893280316144228e-07
+    }
   },
   "很|hěn": {
-    "src": "./assets/speech/d7c1935f537b1ad42eba.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-fd703ec1795add4f7bca15ea.wav",
+    "duration": 0.7525,
     "hanzi": "很",
     "pinyin": "hěn",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏㄣ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/d7c1935f537b1ad42eba.mp3",
+      "originalSha256": "755c2d9c601ca77c543855aa7fe2379f2d1d71c5e7ee78ad5da608595284f742",
+      "fadeStart": 0.6975,
+      "trimEnd": 0.7125,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16740,
+      "preservedPrefixSha256": "c2602a885bcab751ea4616a05851d95b4d377776c8dbe41e49f54414d1640c1e",
+      "prefixMaxAbsoluteError": 1.1896190699189901e-07
+    }
   },
   "真|zhēn": {
     "src": "./assets/speech/6faacf4a0705cc2e2484.mp3",
@@ -3441,29 +6852,65 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄓㄣ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/6faacf4a0705cc2e2484.mp3",
+      "originalSha256": "c596569f973fc5eae362297c270e2255a012e973615d08c93aa16bbd7a272a1d",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "挺|tǐng": {
-    "src": "./assets/speech/e7f20cc45787a7a0a41d.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-a0b104342bd52caf48a36068.wav",
+    "duration": 0.6925,
     "hanzi": "挺",
     "pinyin": "tǐng",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊ应3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/e7f20cc45787a7a0a41d.mp3",
+      "originalSha256": "7183eb7b9554e7eeb9ccde2defdc64e6cc92cf3986f3bbdb0b14438c809afc5e",
+      "fadeStart": 0.6375,
+      "trimEnd": 0.6525,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15300,
+      "preservedPrefixSha256": "0e5d4035b5fe3ebd5c468baa51a421cd6357c68f318f28506860552483e780fa",
+      "prefixMaxAbsoluteError": 1.1893916962435469e-07
+    }
   },
   "太|tài": {
-    "src": "./assets/speech/4d6c845ba530beb034e9.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-ee79f9c61c455c05efbbbe5f.wav",
+    "duration": 0.7525,
     "hanzi": "太",
     "pinyin": "tài",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊㄞ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/4d6c845ba530beb034e9.mp3",
+      "originalSha256": "7bbd143262a264afa2b0422ff0779ba107037546cbb044a83a070daa59531a86",
+      "fadeStart": 0.6975,
+      "trimEnd": 0.7125,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16740,
+      "preservedPrefixSha256": "36543736c3bd2c004dbd323940def118befcfbacfc9897a6159ab8937abdd648",
+      "prefixMaxAbsoluteError": 1.1897282092832029e-07
+    }
   },
   "非常|fēi cháng": {
     "src": "./assets/speech/5e6fd7a92d69019e0e6d.mp3",
@@ -3474,7 +6921,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄈㄟ1ㄔㄤ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/5e6fd7a92d69019e0e6d.mp3",
+      "originalSha256": "dc6e7bf6c905db4362dc15ec01a5bd4b0e02e0d807c729c139bca7beee187ac7",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "特别|tè bié": {
     "src": "./assets/speech/202b579c027a36a29e26.mp3",
@@ -3485,7 +6942,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊㄜ4ㄅㄝ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/202b579c027a36a29e26.mp3",
+      "originalSha256": "ec5140d0a98d4f0535115f3b06d5db776a00299ad5b1944bede2a1bef4947aa9",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "实在|shí zài": {
     "src": "./assets/speech/f412c78296322f5e93fa.mp3",
@@ -3496,7 +6963,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕ十2ㄗㄞ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/f412c78296322f5e93fa.mp3",
+      "originalSha256": "c2fa247b77181e06f4247b82e18255155e0bac9416bda49893c6327b51514b63",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "几乎|jī hū": {
     "src": "./assets/speech/bb32456d7db986cc13fc.mp3",
@@ -3507,7 +6984,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐㄧ1ㄏㄨ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/bb32456d7db986cc13fc.mp3",
+      "originalSha256": "52b7fcd8e2308ffa80123da79e7e9a3cc31fd2c4f2b5db3d060b0e5a25997a6a",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "有点|yǒu diǎn": {
     "src": "./assets/speech/d8aee96edc272ec33823.mp3",
@@ -3518,7 +7005,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "又2ㄉ言3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/d8aee96edc272ec33823.mp3",
+      "originalSha256": "3573a963d3b20e4febf941a8919c189cdc32aa860c53d07c22a9931d311ec12d",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "亲自|qīn zì": {
     "src": "./assets/speech/760826a3bd5b9ebbad0b.mp3",
@@ -3529,7 +7026,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄑ阴1ㄗㄭ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/760826a3bd5b9ebbad0b.mp3",
+      "originalSha256": "84ccd37bf4103745b9c1f308de6301f740b344e5fe094f53254b1273b42df3e3",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "好好|hǎo hāo": {
     "src": "./assets/speech/b017d3990c9d253fe8df.mp3",
@@ -3540,29 +7047,65 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏㄠ3ㄏㄠ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/b017d3990c9d253fe8df.mp3",
+      "originalSha256": "1b21f1db79cd93d3234f459c2166e3531be2c632955695f4410d930415ffaedc",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "也|yě": {
-    "src": "./assets/speech/76bc7d2950fd7c67fef2.mp3",
-    "duration": 0.775,
+    "src": "./assets/speech/tail-fe71995f4996c208904653e9.wav",
+    "duration": 0.6625,
     "hanzi": "也",
     "pinyin": "yě",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄝ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.775,
+      "originalSrc": "./assets/speech/76bc7d2950fd7c67fef2.mp3",
+      "originalSha256": "512a5a219044bc28f15e0ba01ccaee5e5aeb094a2f604fc3a37bebb47507d8e2",
+      "fadeStart": 0.6075,
+      "trimEnd": 0.6225,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 14580,
+      "preservedPrefixSha256": "7a16fa0b22e262f33beef16dbbd08226cb49681055fc5fd26740c73e95324ef7",
+      "prefixMaxAbsoluteError": 1.189691829495132e-07
+    }
   },
   "都|dōu": {
-    "src": "./assets/speech/405f10c0a566e9b6761c.mp3",
-    "duration": 0.825,
+    "src": "./assets/speech/tail-37d82fdaa02c47d8d2fdd3de.wav",
+    "duration": 0.6475,
     "hanzi": "都",
     "pinyin": "dōu",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉㄡ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.825,
+      "originalSrc": "./assets/speech/405f10c0a566e9b6761c.mp3",
+      "originalSha256": "aa064ba05835c87a4f424c35ace685727711f6d574ee3c3b439a6bc443aaf043",
+      "fadeStart": 0.5925,
+      "trimEnd": 0.6075,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 14220,
+      "preservedPrefixSha256": "c956a2c4ff6d2d3e446d03d8376727ea6a274b3cbaacbdcbc60183b5bf3db1a6",
+      "prefixMaxAbsoluteError": 1.1895281204488128e-07
+    }
   },
   "连...都...|lián … dōu …": {
     "src": "./assets/speech/d13ba6f8eb3d47433fd8.mp3",
@@ -3573,40 +7116,89 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌ言2,ㄉㄡ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/d13ba6f8eb3d47433fd8.mp3",
+      "originalSha256": "fd8811b239bc28df8dde782e9fe6a98f927209e60d00c91e0f82df4677b46403",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "又|yòu": {
-    "src": "./assets/speech/9ab9ab16eac695e99fbb.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-6fb5c5fa5523231b6c456617.wav",
+    "duration": 0.6725,
     "hanzi": "又",
     "pinyin": "yòu",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "又4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/9ab9ab16eac695e99fbb.mp3",
+      "originalSha256": "46b6fe83c2a67954ead6eaae3adb2ac05f7d44176ef9a31501a33504fa530cbc",
+      "fadeStart": 0.6175,
+      "trimEnd": 0.6325,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 14820,
+      "preservedPrefixSha256": "8201afedb34f5806eb1c36b798a13ef0fb090c81b0522bba6621089ac8001856",
+      "prefixMaxAbsoluteError": 1.1893280316144228e-07
+    }
   },
   "再|zài": {
-    "src": "./assets/speech/625f952ff4098ff52a8a.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-0ad98c386e341b00102a1435.wav",
+    "duration": 0.7025,
     "hanzi": "再",
     "pinyin": "zài",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄗㄞ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/625f952ff4098ff52a8a.mp3",
+      "originalSha256": "3a1d6e67ae169584364dc36306a65d34cd7594f60594030695dfc54cdb3693b3",
+      "fadeStart": 0.6475,
+      "trimEnd": 0.6625,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15540,
+      "preservedPrefixSha256": "4f5601ceb33dd7f1f05804644958d3eba62a91260ad6da74b640479f17c3da0d",
+      "prefixMaxAbsoluteError": 1.1894189810846001e-07
+    }
   },
   "只|zhǐ": {
-    "src": "./assets/speech/a5b2c38f61514f913ae1.mp3",
-    "duration": 0.825,
+    "src": "./assets/speech/tail-241094acaff477f8133aed30.wav",
+    "duration": 0.7325,
     "hanzi": "只",
     "pinyin": "zhǐ",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄓ十3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.825,
+      "originalSrc": "./assets/speech/a5b2c38f61514f913ae1.mp3",
+      "originalSha256": "a8d542fea2098afd22e9ee483b4a19d2a574a9a1275e45625e07f52d9fafd659",
+      "fadeStart": 0.6775,
+      "trimEnd": 0.6925,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16260,
+      "preservedPrefixSha256": "18df1643fade90ca512e7c56ce879b4dfac2ffe751157283f8e50f2e9800d93b",
+      "prefixMaxAbsoluteError": 1.1897191143361852e-07
+    }
   },
   "一起|yì qǐ": {
     "src": "./assets/speech/3b44c1a645d5e2242b48.mp3",
@@ -3617,7 +7209,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄧ4ㄑㄧ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/3b44c1a645d5e2242b48.mp3",
+      "originalSha256": "95a176b967d232b9162132ba4edef48986787e5e73806781ad798e68756968d6",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "大概|dà gài": {
     "src": "./assets/speech/5e25d7ce51366d8b6baa.mp3",
@@ -3628,7 +7230,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉㄚ4ㄍㄞ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/5e25d7ce51366d8b6baa.mp3",
+      "originalSha256": "f1feeb2818011f5bf5cc323e9daf6c10f6efb0945cc4e21a5d95538edc9cdfb8",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "恐怕|kǒng pà": {
     "src": "./assets/speech/3d32f86e16c283b6445b.mp3",
@@ -3639,7 +7251,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄎ中3ㄆㄚ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/3d32f86e16c283b6445b.mp3",
+      "originalSha256": "eea029862e0edec16994216299f4b680761f0f93dca84b701fd56d1efe731b65",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "也许|yě xǔ": {
     "src": "./assets/speech/7f87df147a0a3f533d48.mp3",
@@ -3650,95 +7272,209 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄝ2ㄒㄩ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/7f87df147a0a3f533d48.mp3",
+      "originalSha256": "33da156b78b46a5da8b604c4efa937be9d396d1497dfb15ccc51427a2ecc6a42",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "就|jiù": {
-    "src": "./assets/speech/7725a157824c3c515b56.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-483b3b3d1d3a2ba3eafd444b.wav",
+    "duration": 0.7225,
     "hanzi": "就",
     "pinyin": "jiù",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ又4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/7725a157824c3c515b56.mp3",
+      "originalSha256": "1d2c4c998a2352efa513fce21f03e8fdf849380491c6383c5c98776ef739a3a6",
+      "fadeStart": 0.6675,
+      "trimEnd": 0.6825,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16020,
+      "preservedPrefixSha256": "cfbfac14dab5f04b9d5852b7222af769f5803dfee6a147c3c1ba679bc11492cf",
+      "prefixMaxAbsoluteError": 1.1897100193891674e-07
+    }
   },
   "个|gè": {
-    "src": "./assets/speech/f5cea959a9ef2b3eb15c.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-a0dfc4de504961cf4324aba3.wav",
+    "duration": 0.7025,
     "hanzi": "个",
     "pinyin": "gè",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍㄜ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/f5cea959a9ef2b3eb15c.mp3",
+      "originalSha256": "887527162295b2e4f1f39382c404781342f3aff5621357a0d27e6bb96af28513",
+      "fadeStart": 0.6475,
+      "trimEnd": 0.6625,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15540,
+      "preservedPrefixSha256": "7d32de36342fcf4a7fbc8fd84a2feda86f264c8305df60e2726526482777be63",
+      "prefixMaxAbsoluteError": 1.1897463991772383e-07
+    }
   },
   "瓶|píng": {
-    "src": "./assets/speech/37331c4cb7d49c028d12.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-210557c4e088708e26edef1c.wav",
+    "duration": 0.6975,
     "hanzi": "瓶",
     "pinyin": "píng",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄆ应2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/37331c4cb7d49c028d12.mp3",
+      "originalSha256": "9cf80c0f411412a4f2545ad358554b3039aa4c05d9c246549d55c1761a50feb6",
+      "fadeStart": 0.6425,
+      "trimEnd": 0.6575,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15420,
+      "preservedPrefixSha256": "ce23bf2f4712416a1a14d48a52a95487227718c4d7cd81cbe7e18aa66593f40e",
+      "prefixMaxAbsoluteError": 1.1897463991772383e-07
+    }
   },
   "位|wèi": {
-    "src": "./assets/speech/a30d7444ecd79296b6cb.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-347848e7b23f3201c31ae51e.wav",
+    "duration": 0.6725,
     "hanzi": "位",
     "pinyin": "wèi",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "为4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/a30d7444ecd79296b6cb.mp3",
+      "originalSha256": "e8d36d62369bd4cc3cd37de4c09806fae435ba96ce39f08fa2e98ebee2de0aaf",
+      "fadeStart": 0.6175,
+      "trimEnd": 0.6325,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 14820,
+      "preservedPrefixSha256": "c6993aab13e93d3194c59c63e25640dbf2df08ea0ac281930499c6b64ad90b13",
+      "prefixMaxAbsoluteError": 1.1895099305547774e-07
+    }
   },
   "口|kǒu": {
-    "src": "./assets/speech/e725e3af23bd5eb448f9.mp3",
-    "duration": 0.9,
+    "src": "./assets/speech/tail-8bb3d0b596d3a13a850a63b7.wav",
+    "duration": 0.7525,
     "hanzi": "口",
     "pinyin": "kǒu",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄎㄡ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.9,
+      "originalSrc": "./assets/speech/e725e3af23bd5eb448f9.mp3",
+      "originalSha256": "b57410a449edff86662cd8aa29d630fb31bb74d1427e2f5fd05d97d0aa015ee7",
+      "fadeStart": 0.6975,
+      "trimEnd": 0.7125,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16740,
+      "preservedPrefixSha256": "823633ae30bd4cac51566a4e87df5b34e100265592f9ee5aa71a54c74cad3f2c",
+      "prefixMaxAbsoluteError": 1.1897100193891674e-07
+    }
   },
   "杯|bēi": {
-    "src": "./assets/speech/222bdf078c78de82fb10.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-190814ace5748c066c7dd4c0.wav",
+    "duration": 0.7225,
     "hanzi": "杯",
     "pinyin": "bēi",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄅㄟ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/222bdf078c78de82fb10.mp3",
+      "originalSha256": "2f52c562424160bb06a33dce2fd8e1ff30531c189caec7d42034cf1b4ad51c6d",
+      "fadeStart": 0.6675,
+      "trimEnd": 0.6825,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16020,
+      "preservedPrefixSha256": "7d08d5bc4b5e8c39dce2bd81a0a2554ed8299f59de390c06658aa3bd3bb4c133",
+      "prefixMaxAbsoluteError": 1.1896599971805699e-07
+    }
   },
   "本|běn": {
-    "src": "./assets/speech/da9eb48278c1ff5c52c4.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-50b108fa7fc7cd4f53b654b3.wav",
+    "duration": 0.6725,
     "hanzi": "本",
     "pinyin": "běn",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄅㄣ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/da9eb48278c1ff5c52c4.mp3",
+      "originalSha256": "f07b9d36b468c9b98fd265eea46c3dd3602e8a27867b1aae98927c164c6f2767",
+      "fadeStart": 0.6175,
+      "trimEnd": 0.6325,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 14820,
+      "preservedPrefixSha256": "bfb14eb9c803edfb66f6ed1bc85f520ff7b7715f60ca6df3ac5a97872d8813cd",
+      "prefixMaxAbsoluteError": 1.1893644114024937e-07
+    }
   },
   "台|tái": {
-    "src": "./assets/speech/0268d6f2b5ddcedc5ecc.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-bbc2583228f9f88781d11a4d.wav",
+    "duration": 0.7625,
     "hanzi": "台",
     "pinyin": "tái",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊㄞ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/0268d6f2b5ddcedc5ecc.mp3",
+      "originalSha256": "5b35a3cd514f4c908f188bcc664a4b9bc64015c188120de09bf883524f38ced0",
+      "fadeStart": 0.7075,
+      "trimEnd": 0.7225,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16980,
+      "preservedPrefixSha256": "98f44cbf72dad0a21c8ed22affd2ed9a16250a5da9982314a9a79c162ebb5f30",
+      "prefixMaxAbsoluteError": 1.1894007911905646e-07
+    }
   },
   "支|zhī": {
     "src": "./assets/speech/2b3f454c70fe30eb8eb9.mp3",
@@ -3749,29 +7485,65 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄓ十1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/2b3f454c70fe30eb8eb9.mp3",
+      "originalSha256": "e1be5b22719c7bfd206e2f14af273727c4f38f348bed26e94814d8ba1d2c4b73",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "张|zhāng": {
-    "src": "./assets/speech/3f04eeab3879f9ff88a5.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-e338284c8f1fa845bca9985f.wav",
+    "duration": 0.7025,
     "hanzi": "张",
     "pinyin": "zhāng",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄓㄤ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/3f04eeab3879f9ff88a5.mp3",
+      "originalSha256": "e931cc4a6a84809f31080272848f30475f41b832f1660fb070448db7706bf8bb",
+      "fadeStart": 0.6475,
+      "trimEnd": 0.6625,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15540,
+      "preservedPrefixSha256": "7629e5f52038f418be4ed9da56b77542ab3a019290a580e56d505308d57576ac",
+      "prefixMaxAbsoluteError": 1.189691829495132e-07
+    }
   },
   "件|jiàn": {
-    "src": "./assets/speech/fea426cd165727cd1875.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-257f916cda780c5bc57c07fc.wav",
+    "duration": 0.7375,
     "hanzi": "件",
     "pinyin": "jiàn",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ言4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/fea426cd165727cd1875.mp3",
+      "originalSha256": "625b4f0ab1391d5adf8e6e262dc36860ac6ad465c19c90c9555363cd783a709f",
+      "fadeStart": 0.6825,
+      "trimEnd": 0.6975,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16380,
+      "preservedPrefixSha256": "4afa2b3f1990cfb46e2f562f39555e91088260fea310a2ed7c1cca385520d4b4",
+      "prefixMaxAbsoluteError": 1.1896463547600433e-07
+    }
   },
   "条|tiáo": {
     "src": "./assets/speech/2efc832ea3c4a87b367a.mp3",
@@ -3782,51 +7554,113 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊ要2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.9,
+      "originalSrc": "./assets/speech/2efc832ea3c4a87b367a.mp3",
+      "originalSha256": "d1d2c867fdf27dc3952306cc52449cbb8f33cdf00604e712124d324dcdc411a7",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "把|bǎ": {
-    "src": "./assets/speech/c5e94cda8c1292892a36.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-832d9d6f07967cd29e2dfe28.wav",
+    "duration": 0.6975,
     "hanzi": "把",
     "pinyin": "bǎ",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄅㄚ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/c5e94cda8c1292892a36.mp3",
+      "originalSha256": "787deb3fc0f11a2fbca6b2b53c39d31d80f5df31c36bfe85487a16138b17651a",
+      "fadeStart": 0.6425,
+      "trimEnd": 0.6575,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15420,
+      "preservedPrefixSha256": "5e368631f390e84f12db77b8e7264977c3fd9ccb0af5096496c044c3b3bc83c7",
+      "prefixMaxAbsoluteError": 1.189760041597765e-07
+    }
   },
   "辆|liàng": {
-    "src": "./assets/speech/3e551b8b9ae25c6b74f0.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-233e04606f3d31d24df96d26.wav",
+    "duration": 0.6975,
     "hanzi": "辆",
     "pinyin": "liàng",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌ阳4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/3e551b8b9ae25c6b74f0.mp3",
+      "originalSha256": "aa02c0bad2851a259b38a31e2700a6a5533dd5f9aae55b9a4cb25dd18079afbd",
+      "fadeStart": 0.6425,
+      "trimEnd": 0.6575,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15420,
+      "preservedPrefixSha256": "001d4e9cb7edeeaa3348e84286a473a3bb9e3426e4480e26464b6a96cf380199",
+      "prefixMaxAbsoluteError": 1.1895645002368838e-07
+    }
   },
   "盘|pán": {
-    "src": "./assets/speech/32961f04434b8f0e78e1.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-68adb6807917ae4dbd47667a.wav",
+    "duration": 0.7475,
     "hanzi": "盘",
     "pinyin": "pán",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄆㄢ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/32961f04434b8f0e78e1.mp3",
+      "originalSha256": "2a5532d8b60a5bca6eac5fa85360c1866bea17b652226c3dcbffd1290da76219",
+      "fadeStart": 0.6925,
+      "trimEnd": 0.7075,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16620,
+      "preservedPrefixSha256": "7888d359ab710c9900a6eb3dbd7a2aab3de9cf3c275a1866fa684117099b0243",
+      "prefixMaxAbsoluteError": 1.1896736396010965e-07
+    }
   },
   "碗|wǎn": {
-    "src": "./assets/speech/99ad9a39eec72f8d0ab8.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-a2fed7df2b64a5067a1c9872.wav",
+    "duration": 0.6975,
     "hanzi": "碗",
     "pinyin": "wǎn",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "万3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/99ad9a39eec72f8d0ab8.mp3",
+      "originalSha256": "c0ca36ce4ea053fd8b134e2b3ded6d3df5c056dc08a2fc8d4661f0c6ca2ab1ff",
+      "fadeStart": 0.6425,
+      "trimEnd": 0.6575,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15420,
+      "preservedPrefixSha256": "d5683dec45491ae9fb9f8acc141aae541021db589d429eddd29a1dd5fc68810e",
+      "prefixMaxAbsoluteError": 1.1895326679223217e-07
+    }
   },
   "家|jiā": {
     "src": "./assets/speech/b86a9bfd65bcc2f29507.mp3",
@@ -3837,18 +7671,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ压1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/b86a9bfd65bcc2f29507.mp3",
+      "originalSha256": "d20d715a07fada9c51d47faa6a14e05477e7a2e47cc35b9734e37d3938ec16cc",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "块|kuài": {
-    "src": "./assets/speech/4d706768d36e82fa2ba8.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-0bf9280e78fafe5c806d804c.wav",
+    "duration": 0.6975,
     "hanzi": "块",
     "pinyin": "kuài",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄎ外4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/4d706768d36e82fa2ba8.mp3",
+      "originalSha256": "e5f95dfd07ba04d09b1c16acfa8d4c8f3dcb6b428b2395cad009f8abee4f4fed",
+      "fadeStart": 0.6425,
+      "trimEnd": 0.6575,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15420,
+      "preservedPrefixSha256": "1c55a59aee1bcd92a8df02ebb14c0761c2adddf1ef29774a84775e6eed1fb8ba",
+      "prefixMaxAbsoluteError": 1.189691829495132e-07
+    }
   },
   "盒|hé": {
     "src": "./assets/speech/3dd7fc457da379e142c4.mp3",
@@ -3859,29 +7716,65 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏㄜ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/3dd7fc457da379e142c4.mp3",
+      "originalSha256": "a0c6110a169e8ff5e7566f85f7bd9369be8bff3d209ab2ce5689423876e0697d",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "顿|dùn": {
-    "src": "./assets/speech/01cdac44c69d35b3a991.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-42c4c35f620adf0439e96985.wav",
+    "duration": 0.6725,
     "hanzi": "顿",
     "pinyin": "dùn",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉ文4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/01cdac44c69d35b3a991.mp3",
+      "originalSha256": "2b2a199b5c6734a840b21284c86264200b0dd669570f66db0ea292d628f8b433",
+      "fadeStart": 0.6175,
+      "trimEnd": 0.6325,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 14820,
+      "preservedPrefixSha256": "f9f1653fb8fc881ed7de7256287eb6d9f9c60a203c0f3e1431a604aad2980f8c",
+      "prefixMaxAbsoluteError": 1.1894735507667065e-07
+    }
   },
   "遍|biàn": {
-    "src": "./assets/speech/1660eef86f08a9488582.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-83b03f18743c40a190492dcb.wav",
+    "duration": 0.6725,
     "hanzi": "遍",
     "pinyin": "biàn",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄅ言4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/1660eef86f08a9488582.mp3",
+      "originalSha256": "5a67e7e777834e53f7e64d29532afdcc3363e3e471470f903911ca2b2462ba65",
+      "fadeStart": 0.6175,
+      "trimEnd": 0.6325,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 14820,
+      "preservedPrefixSha256": "f97865ab22330f82a229ba0a6909b3e938bfd01cb4c1906466060f3f3a4d48d5",
+      "prefixMaxAbsoluteError": 1.1892370821442455e-07
+    }
   },
   "双|shuāng": {
     "src": "./assets/speech/17363023ce9a58f1dc62.mp3",
@@ -3892,18 +7785,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕ王1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.925,
+      "originalSrc": "./assets/speech/17363023ce9a58f1dc62.mp3",
+      "originalSha256": "c35b2ed59427cb9682c6791120f0a743117340ec8e7fae5da462ca07ee85b950",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "份|fèn": {
-    "src": "./assets/speech/41fb458b9828af77875c.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-769a1af6144b2e7d8f4b4813.wav",
+    "duration": 0.7275,
     "hanzi": "份",
     "pinyin": "fèn",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄈㄣ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/41fb458b9828af77875c.mp3",
+      "originalSha256": "e8af2c3913b5a322d74728b61a548eecebfec4b517654b13c6ae02101071ad1c",
+      "fadeStart": 0.6725,
+      "trimEnd": 0.6875,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16140,
+      "preservedPrefixSha256": "18b102b653e98f62bd90fb09cb2db529db56359f5c3aa6c7e4b2c4d881ded1b1",
+      "prefixMaxAbsoluteError": 1.1893962437170558e-07
+    }
   },
   "谁|shéi": {
     "src": "./assets/speech/cbe2c7cf3f2a083bf98e.mp3",
@@ -3914,7 +7830,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕㄟ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/cbe2c7cf3f2a083bf98e.mp3",
+      "originalSha256": "ad19c4587239a34c9b7113f611b1ceb436e11073ea5d48049a1e6f4dc0f35625",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "什么|shén me": {
     "src": "./assets/speech/bb9cd9802c6f28272fe9.mp3",
@@ -3925,18 +7851,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕㄣ2ㄇㄜ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.025,
+      "originalSrc": "./assets/speech/bb9cd9802c6f28272fe9.mp3",
+      "originalSha256": "d4938d2664aba479a0a085b240025f75cc79799cdbf84b95c4e3433e768f03f1",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "哪儿|nǎr": {
-    "src": "./assets/speech/ef1d2ddfd206b654ff43.mp3",
-    "duration": 0.825,
+    "src": "./assets/speech/tail-5956620a11ba054011e37d34.wav",
+    "duration": 0.6925,
     "hanzi": "哪儿",
     "pinyin": "nǎr",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄋㄚR3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.825,
+      "originalSrc": "./assets/speech/ef1d2ddfd206b654ff43.mp3",
+      "originalSha256": "523c001e649bcdda21025a85fe6caf53b9adb41d27ccf980d5e724f05ee09fe9",
+      "fadeStart": 0.6375,
+      "trimEnd": 0.6525,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15300,
+      "preservedPrefixSha256": "3637ddbb633ac6d89ef24b1ccfc9521821ee7bc96143216b376e102a45eec87b",
+      "prefixMaxAbsoluteError": 1.1895463103428483e-07
+    }
   },
   "哪个|nǎ ge": {
     "src": "./assets/speech/7720ce8f8b3adf00aeb7.mp3",
@@ -3947,7 +7896,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄋㄚ3ㄍㄜ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/7720ce8f8b3adf00aeb7.mp3",
+      "originalSha256": "fc044bd8773205c57e1569628cf4dfa75e88a3dc88052677766053631765a4ff",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "怎么|zěn me": {
     "src": "./assets/speech/0f0985d23d9997424a6a.mp3",
@@ -3958,7 +7917,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄗㄣ3ㄇㄜ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.975,
+      "originalSrc": "./assets/speech/0f0985d23d9997424a6a.mp3",
+      "originalSha256": "040d01898b9420dff5c9de94ba5a0a438ffb852ca4e2b30d236f9c4bd5885d97",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "怎么样|zěn me yàng": {
     "src": "./assets/speech/44b20cc151669944e992.mp3",
@@ -3969,18 +7938,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄗㄣ3ㄇㄜ5阳4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.25,
+      "originalSrc": "./assets/speech/44b20cc151669944e992.mp3",
+      "originalSha256": "7b95e0f623633babb211c5d534d885e506b1adaba5f3baa9433e11e13b22f408",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "几|jǐ": {
-    "src": "./assets/speech/004a72a78f6205cc26a1.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-81224a08a419203441b1e756.wav",
+    "duration": 0.6975,
     "hanzi": "几",
     "pinyin": "jǐ",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐㄧ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/004a72a78f6205cc26a1.mp3",
+      "originalSha256": "13ab9321317c358c7dea5dd29d7c4cb11257d239c42594777eb4716ce7748d31",
+      "fadeStart": 0.6425,
+      "trimEnd": 0.6575,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15420,
+      "preservedPrefixSha256": "07f2b283cee1649b06fd0db48a5d976863b5fbcabc9f0f1ce62ce852df4d45f2",
+      "prefixMaxAbsoluteError": 1.1894735507667065e-07
+    }
   },
   "多少|duō shao": {
     "src": "./assets/speech/e4025758c0bd30592a79.mp3",
@@ -3991,7 +7983,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉ我1ㄕㄠ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/e4025758c0bd30592a79.mp3",
+      "originalSha256": "3a7bcbe88260e83c28884b96718d36cb06911bcc50894f265a5b5567b52fe080",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "多大|duō dà": {
     "src": "./assets/speech/645427856163062a05de.mp3",
@@ -4002,7 +8004,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉ我1ㄉㄚ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/645427856163062a05de.mp3",
+      "originalSha256": "d1fba45633b74d04426f58fc0897d531bfd175f511643da9455ff7a2df13e4fe",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "什么时候|shén me shí hou": {
     "src": "./assets/speech/14d80907921464aa8a57.mp3",
@@ -4013,7 +8025,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕㄣ2ㄇㄜ5ㄕ十2ㄏㄡ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.8,
+      "originalSrc": "./assets/speech/14d80907921464aa8a57.mp3",
+      "originalSha256": "fe010fbe24b24308428e980773f9c17a8ca134bc688924d4f6ff6691d654c735",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "多长时间|duō cháng shí jiān": {
     "src": "./assets/speech/7c5080370d4c689e59bb.mp3",
@@ -4024,29 +8046,65 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉ我1ㄔㄤ2ㄕ十2ㄐ言1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.95,
+      "originalSrc": "./assets/speech/7c5080370d4c689e59bb.mp3",
+      "originalSha256": "7427fbea1ba82c85d328bd88ac2bb3b3a7f61982e47feeafd68399a79571832c",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "想|xiǎng": {
-    "src": "./assets/speech/219261af50ae90fe9226.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-8c5019a2c3febe090ec9b769.wav",
+    "duration": 0.7625,
     "hanzi": "想",
     "pinyin": "xiǎng",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ阳3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/219261af50ae90fe9226.mp3",
+      "originalSha256": "c259d10032cfdf3d8845ebff15b665cb23cdf2253ed465069435f51a0d04e9a4",
+      "fadeStart": 0.7075,
+      "trimEnd": 0.7225,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16980,
+      "preservedPrefixSha256": "54bc4f601c91ec98e8bac8009c76ab8997d65924f6af6133de412b2d5c486fd0",
+      "prefixMaxAbsoluteError": 1.1889460438396782e-07
+    }
   },
   "得|děi": {
-    "src": "./assets/speech/3204381d82fa64285f8a.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-caaa859359820e58820eaf20.wav",
+    "duration": 0.6975,
     "hanzi": "得",
     "pinyin": "děi",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉㄟ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/3204381d82fa64285f8a.mp3",
+      "originalSha256": "11613a91826be077020a850f285cdc0d3a6392eddf20befef7b0334345541fe1",
+      "fadeStart": 0.6425,
+      "trimEnd": 0.6575,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15420,
+      "preservedPrefixSha256": "c964ac81f9aa7197693e41457fdd8c79f38e58d7f7209b4b9f7a6c5157c7f76c",
+      "prefixMaxAbsoluteError": 1.1894189810846001e-07
+    }
   },
   "打算|dǎ suàn": {
     "src": "./assets/speech/0390d0e1d15e47199fd7.mp3",
@@ -4057,7 +8115,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉㄚ3ㄙ万4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/0390d0e1d15e47199fd7.mp3",
+      "originalSha256": "7377ca75f580d9fc37bbde0e217845824a6abdd71b1630b5f9397cf86bb61476",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "准备|zhǔn bèi": {
     "src": "./assets/speech/92e0a75fe7540a33a79b.mp3",
@@ -4068,7 +8136,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄓ文3ㄅㄟ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/92e0a75fe7540a33a79b.mp3",
+      "originalSha256": "839a8a22fc29cfe59296e4dc429c927f71132374b015974b098a53afdb6cfd89",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "应该|yīng gāi": {
     "src": "./assets/speech/1b9dcfac2ed81fe16940.mp3",
@@ -4079,7 +8157,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "应1ㄍㄞ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/1b9dcfac2ed81fe16940.mp3",
+      "originalSha256": "5a42d5c17a43aedd1b6af3935cbedc85c3722d27435ccf799ed564024a3d8e3c",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "愿意|yuàn yì": {
     "src": "./assets/speech/dc3e6c4686229b2127a4.mp3",
@@ -4090,7 +8178,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "元4ㄧ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/dc3e6c4686229b2127a4.mp3",
+      "originalSha256": "e6cfa7223105a34c7d6e0478f611d3c6423399cfb0003129193ae5e9a8ef8feb",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "会|huì": {
     "src": "./assets/speech/5c6615e35c52bd861fc1.mp3",
@@ -4101,18 +8199,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏ为4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.9,
+      "originalSrc": "./assets/speech/5c6615e35c52bd861fc1.mp3",
+      "originalSha256": "7a81accbeb5d17c075af7539449dc96c1aa909e0bbc131b9ca1d2eaf97dccb11",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "能|néng": {
-    "src": "./assets/speech/db44654f68645a215a91.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-833fb9fd64f54cf98197b17b.wav",
+    "duration": 0.6975,
     "hanzi": "能",
     "pinyin": "néng",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄋㄥ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/db44654f68645a215a91.mp3",
+      "originalSha256": "93903c08198d0b0ca9dc30596aad631fefac217b0ac1bfa590f8dedc73295629",
+      "fadeStart": 0.6425,
+      "trimEnd": 0.6575,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15420,
+      "preservedPrefixSha256": "e57bcf5db627171f76c4c6f541ef948333b4ebab37236ac6a7e095e1178bfd3a",
+      "prefixMaxAbsoluteError": 1.1897463991772383e-07
+    }
   },
   "可以|kě yǐ": {
     "src": "./assets/speech/2fc521cb933c0f9c942d.mp3",
@@ -4123,18 +8244,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄎㄜ2ㄧ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/2fc521cb933c0f9c942d.mp3",
+      "originalSha256": "f5302e9360bafb565ce762270b3a5a57fad254538cbbe2b1b746b8ebe1d636bc",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "跟|gēn": {
-    "src": "./assets/speech/7bab94d7d25941e3ab1e.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-1aaf5b06fce7cf42cc73b1e4.wav",
+    "duration": 0.6975,
     "hanzi": "跟",
     "pinyin": "gēn",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍㄣ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/7bab94d7d25941e3ab1e.mp3",
+      "originalSha256": "1db97609b753411d4c05909eb2aaa13867161ff3ec0b42f605d45826e15c3d6d",
+      "fadeStart": 0.6425,
+      "trimEnd": 0.6575,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15420,
+      "preservedPrefixSha256": "40fea0b5a54f4f2e74aca38107085d0d93f15dfec34ad62b0b21944eb48b84cd",
+      "prefixMaxAbsoluteError": 1.1894780982402153e-07
+    }
   },
   "给|gěi": {
     "src": "./assets/speech/fd5494fb63df871b3d9a.mp3",
@@ -4145,29 +8289,65 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍㄟ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.825,
+      "originalSrc": "./assets/speech/fd5494fb63df871b3d9a.mp3",
+      "originalSha256": "b08f281e672bdfc22d2384cfa7d83baf5664afb7017440765b28053f0c21eb46",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "离|lí": {
-    "src": "./assets/speech/e00c3ae17e16fa7f06ca.mp3",
-    "duration": 0.825,
+    "src": "./assets/speech/tail-89ac01e02dca77998a8a6c48.wav",
+    "duration": 0.6725,
     "hanzi": "离",
     "pinyin": "lí",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌㄧ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.825,
+      "originalSrc": "./assets/speech/e00c3ae17e16fa7f06ca.mp3",
+      "originalSha256": "cc91c0094d41abb1a2a06de67bc97b08ee598c78f4d9a63adb43ace8e2983d20",
+      "fadeStart": 0.6175,
+      "trimEnd": 0.6325,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 14820,
+      "preservedPrefixSha256": "ff20db127c229c5714f35095db6cd77d8a75a7880d182500c4a2efbaa2c5eb97",
+      "prefixMaxAbsoluteError": 1.1895645002368838e-07
+    }
   },
   "从|cóng": {
-    "src": "./assets/speech/aaf36e8745d55b5259cf.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-2d5a691a71da5cf2b16de0af.wav",
+    "duration": 0.7225,
     "hanzi": "从",
     "pinyin": "cóng",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄘ中2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/aaf36e8745d55b5259cf.mp3",
+      "originalSha256": "935f13e2c5cc7b7c777dff0ac7a7a83fa40e0bc3a698f2d1eb4bd753976df4f3",
+      "fadeStart": 0.6675,
+      "trimEnd": 0.6825,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16020,
+      "preservedPrefixSha256": "46186c04c0ff2108e47eb26760fcd643b35d7e479bca8141b0c6778c8c47e72d",
+      "prefixMaxAbsoluteError": 1.1893280316144228e-07
+    }
   },
   "从...到...|cóng … dào …": {
     "src": "./assets/speech/7e18593fb8af621689b9.mp3",
@@ -4178,29 +8358,65 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄘ中2,ㄉㄠ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/7e18593fb8af621689b9.mp3",
+      "originalSha256": "2ec73a5f9ec23f98b3bdc3d8819e041e7a3e77e6b80484f6a4453a6f5ce4ac5e",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "被|bèi": {
-    "src": "./assets/speech/4e3b4d3bd17dd4685d53.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-d95a3daaf7d1109498b6f2d0.wav",
+    "duration": 0.6725,
     "hanzi": "被",
     "pinyin": "bèi",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄅㄟ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/4e3b4d3bd17dd4685d53.mp3",
+      "originalSha256": "d6f1e5ac5f4c30d9d2cf4b04189f6c5be17be56c8644f365385b5ecf877dd81c",
+      "fadeStart": 0.6175,
+      "trimEnd": 0.6325,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 14820,
+      "preservedPrefixSha256": "baabf0b471561922ac1835d0878a430894997b27b630a647d562b2ce4b907cc8",
+      "prefixMaxAbsoluteError": 1.1895281204488128e-07
+    }
   },
   "比|bǐ": {
-    "src": "./assets/speech/de9feb33072ae376fc8c.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-a6ea05d3b08ce67fa7668d12.wav",
+    "duration": 0.7025,
     "hanzi": "比",
     "pinyin": "bǐ",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄅㄧ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/de9feb33072ae376fc8c.mp3",
+      "originalSha256": "47674e024c95799ee50e200a7ee19852e3f1d1650e35618466403874dbf86ff5",
+      "fadeStart": 0.6475,
+      "trimEnd": 0.6625,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15540,
+      "preservedPrefixSha256": "87c238d34a26d4c68e67f1b72299ce9010146bdefd253db3bad589edeb7a38b2",
+      "prefixMaxAbsoluteError": 1.1893348528246861e-07
+    }
   },
   "为了|wèi le": {
     "src": "./assets/speech/eb4f1e1e914635cfe745.mp3",
@@ -4211,7 +8427,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "为4ㄌㄜ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.0,
+      "originalSrc": "./assets/speech/eb4f1e1e914635cfe745.mp3",
+      "originalSha256": "b51199db4a56d3cca5a147c5044c6ccae2451752deb8f6e44a6f765d6993f0dc",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "除了|chú le": {
     "src": "./assets/speech/5055e073962bb13ae8da.mp3",
@@ -4222,7 +8448,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔㄨ2ㄌㄜ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/5055e073962bb13ae8da.mp3",
+      "originalSha256": "0f820a40faab604934ed2b31777aceb8a599c25bd41bb58d77bbda1496342dd8",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "关于|guān yú": {
     "src": "./assets/speech/ec3ed519a00765787286.mp3",
@@ -4233,7 +8469,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍ万1ㄩ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/ec3ed519a00765787286.mp3",
+      "originalSha256": "dff1f035af961c0ac7d50589eec502068048f1b46a933d6e5217d5cea6792383",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "因为...所以...|yīn wèi … suǒ yǐ …": {
     "src": "./assets/speech/5e6766e741f6503e400e.mp3",
@@ -4244,7 +8490,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "阴1为4,ㄙ我3ㄧ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.975,
+      "originalSrc": "./assets/speech/5e6766e741f6503e400e.mp3",
+      "originalSha256": "2c6bfb388fb8af6450b88d567343719d3115694bacb13371064d1c5c1496fe03",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "虽然...但是...|suī rán … dàn shì …": {
     "src": "./assets/speech/fe5eea104803af5d26c4.mp3",
@@ -4255,7 +8511,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄙ为1ㄖㄢ2,ㄉㄢ4ㄕ十4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.975,
+      "originalSrc": "./assets/speech/fe5eea104803af5d26c4.mp3",
+      "originalSha256": "73e5c4549862da036ad9f5a0d6096ff44d460edcace0b003859ef47d5be25147",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "不过|bù guò": {
     "src": "./assets/speech/8d005971288115e2272a.mp3",
@@ -4266,7 +8532,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄅㄨ2ㄍ我4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/8d005971288115e2272a.mp3",
+      "originalSha256": "540f2fd96fa2c48d7c077332b53465d704b6c10acee590df0b3dd52df3ec0def",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "不但...而且...|bú dàn … ér qiě …": {
     "src": "./assets/speech/d01dc9885c18293ade2d.mp3",
@@ -4277,7 +8553,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄅㄨ2ㄉㄢ4,ㄦ2ㄑㄝ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.95,
+      "originalSrc": "./assets/speech/d01dc9885c18293ade2d.mp3",
+      "originalSha256": "9120513491e2a2eefde45f75b32a6dbe59575527dfe96e7f4e33ba5828720e88",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "就是...也...|jiù shì … yě …": {
     "src": "./assets/speech/02e30bd8f6e4af4319de.mp3",
@@ -4288,7 +8574,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ又4ㄕ十4,ㄝ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.6,
+      "originalSrc": "./assets/speech/02e30bd8f6e4af4319de.mp3",
+      "originalSha256": "c508e856359f77cd2c6c05f8b8123d1fe86824dd6ed2bb214929728995402a6d",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "只要...就...|zhǐ yào … jiù …": {
     "src": "./assets/speech/8c3839313b6cb7497172.mp3",
@@ -4299,7 +8595,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄓ十3要4,ㄐ又4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.525,
+      "originalSrc": "./assets/speech/8c3839313b6cb7497172.mp3",
+      "originalSha256": "6904881f8fb3ee3085c821f9d9bea4de89bc760e333193e7492ce487568ca94a",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "只有...才...|zhǐ yǒu … cái …": {
     "src": "./assets/speech/6a8314c97a874786184f.mp3",
@@ -4310,7 +8616,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄓ十3又3,ㄘㄞ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.4,
+      "originalSrc": "./assets/speech/6a8314c97a874786184f.mp3",
+      "originalSha256": "31d7202ed744f7a822252234ef411476427ceebfa1a81d267bad4572227ac301",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "于是|yú shì": {
     "src": "./assets/speech/694a894ad9b494dc909d.mp3",
@@ -4321,7 +8637,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄩ2ㄕ十4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/694a894ad9b494dc909d.mp3",
+      "originalSha256": "4b1ad9a5279ac8b92767734492da9ae609c2fd09d564947ce6b4fa2ae1f48793",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "如果...就...|rú guǒ … jiù …": {
     "src": "./assets/speech/25477e703856b290e657.mp3",
@@ -4332,7 +8658,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄖㄨ2ㄍ我3,ㄐ又4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.6,
+      "originalSrc": "./assets/speech/25477e703856b290e657.mp3",
+      "originalSha256": "013b8dc70ab274208d08803e0d1c9070212a492a4759f3b7badbb664214fdacb",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "既然...就...|jì rán … jiù …": {
     "src": "./assets/speech/72783e1d39257c04dbad.mp3",
@@ -4343,7 +8679,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐㄧ4ㄖㄢ2,ㄐ又4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.575,
+      "originalSrc": "./assets/speech/72783e1d39257c04dbad.mp3",
+      "originalSha256": "62cdab10b410f7b186b2b6a5b7cfbb0f006d7a8769c3bd820e7530924ec6f957",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "即使...也...|jí shǐ … yě …": {
     "src": "./assets/speech/be8491a4e3fff2d439ba.mp3",
@@ -4354,7 +8700,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐㄧ2ㄕ十3,ㄝ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.65,
+      "originalSrc": "./assets/speech/be8491a4e3fff2d439ba.mp3",
+      "originalSha256": "ba699138d5668a7816decb7ed54cfd8649fbef10ac851d1dac3105df79eb4838",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "时间|shí jiān": {
     "src": "./assets/speech/e6a5bd1ef6023c95c1b9.mp3",
@@ -4365,7 +8721,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕ十2ㄐ言1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/e6a5bd1ef6023c95c1b9.mp3",
+      "originalSha256": "5f0cc088a532b9bd75a120ba3f68b03b02880f03b7acc5be0dccb333effe13b5",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "今后|jīn hòu": {
     "src": "./assets/speech/63f1c1e2e73633447803.mp3",
@@ -4376,7 +8742,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ阴1ㄏㄡ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/63f1c1e2e73633447803.mp3",
+      "originalSha256": "88bd776299399df13e27baca9858012aa8279fdc2d5a5daf96d0d09c62c96936",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "最初|zuì chū": {
     "src": "./assets/speech/253e7e3ebfb5a840f6d7.mp3",
@@ -4387,7 +8763,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄗ为4ㄔㄨ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/253e7e3ebfb5a840f6d7.mp3",
+      "originalSha256": "2bf931c67fd3477d350e0d53db64fe6cd20a258de40ca5562fc741b37479f959",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "傍晚|bàng wǎn": {
     "src": "./assets/speech/526c8f42f3a4366cca6f.mp3",
@@ -4398,7 +8784,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄅㄤ4万3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/526c8f42f3a4366cca6f.mp3",
+      "originalSha256": "01c4a642c5957ee1932e48185f9984ca4818bbd9992709324d92b94d819705c5",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "每年|měi nián": {
     "src": "./assets/speech/8a9b4d43517db6c03996.mp3",
@@ -4409,7 +8805,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄇㄟ3ㄋ言2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/8a9b4d43517db6c03996.mp3",
+      "originalSha256": "5548bc3e775da61ea11a715a43b8df72d41cf4f63a807c937b1d988848ae7b23",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "星期天|xīng qī tiān": {
     "src": "./assets/speech/b26a5fcd1e0c6114c68c.mp3",
@@ -4420,7 +8826,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ应1ㄑㄧ1ㄊ言1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.65,
+      "originalSrc": "./assets/speech/b26a5fcd1e0c6114c68c.mp3",
+      "originalSha256": "dff933b573ce819fa511dbdede46fdd701902fa4dbf9ff40eca1cd74de7e87c5",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "季节|jì jié": {
     "src": "./assets/speech/251be99753f34a4c8843.mp3",
@@ -4431,7 +8847,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐㄧ4ㄐㄝ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/251be99753f34a4c8843.mp3",
+      "originalSha256": "ea42a417e77cd89443c2bfac2a1823a0f19223befa03b721783eb0026ab530d2",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "寒假|hán jià": {
     "src": "./assets/speech/d12ae50ce6b54bcf6c76.mp3",
@@ -4442,7 +8868,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏㄢ2ㄐ压4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/d12ae50ce6b54bcf6c76.mp3",
+      "originalSha256": "5a197b20c2b84a19a597f2fdc83000ba1910391426ae81817ba01778f973694d",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "春节|chūn jié": {
     "src": "./assets/speech/0e9c8dcabda56e4b300d.mp3",
@@ -4453,7 +8889,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔ文1ㄐㄝ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/0e9c8dcabda56e4b300d.mp3",
+      "originalSha256": "dbb237d71fe4b117bb7e888c9a13fd1b8b85eabe515e368ee96cb5c51f4ec0fe",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "除夕|chú xī": {
     "src": "./assets/speech/878a635709ca791ff7bd.mp3",
@@ -4464,7 +8910,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔㄨ2ㄒㄧ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.175,
+      "originalSrc": "./assets/speech/878a635709ca791ff7bd.mp3",
+      "originalSha256": "68ddda47432f1ca644ac8e59e64dddcce9ff1ded17c0d516c74c4af786c0f3ec",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "时候|shí hou": {
     "src": "./assets/speech/44a01df8eec9de0c9c9e.mp3",
@@ -4475,7 +8931,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕ十2ㄏㄡ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/44a01df8eec9de0c9c9e.mp3",
+      "originalSha256": "a5b9102901d803265fd6e562bbe0d0cee772cd423b507d8bdae76e9671b87813",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "时刻|shí kè": {
     "src": "./assets/speech/1f9b291e7e9fe6027596.mp3",
@@ -4486,7 +8952,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕ十2ㄎㄜ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/1f9b291e7e9fe6027596.mp3",
+      "originalSha256": "c77c7334a02e453cf9630ec38c511864ef59793c69b24667b1f2b3b86901e00b",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "时代|shí dài": {
     "src": "./assets/speech/fcb2b24bf9b4c70e245e.mp3",
@@ -4497,7 +8973,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕ十2ㄉㄞ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/fcb2b24bf9b4c70e245e.mp3",
+      "originalSha256": "a197a5c0a571ebc1299451e4dfbfe222b2340f11dff1840bbddca8aca666e0cb",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "以前|yǐ qián": {
     "src": "./assets/speech/bb03dbaded1aa7a6b10b.mp3",
@@ -4508,7 +8994,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄧ3ㄑ言2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/bb03dbaded1aa7a6b10b.mp3",
+      "originalSha256": "e26b2235775f2ba89f85a3a2345fbd1be92d2f14e8e58ffbb632d08327986e0a",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "过去|guò qù": {
     "src": "./assets/speech/dd43bae63afb4f6d51e2.mp3",
@@ -4519,7 +9015,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍ我4ㄑㄩ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/dd43bae63afb4f6d51e2.mp3",
+      "originalSha256": "d9fa2304aa6bb32fa69bc695095c10ada612d13cee188e2aae601ea7f5a533ce",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "刚才|gāng cái": {
     "src": "./assets/speech/715507533f5b5f8aef6a.mp3",
@@ -4530,7 +9036,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍㄤ1ㄘㄞ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/715507533f5b5f8aef6a.mp3",
+      "originalSha256": "23846ef681ba87b2052a496a14a19eb45646d940896f105c0fc0022157912cf7",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "现在|xiàn zài": {
     "src": "./assets/speech/3626bd7e2dbd3e6cb1d7.mp3",
@@ -4541,7 +9057,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ言4ㄗㄞ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/3626bd7e2dbd3e6cb1d7.mp3",
+      "originalSha256": "8889b95226f7388cb46306642bbab7a9fc9127ca7083f48cdc35ebb672b46578",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "以后|yǐ hòu": {
     "src": "./assets/speech/6d8d333da0a1a09d9019.mp3",
@@ -4552,7 +9078,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄧ3ㄏㄡ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/6d8d333da0a1a09d9019.mp3",
+      "originalSha256": "53ecf89a4b974bc0bb935ce766e9145baa31f9af306d913a4c90c36a618f6c96",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "目前|mù qián": {
     "src": "./assets/speech/9ac3378d4c79c6d5fcf2.mp3",
@@ -4563,7 +9099,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄇㄨ4ㄑ言2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/9ac3378d4c79c6d5fcf2.mp3",
+      "originalSha256": "c2bf6a2ab1f1450164a2c14d0aaf80665a7f288707dcec4a211ca6a3405fb621",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "将来|jiāng lái": {
     "src": "./assets/speech/4ccacd8773b3ba7b4f57.mp3",
@@ -4574,7 +9120,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ阳1ㄌㄞ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/4ccacd8773b3ba7b4f57.mp3",
+      "originalSha256": "79ac749ee6b476a3fe5025be5eb7ca7b456bbe4ef08d0ec81c3b138555d98c9c",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "未来|wèi lái": {
     "src": "./assets/speech/431bbbb72c4ff30670d9.mp3",
@@ -4585,7 +9141,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "为4ㄌㄞ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/431bbbb72c4ff30670d9.mp3",
+      "originalSha256": "aecefd7f50e75b6b3e6b1d0670178a0544a4c21cc6a8431f0ea9cb7b65fc8dea",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "以来|yǐ lái": {
     "src": "./assets/speech/bd0515f7446066fc9e63.mp3",
@@ -4596,7 +9162,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄧ3ㄌㄞ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.0,
+      "originalSrc": "./assets/speech/bd0515f7446066fc9e63.mp3",
+      "originalSha256": "4ebcbcb39cd10687efa1f7478e9cedf799511e84ee9199d6e72d14eca4eb51be",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "最近|zuì jìn": {
     "src": "./assets/speech/9afcbae4197777d582d8.mp3",
@@ -4607,7 +9183,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄗ为4ㄐ阴4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.2,
+      "originalSrc": "./assets/speech/9afcbae4197777d582d8.mp3",
+      "originalSha256": "27264a8bd625f49b70bd188f69b70d67806abb8e89803429728306db3a917f2b",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "最后|zuì hòu": {
     "src": "./assets/speech/cef7289c432dc3566b40.mp3",
@@ -4618,7 +9204,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄗ为4ㄏㄡ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/cef7289c432dc3566b40.mp3",
+      "originalSha256": "c9d1122f3e718887c21886370e1fecea1175e718fadbbe61fbd58a8cca2de035",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "古代|gǔ dài": {
     "src": "./assets/speech/25f8cae41a6806d6f03e.mp3",
@@ -4629,7 +9225,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍㄨ3ㄉㄞ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/25f8cae41a6806d6f03e.mp3",
+      "originalSha256": "92c4be4e87ecac1cca1ac770d1636c58e1698a6603f2f845ded12e1ca387d58c",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "现代|xiàn dài": {
     "src": "./assets/speech/43311cc036bfeea0f73f.mp3",
@@ -4640,7 +9246,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ言4ㄉㄞ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/43311cc036bfeea0f73f.mp3",
+      "originalSha256": "9702834d60185120d1c77431e780ce9eaa902829e40acefd2e6385c5ef725e18",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "世纪|shì jì": {
     "src": "./assets/speech/b7be75ee615644e950f2.mp3",
@@ -4651,7 +9267,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕ十4ㄐㄧ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.2,
+      "originalSrc": "./assets/speech/b7be75ee615644e950f2.mp3",
+      "originalSha256": "14a789e4838c07c05366e8083c47c5f1d8980464c54510cb9610c7438c770b00",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "早上|zǎo shang": {
     "src": "./assets/speech/805bc246992c3b2b3908.mp3",
@@ -4662,7 +9288,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄗㄠ3ㄕㄤ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/805bc246992c3b2b3908.mp3",
+      "originalSha256": "06c4e139a0a8b5e5a97e447e0bb29427d9509c3c92cd32886dcb37982bef9e2c",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "晚上|wǎn shang": {
     "src": "./assets/speech/195084846d07aa405cd6.mp3",
@@ -4673,7 +9309,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "万3ㄕㄤ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/195084846d07aa405cd6.mp3",
+      "originalSha256": "6731bf728b46ab737290a87f0a4f8f467e981cba06ff8e7d6137e45cb1a7e2b2",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "上午|shàng wǔ": {
     "src": "./assets/speech/6d60b40fed5ade7d87f5.mp3",
@@ -4684,7 +9330,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕㄤ4ㄨ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/6d60b40fed5ade7d87f5.mp3",
+      "originalSha256": "a7d84ef7c7e94f5414ee62906b2a000e9e3f17ef3b55f6b8691de592cc251e6a",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "中午|zhōng wǔ": {
     "src": "./assets/speech/3f082314cf85b8f14c96.mp3",
@@ -4695,7 +9351,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄓ中1ㄨ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/3f082314cf85b8f14c96.mp3",
+      "originalSha256": "7e405bdb413db3b3f8c3c39288b992c962aac66f66a4390c636cdfd494da0638",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "下午|xià wǔ": {
     "src": "./assets/speech/8851074a40d34d4f158a.mp3",
@@ -4706,7 +9372,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ压4ㄨ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.175,
+      "originalSrc": "./assets/speech/8851074a40d34d4f158a.mp3",
+      "originalSha256": "45a49b122774fc5e34ff830e9a12ebde6b24728c2958873225dddd950992a0c0",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "夜里|yè li": {
     "src": "./assets/speech/6a58591be0aa3d486943.mp3",
@@ -4717,7 +9393,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄝ4ㄌㄧ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/6a58591be0aa3d486943.mp3",
+      "originalSha256": "5f5891049b7be28a2f3419e191a2f31224e64066106f0c8e80d6a0b07a239922",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "去年|qù nián": {
     "src": "./assets/speech/e50a74f3b407bfa2c6e9.mp3",
@@ -4728,7 +9414,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄑㄩ4ㄋ言2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/e50a74f3b407bfa2c6e9.mp3",
+      "originalSha256": "d8bda5a69f1181b5c371ad656e6b9c89f910fc5fb155fb5bd345735027d19ecf",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "今年|jīn nián": {
     "src": "./assets/speech/b72fc71d2296339f1809.mp3",
@@ -4739,7 +9435,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ阴1ㄋ言2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/b72fc71d2296339f1809.mp3",
+      "originalSha256": "adf1f0365e8ae8a0d9af0c05e6e5af5e0fda9ab173aad80b2d7824b9ff94cdab",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "明年|míng nián": {
     "src": "./assets/speech/c8e49812c1cca2a7e449.mp3",
@@ -4750,7 +9456,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄇ应2ㄋ言2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/c8e49812c1cca2a7e449.mp3",
+      "originalSha256": "dd7a136df5102c064414a4d8f0b587bb5bc55f19099bceb8736e8ad204d20efd",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "上个月|shàng ge yuè": {
     "src": "./assets/speech/49912cd5f4f473d513eb.mp3",
@@ -4761,7 +9477,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕㄤ4ㄍㄜ5月4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.45,
+      "originalSrc": "./assets/speech/49912cd5f4f473d513eb.mp3",
+      "originalSha256": "b1a9fe0a7cbc80baadb3d8f2ae8d758f95ca5fcecbffecec68773dfecb1620e4",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "这个月|zhè ge yuè": {
     "src": "./assets/speech/41db500a361fd1a88ad7.mp3",
@@ -4772,7 +9498,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄓㄜ4ㄍㄜ5月4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.325,
+      "originalSrc": "./assets/speech/41db500a361fd1a88ad7.mp3",
+      "originalSha256": "95ab2626f2d231e2c04813e13717f6fba80ea82623821ca30033b6121914151e",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "下个月|xià ge yuè": {
     "src": "./assets/speech/ef7f91e20cb25e667f0a.mp3",
@@ -4783,7 +9519,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ压4ㄍㄜ5月4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.475,
+      "originalSrc": "./assets/speech/ef7f91e20cb25e667f0a.mp3",
+      "originalSha256": "ec002c8f7b52e1e9c240c44bdcf618a5995acfabf6aca2ea0d2d4d5d19b0a5c9",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "每个月|měi ge yuè": {
     "src": "./assets/speech/ce72737890a09a1d08e8.mp3",
@@ -4794,7 +9540,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄇㄟ3ㄍㄜ5月4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.425,
+      "originalSrc": "./assets/speech/ce72737890a09a1d08e8.mp3",
+      "originalSha256": "f97476488305eb76ce9f9449fb72875bb028149637244a947748dd1d2fd9a4eb",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "昨天|zuó tiān": {
     "src": "./assets/speech/9df34386981605fcb61c.mp3",
@@ -4805,7 +9561,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄗ我2ㄊ言1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/9df34386981605fcb61c.mp3",
+      "originalSha256": "06cdf4e4af9ad0adaf1537b79288af3958e8b8c50e8919fa7da0dbbc61eac6a0",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "今天|jīn tiān": {
     "src": "./assets/speech/542323acc43768baf5a2.mp3",
@@ -4816,7 +9582,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ阴1ㄊ言1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/542323acc43768baf5a2.mp3",
+      "originalSha256": "632d388836539afb4b0a620a8613ca679675d985be44d8868d2df1b79b87249e",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "明天|míng tiān": {
     "src": "./assets/speech/31405a66d8bcbf28e2b5.mp3",
@@ -4827,7 +9603,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄇ应2ㄊ言1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/31405a66d8bcbf28e2b5.mp3",
+      "originalSha256": "245a3d3689aacbfbb6eb2d75e9f30534af541adc47e59dd06de820998794d56c",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "每天|měi tiān": {
     "src": "./assets/speech/d6f1fb072af7a891f43a.mp3",
@@ -4838,7 +9624,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄇㄟ3ㄊ言1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/d6f1fb072af7a891f43a.mp3",
+      "originalSha256": "91526507a7572b4a8f8d3e2d774b44754da12b5c81959099c975d1e74b0e571f",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "上星期|shàng xīng qī": {
     "src": "./assets/speech/7dc9c78393104926f730.mp3",
@@ -4849,7 +9645,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕㄤ4ㄒ应1ㄑㄧ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.7,
+      "originalSrc": "./assets/speech/7dc9c78393104926f730.mp3",
+      "originalSha256": "b5956f63fa66085c700e87990d136e93fc86c130feebdfc17714540e95607670",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "这星期|zhè xīng qī": {
     "src": "./assets/speech/eb90027fa7d0e8a0e59c.mp3",
@@ -4860,7 +9666,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄓㄜ4ㄒ应1ㄑㄧ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.6,
+      "originalSrc": "./assets/speech/eb90027fa7d0e8a0e59c.mp3",
+      "originalSha256": "f487e9fb602e55bdcc18ac928e3e174e54a3ab9a3826ef4150cd5701a7e1e1bc",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "下星期|xià xīng qī": {
     "src": "./assets/speech/ae7a4b14981acac4da3c.mp3",
@@ -4871,7 +9687,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ压4ㄒ应1ㄑㄧ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.7,
+      "originalSrc": "./assets/speech/ae7a4b14981acac4da3c.mp3",
+      "originalSha256": "4308fd0da9ec2eabca7039ea578a8f4c52630539aa148ca9ee3b7e979eb3960c",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "每星期|měi xīng qī": {
     "src": "./assets/speech/86803c7e4e3bd839c1f0.mp3",
@@ -4882,7 +9708,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄇㄟ3ㄒ应1ㄑㄧ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.6,
+      "originalSrc": "./assets/speech/86803c7e4e3bd839c1f0.mp3",
+      "originalSha256": "c2752b89fef7c64f8b50f2ad2c02ee8ddec21d48230e4f2c393c86d506648800",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "春天|chūn tiān": {
     "src": "./assets/speech/c2d9b84603e7dedcee39.mp3",
@@ -4893,7 +9729,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔ文1ㄊ言1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.2,
+      "originalSrc": "./assets/speech/c2d9b84603e7dedcee39.mp3",
+      "originalSha256": "7c1607668738f16b28ce42b2cf508cdffffe6ac7cd944be7aaa8b31bccf36292",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "夏天|xià tiān": {
     "src": "./assets/speech/ca3d3256b45d8fd23898.mp3",
@@ -4904,7 +9750,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ压4ㄊ言1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.175,
+      "originalSrc": "./assets/speech/ca3d3256b45d8fd23898.mp3",
+      "originalSha256": "f1fee7d08075dae5c3a5b2c534ceb3a4cba05b4ec0d84c0e9d945eb1b2ba9c52",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "秋天|qiū tiān": {
     "src": "./assets/speech/c3a7569c2ee25030b64e.mp3",
@@ -4915,7 +9771,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄑ又1ㄊ言1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/c3a7569c2ee25030b64e.mp3",
+      "originalSha256": "fc2a3f75c3eef9d42983eb6f84ea189afec63732194a2aa40325076f55bfe628",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "冬天|dōng tiān": {
     "src": "./assets/speech/6668d766144542d210b4.mp3",
@@ -4926,7 +9792,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉ中1ㄊ言1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/6668d766144542d210b4.mp3",
+      "originalSha256": "7e37c5888ee37d6225c0b15d901a9ede203e19a56c2a20a9631c6fcceb2a4d48",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "暑假|shǔ jià": {
     "src": "./assets/speech/c6dd33996103a9109cef.mp3",
@@ -4937,7 +9813,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕㄨ3ㄐ压4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/c6dd33996103a9109cef.mp3",
+      "originalSha256": "e204e45a1cae9a799f328a1ab7e46718ad224bef7a7169d1a65465bb50104ada",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "节假日|jié jià rì": {
     "src": "./assets/speech/5c9e0a51ade6a35fd433.mp3",
@@ -4948,7 +9834,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐㄝ2ㄐ压4ㄖ十4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.65,
+      "originalSrc": "./assets/speech/5c9e0a51ade6a35fd433.mp3",
+      "originalSha256": "31542f60184b2b4aed7cc0702c76f2562dfc73b41dec006c47d03d8f0e47dd94",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "新年|xīn nián": {
     "src": "./assets/speech/7818b0a1bf456a6d92ce.mp3",
@@ -4959,7 +9855,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ阴1ㄋ言2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/7818b0a1bf456a6d92ce.mp3",
+      "originalSha256": "586414dd01c9c672d622ef911e8699a80765782083e290aac13e06729560f68d",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "元旦|yuán dàn": {
     "src": "./assets/speech/d74798a5d8300e0bf00a.mp3",
@@ -4970,7 +9876,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "元2ㄉㄢ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/d74798a5d8300e0bf00a.mp3",
+      "originalSha256": "9b814b8a6b022f2c918166f1833697e8aac021191d91e66213ee89e1ca86d9c3",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "国庆节|guó qìng jié": {
     "src": "./assets/speech/ba49f61088c0adbfa1e9.mp3",
@@ -4981,7 +9897,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍ我2ㄑ应4ㄐㄝ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.6,
+      "originalSrc": "./assets/speech/ba49f61088c0adbfa1e9.mp3",
+      "originalSha256": "57e2a449b7c97d0ac2d420be8da9f19f5de52fb5123504ed43faca28fbfd98ae",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "乌龟|wū guī": {
     "src": "./assets/speech/e596b3e2abc1cef1dfbb.mp3",
@@ -4992,7 +9918,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄨ1ㄍ为1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.025,
+      "originalSrc": "./assets/speech/e596b3e2abc1cef1dfbb.mp3",
+      "originalSha256": "4593ce572378fca1b2aa7f99f43980cc8a275d4ef547fb64054b66b17d37db3e",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "兔子|tù zi": {
     "src": "./assets/speech/0db5892a8e84dc5abd76.mp3",
@@ -5003,18 +9939,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊㄨ4ㄗㄭ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/0db5892a8e84dc5abd76.mp3",
+      "originalSha256": "691583b0500cb03046c7504619ee3b4f69bc98c979ebe7f7d4e1f0d2939a4a2b",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "马|mǎ": {
-    "src": "./assets/speech/0693598edb92368f106d.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-497b4135bd3b330ab9bb215e.wav",
+    "duration": 0.6725,
     "hanzi": "马",
     "pinyin": "mǎ",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄇㄚ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/0693598edb92368f106d.mp3",
+      "originalSha256": "f135c472846dff0ead2d4e0204a0e669692b48198688ab720ab5c845605f2f26",
+      "fadeStart": 0.6175,
+      "trimEnd": 0.6325,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 14820,
+      "preservedPrefixSha256": "ab69a902c9c1e6bb0006a5192558c8d7be906d0490108c65a4704c4248616449",
+      "prefixMaxAbsoluteError": 1.1896167961822357e-07
+    }
   },
   "熊猫|xióng māo": {
     "src": "./assets/speech/5d8211401e8a9cf1c08e.mp3",
@@ -5025,18 +9984,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ用2ㄇㄠ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/5d8211401e8a9cf1c08e.mp3",
+      "originalSha256": "7b5e3df633594a192eaa006428d5f8bf8af6e00b10e37471d199c1dd7d45a7e4",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "鱼|yú": {
-    "src": "./assets/speech/7f3f4bcfee15823f2627.mp3",
-    "duration": 0.825,
+    "src": "./assets/speech/tail-63db868b4c60ad5eda146df9.wav",
+    "duration": 0.6475,
     "hanzi": "鱼",
     "pinyin": "yú",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄩ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.825,
+      "originalSrc": "./assets/speech/7f3f4bcfee15823f2627.mp3",
+      "originalSha256": "4f9e2f9a2939e06a2217ce4db43aab3d81dd254689709fc31af2ea000cfd6c8e",
+      "fadeStart": 0.5925,
+      "trimEnd": 0.6075,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 14220,
+      "preservedPrefixSha256": "357e5c0413f24a07af190aa9841f990b2919dbd008b796a6941fce1ffb65e521",
+      "prefixMaxAbsoluteError": 1.1897282092832029e-07
+    }
   },
   "樱花|yīng huā": {
     "src": "./assets/speech/1ec34a7e6ee4049e2415.mp3",
@@ -5047,7 +10029,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "应1ㄏ穵1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/1ec34a7e6ee4049e2415.mp3",
+      "originalSha256": "02697bb5c9aa7aba30c3fad27014c7905a8f0789a830d03c0342fbd40277ccbd",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "玫瑰花|méi guī huā": {
     "src": "./assets/speech/57d12e08255cc1a0b9e8.mp3",
@@ -5058,7 +10050,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄇㄟ2ㄍ为1ㄏ穵1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.4,
+      "originalSrc": "./assets/speech/57d12e08255cc1a0b9e8.mp3",
+      "originalSha256": "25c3ec9bca57dc90973282c7f30b8b5f3869b208065facd4a9dadbef897d04f3",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "天气预报|tiān qì yù bào": {
     "src": "./assets/speech/2e5f149e59c973f19572.mp3",
@@ -5069,7 +10071,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊ言1ㄑㄧ4ㄩ4ㄅㄠ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.925,
+      "originalSrc": "./assets/speech/2e5f149e59c973f19572.mp3",
+      "originalSha256": "bb07f83560c337fa8db9a2e4c444598a4777b2bb4c327d339b4f261642cc27e8",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "月亮|yuè liang": {
     "src": "./assets/speech/17f4cdbb5051d0439a85.mp3",
@@ -5080,7 +10092,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "月4ㄌ阳5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/17f4cdbb5051d0439a85.mp3",
+      "originalSha256": "2bddb6876db3d45dfbb1566a2c87beab667d4f65711f21143d13fd0a6dcd1667",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "晴天|qíng tiān": {
     "src": "./assets/speech/7be8d0a23ba6bd33d05a.mp3",
@@ -5091,7 +10113,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄑ应2ㄊ言1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/7be8d0a23ba6bd33d05a.mp3",
+      "originalSha256": "f83c34d0b8a0cb4b64c9f667b496e30e90423a9de5201e0be3894eced286b83a",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "雷阵雨|léi zhèn yǔ": {
     "src": "./assets/speech/8447430b95fae17eeaab.mp3",
@@ -5102,7 +10134,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌㄟ2ㄓㄣ4ㄩ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.575,
+      "originalSrc": "./assets/speech/8447430b95fae17eeaab.mp3",
+      "originalSha256": "4d31973f09432992af6b23bc62c04b90e3de5485680641d58a5c6c48377d9491",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "动物|dòng wù": {
     "src": "./assets/speech/319e4e747690d722e861.mp3",
@@ -5113,7 +10155,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉ中4ㄨ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/319e4e747690d722e861.mp3",
+      "originalSha256": "3d7cec768fe7896ba5ddfe5fd46fbabadc3e48cefafd383cb1c9b04ae0341915",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "老鼠|lǎo shǔ": {
     "src": "./assets/speech/748590bb159574dbc5d7.mp3",
@@ -5124,18 +10176,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌㄠ2ㄕㄨ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/748590bb159574dbc5d7.mp3",
+      "originalSha256": "4e2adeadbaa1d7f94bd750b0a02402fc2a98604abb27f455292965025daee480",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "牛|niú": {
-    "src": "./assets/speech/4d2c4889ddcb53aec9d8.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-0e4b38fd3283db9046e026e6.wav",
+    "duration": 0.6675,
     "hanzi": "牛",
     "pinyin": "niú",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄋ又2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/4d2c4889ddcb53aec9d8.mp3",
+      "originalSha256": "465948dc58c219cef4934a007a8f466d7c9766121a5c08ebe5d26faa619111f5",
+      "fadeStart": 0.6125,
+      "trimEnd": 0.6275,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 14700,
+      "preservedPrefixSha256": "a2bf4e15256a7ab76ad2c1d897727c7bcc3c9aa20a0f91acf1ba4b98ae65c79d",
+      "prefixMaxAbsoluteError": 1.189255272038281e-07
+    }
   },
   "老虎|lǎo hǔ": {
     "src": "./assets/speech/806edd4046c6c34aa301.mp3",
@@ -5146,7 +10221,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌㄠ2ㄏㄨ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/806edd4046c6c34aa301.mp3",
+      "originalSha256": "0effd4500e0fe2c921423ebb1d1ad7409a81c4433b644bc52569beb81ec092ed",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "蛇|shé": {
     "src": "./assets/speech/a3dc43a905c59213310e.mp3",
@@ -5157,18 +10242,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕㄜ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.9,
+      "originalSrc": "./assets/speech/a3dc43a905c59213310e.mp3",
+      "originalSha256": "47e4a5ecf6dc8528ccd2f434cdb5df3513767c83783ebc1e5363362e9146cf3e",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "羊|yáng": {
-    "src": "./assets/speech/42b960ada6a58b985e1d.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-48368439dc5b87348303fb2b.wav",
+    "duration": 0.7025,
     "hanzi": "羊",
     "pinyin": "yáng",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "阳2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/42b960ada6a58b985e1d.mp3",
+      "originalSha256": "edc2a6178cf0602390eb1b08ea0b16e2a531fd8e3d6c73b009a09941844f7a3a",
+      "fadeStart": 0.6475,
+      "trimEnd": 0.6625,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15540,
+      "preservedPrefixSha256": "ba7ba42c3c9516a9da253b62919599b71fbdd3e2330347621d1074ee289b695e",
+      "prefixMaxAbsoluteError": 1.1895883744728053e-07
+    }
   },
   "猴子|hóu zi": {
     "src": "./assets/speech/cc83d136da650e4d78aa.mp3",
@@ -5179,7 +10287,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏㄡ2ㄗㄭ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/cc83d136da650e4d78aa.mp3",
+      "originalSha256": "e2e0c803392ff35e6d82234ecd6e232f921d469fafbfa924d615f2d306695b8e",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "鸡|jī": {
     "src": "./assets/speech/9e976b058fd7fdf94724.mp3",
@@ -5190,18 +10308,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐㄧ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/9e976b058fd7fdf94724.mp3",
+      "originalSha256": "9c1f31806faecab40f4383d92840259b1c8bbd97fe9268ba6daa3b930c34e3ab",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "狗|gǒu": {
-    "src": "./assets/speech/dd7313c9f0a3df64111c.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-c38eb778063863a97f37a4ba.wav",
+    "duration": 0.6725,
     "hanzi": "狗",
     "pinyin": "gǒu",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍㄡ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/dd7313c9f0a3df64111c.mp3",
+      "originalSha256": "f0e89240c97371e14a644aae41511316621b764e30a66795b75dff8193e53b43",
+      "fadeStart": 0.6175,
+      "trimEnd": 0.6325,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 14820,
+      "preservedPrefixSha256": "a9de85eb690dcd92d19169c1ef4eb11c248b24d531a4b2896d4afce0883a06ea",
+      "prefixMaxAbsoluteError": 1.189691829495132e-07
+    }
   },
   "猪|zhū": {
     "src": "./assets/speech/f1ca48e6ddf1b9cc299e.mp3",
@@ -5212,7 +10353,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄓㄨ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/f1ca48e6ddf1b9cc299e.mp3",
+      "originalSha256": "8fae4d9b06b74c21630a847429e614e401f1390f05e5d7b96ae87901445b7c4c",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "狮子|shī zi": {
     "src": "./assets/speech/89397453486fc2cf0820.mp3",
@@ -5223,7 +10374,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕ十1ㄗㄭ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/89397453486fc2cf0820.mp3",
+      "originalSha256": "99635074d52bf9a7da36c3ef6333ce257bd104e044d5691c5a739da284cd74d1",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "大象|dà xiàng": {
     "src": "./assets/speech/525bb7e95f664e738760.mp3",
@@ -5234,29 +10395,65 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉㄚ4ㄒ阳4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/525bb7e95f664e738760.mp3",
+      "originalSha256": "c68e48bb8f095428c5e32b1bc3cc6b5066206e0a002c089fe2c968e73a1d9ced",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "猫|māo": {
-    "src": "./assets/speech/cd0ab25e049b2a389946.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-573743241c971a03a3a5e89c.wav",
+    "duration": 0.6725,
     "hanzi": "猫",
     "pinyin": "māo",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄇㄠ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/cd0ab25e049b2a389946.mp3",
+      "originalSha256": "cd0424eb898d8062b896124bfcdbd6a4b1737c71228e64d568552005ed8f11ba",
+      "fadeStart": 0.6175,
+      "trimEnd": 0.6325,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 14820,
+      "preservedPrefixSha256": "c6452ac011ab717e4333b459abb25133a5622c4778249c099d18c111d13298cd",
+      "prefixMaxAbsoluteError": 1.1894917406607419e-07
+    }
   },
   "鸟|niǎo": {
-    "src": "./assets/speech/f92fca5d5c4fd3703192.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-b476be65bc67b5314a2a20ea.wav",
+    "duration": 0.6925,
     "hanzi": "鸟",
     "pinyin": "niǎo",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄋ要3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/f92fca5d5c4fd3703192.mp3",
+      "originalSha256": "18e942e737686582f825fc045ba47323c85a76dcba239c311c9f5132e05a6627",
+      "fadeStart": 0.6375,
+      "trimEnd": 0.6525,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15300,
+      "preservedPrefixSha256": "80a957d6f834037b48fe77f5d75622499e22e8d85f8a94e620dfc25eba5ef1d3",
+      "prefixMaxAbsoluteError": 1.1894189810846001e-07
+    }
   },
   "乌鸦|wū yā": {
     "src": "./assets/speech/46d66b1251a16a69b68b.mp3",
@@ -5267,7 +10464,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄨ1压1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.025,
+      "originalSrc": "./assets/speech/46d66b1251a16a69b68b.mp3",
+      "originalSha256": "9b6018d96d4aeea41d4bd6007c0a15fd8a696e0667743f90bd2594679337568e",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "鸽子|gē zi": {
     "src": "./assets/speech/fef16b1254ae9a59091a.mp3",
@@ -5278,7 +10485,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍㄜ1ㄗㄭ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/fef16b1254ae9a59091a.mp3",
+      "originalSha256": "a12230b7134d559bd562e20ca592a2cb6a09266bbe8e72dad3a25ea2a16948ce",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "鸭子|yā zi": {
     "src": "./assets/speech/43ab94381e15026742bb.mp3",
@@ -5289,7 +10506,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "压1ㄗㄭ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/43ab94381e15026742bb.mp3",
+      "originalSha256": "124289712af21b9c93a5103151e35af254fde868afa1d49b0e3c3af6a92f40b9",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "虾|xiā": {
     "src": "./assets/speech/4222800cb72ce2065784.mp3",
@@ -5300,7 +10527,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ压1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/4222800cb72ce2065784.mp3",
+      "originalSha256": "6b584e3f80a5ec58d560368b8b14922a051601f5e068060fd1778e5d78798b4b",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "螃蟹|páng xiè": {
     "src": "./assets/speech/64561b15ed60f668cb5e.mp3",
@@ -5311,7 +10548,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄆㄤ2ㄒㄝ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.175,
+      "originalSrc": "./assets/speech/64561b15ed60f668cb5e.mp3",
+      "originalSha256": "0467f37f2706dead58a7bba6509cf8c8b36f43ca47e4f549f51e009b978ad11e",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "植物|zhí wù": {
     "src": "./assets/speech/632f36b3dbd99cd00d9c.mp3",
@@ -5322,7 +10569,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄓ十2ㄨ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/632f36b3dbd99cd00d9c.mp3",
+      "originalSha256": "56c02b25c478ac01de129947c3a7e469f5cf0e972dad27e732938656cfb6d1ec",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "花|huā": {
     "src": "./assets/speech/1ab920627fb8d71fd7aa.mp3",
@@ -5333,7 +10590,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏ穵1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.9,
+      "originalSrc": "./assets/speech/1ab920627fb8d71fd7aa.mp3",
+      "originalSha256": "57375d9b3ca5ab1a9bc9a54457791ac7be038f4d748e1b47b0dc431808a48916",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "草|cǎo": {
     "src": "./assets/speech/ebb1d16c6faa53947095.mp3",
@@ -5344,7 +10611,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄘㄠ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.95,
+      "originalSrc": "./assets/speech/ebb1d16c6faa53947095.mp3",
+      "originalSha256": "17524fe4d582181a231f1b02b5530a8792b7c49b7094f9b60980a590445beaf6",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "树|shù": {
     "src": "./assets/speech/84343d9853c6fb68561f.mp3",
@@ -5355,7 +10632,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕㄨ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.9,
+      "originalSrc": "./assets/speech/84343d9853c6fb68561f.mp3",
+      "originalSha256": "85e695510db949678c1c65a443e22248b9e91d557b464a02e108f2e139f71b06",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "柳树|liǔ shù": {
     "src": "./assets/speech/d454564690026c76775e.mp3",
@@ -5366,7 +10653,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌ又3ㄕㄨ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/d454564690026c76775e.mp3",
+      "originalSha256": "cfbc170314d21a44fba2a7d14150fbd93843e01ae3be847e168ff10ad6d0d55c",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "杨树|yáng shù": {
     "src": "./assets/speech/965d01aeb6a76ddb96f5.mp3",
@@ -5377,18 +10674,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "阳2ㄕㄨ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.175,
+      "originalSrc": "./assets/speech/965d01aeb6a76ddb96f5.mp3",
+      "originalSha256": "f367e64d39082663317291a3c52707cb895c95717aba1f86a92b51d0aba28fb7",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "松|sōng": {
-    "src": "./assets/speech/9b680ec9ab792117475e.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-238cc5d3fb3f393540488fb3.wav",
+    "duration": 0.7275,
     "hanzi": "松",
     "pinyin": "sōng",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄙ中1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/9b680ec9ab792117475e.mp3",
+      "originalSha256": "a849451c7a1522a4e0ce2e9b90d7185f457250c64f19ccd783b6240c6fa28361",
+      "fadeStart": 0.6725,
+      "trimEnd": 0.6875,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16140,
+      "preservedPrefixSha256": "b3485124fdb179da5480b48fadbe652556ee9eba7abd75119e96fee98dcdaa7c",
+      "prefixMaxAbsoluteError": 1.1897282092832029e-07
+    }
   },
   "庄稼|zhuāng jia": {
     "src": "./assets/speech/59045a08aee39996d4df.mp3",
@@ -5399,7 +10719,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄓ王1ㄐ压5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/59045a08aee39996d4df.mp3",
+      "originalSha256": "c61dd4b1fad469b736b5303a8e0bc21b00b39deb30c73743a8f31b5a7b368207",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "粮食|liáng shi": {
     "src": "./assets/speech/9b1c3741d24fe33c66de.mp3",
@@ -5410,7 +10740,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌ阳2ㄕ十5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/9b1c3741d24fe33c66de.mp3",
+      "originalSha256": "2011f004d49ba4ee9560c285975bc38913fb2ff8b093cdf89b4a1fd749d25386",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "小麦|xiǎo mài": {
     "src": "./assets/speech/d1825344a5c0dac650c5.mp3",
@@ -5421,7 +10761,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ要3ㄇㄞ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/d1825344a5c0dac650c5.mp3",
+      "originalSha256": "9968c807a5deb87ba3367abcbaafc5f6d32a2968b0efffc7e4d7df0823734c47",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "大米|dà mǐ": {
     "src": "./assets/speech/2716422d24264ba9f804.mp3",
@@ -5432,7 +10782,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉㄚ4ㄇㄧ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/2716422d24264ba9f804.mp3",
+      "originalSha256": "8f4de5ca93b021b8f4af8ba7e9af42b89dd945c4aa314311c0b59856840eb225",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "玉米|yù mǐ": {
     "src": "./assets/speech/7e12a623fb667292e41f.mp3",
@@ -5443,7 +10803,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄩ4ㄇㄧ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/7e12a623fb667292e41f.mp3",
+      "originalSha256": "154e7df95f4ad86ef27393cb0a7a5576197e245675134cd75c3b911564ed607d",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "黄豆|huáng dòu": {
     "src": "./assets/speech/8c1585c2a7e5fb045064.mp3",
@@ -5454,7 +10824,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏ王2ㄉㄡ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.175,
+      "originalSrc": "./assets/speech/8c1585c2a7e5fb045064.mp3",
+      "originalSha256": "707b05d79687d06404092c2197d2406725284fcb34f5a0a3c71105cfca89bf2b",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "红小豆|hóng xiǎo dòu": {
     "src": "./assets/speech/c3b7314d950231d6f3b0.mp3",
@@ -5465,7 +10845,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏ中2ㄒ要3ㄉㄡ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.6,
+      "originalSrc": "./assets/speech/c3b7314d950231d6f3b0.mp3",
+      "originalSha256": "fb62c32e66060d3ed919593d624708e5a998743aa7652ab9e3d40668a8e36af3",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "棉花|mián huā": {
     "src": "./assets/speech/9d452ac60c6d1273a0d9.mp3",
@@ -5476,7 +10866,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄇ言2ㄏ穵1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/9d452ac60c6d1273a0d9.mp3",
+      "originalSha256": "b00284f447802301092fb7b4937fae479a3a4720a5cd00f59fb82df0cfe3d1c8",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "花生|huā shēng": {
     "src": "./assets/speech/5a10f8ab498ec0aa2ce7.mp3",
@@ -5487,7 +10887,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏ穵1ㄕㄥ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/5a10f8ab498ec0aa2ce7.mp3",
+      "originalSha256": "739a9745e76fbff6ec703e5b550d4c9633739cd6942576f1c05b2b6b02bfa321",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "太阳|tài yáng": {
     "src": "./assets/speech/fdab81107aa9bc67fec8.mp3",
@@ -5498,7 +10908,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊㄞ4阳2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/fdab81107aa9bc67fec8.mp3",
+      "originalSha256": "ed9d04e39516d22880b811e4d5f6996a410d77fa4bb13f8f4549c844f36c57a7",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "地球|dì qiú": {
     "src": "./assets/speech/f768cc04731d8ffe6210.mp3",
@@ -5509,7 +10929,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉㄧ4ㄑ又2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/f768cc04731d8ffe6210.mp3",
+      "originalSha256": "a9448a3c523c66b95301cfaaefa1688ca72e22947559dfd27872ed4df0107bf6",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "宇宙|yǔ zhòu": {
     "src": "./assets/speech/59ad309f3caf07f34359.mp3",
@@ -5520,7 +10950,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄩ3ㄓㄡ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/59ad309f3caf07f34359.mp3",
+      "originalSha256": "556d67819a6caced84147e71d38d405e581e0bcd26aef8e02d95803b6ec98f4f",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "天气|tiān qì": {
     "src": "./assets/speech/7f3b27e40c669c610e4a.mp3",
@@ -5531,7 +10971,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊ言1ㄑㄧ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.2,
+      "originalSrc": "./assets/speech/7f3b27e40c669c610e4a.mp3",
+      "originalSha256": "f70656fe43fe36273583ce90196cd4de34a787622a26311307c85183a694f800",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "气温|qì wēn": {
     "src": "./assets/speech/ba1555005fe2743bf1df.mp3",
@@ -5542,7 +10992,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄑㄧ4文1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/ba1555005fe2743bf1df.mp3",
+      "originalSha256": "8234cefd179c616b8bbc8a4899d897f6c4123f961fcd5b2479b5efe487f7e8f5",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "温度|wēn dù": {
     "src": "./assets/speech/cb2b7f02388e0a18b6db.mp3",
@@ -5553,7 +11013,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "文1ㄉㄨ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/cb2b7f02388e0a18b6db.mp3",
+      "originalSha256": "93fc2fcb03622f216760e27d12496ac9605e2de6c98b0784b76f8c9ff2d9e195",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "湿度|shī dù": {
     "src": "./assets/speech/a94614c8206a1d0f3eb6.mp3",
@@ -5564,7 +11034,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕ十1ㄉㄨ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.175,
+      "originalSrc": "./assets/speech/a94614c8206a1d0f3eb6.mp3",
+      "originalSha256": "adb1309dbc16f5fbddf3290a757d17313778dc88c3a797bf145507eb8b50d2ed",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "阴天|yīn tiān": {
     "src": "./assets/speech/c492e470f39060de9644.mp3",
@@ -5575,7 +11055,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "阴1ㄊ言1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.175,
+      "originalSrc": "./assets/speech/c492e470f39060de9644.mp3",
+      "originalSha256": "81a589600cd2d2f1330eedd6c06a65b23971b8f6c0cd0e8538bf871ce4d73e22",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "梅雨|méi yǔ": {
     "src": "./assets/speech/787b66df6daa9f0779b7.mp3",
@@ -5586,7 +11076,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄇㄟ2ㄩ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.025,
+      "originalSrc": "./assets/speech/787b66df6daa9f0779b7.mp3",
+      "originalSha256": "3af42aa0aa22ffa92bbd35d0104c41809c1bdda87da2af483a6234061d9d3ea2",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "台风|tái fēng": {
     "src": "./assets/speech/53d0c7e138eead17aa47.mp3",
@@ -5597,7 +11097,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊㄞ2ㄈㄥ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.175,
+      "originalSrc": "./assets/speech/53d0c7e138eead17aa47.mp3",
+      "originalSha256": "be820d8c7bcee6b1e3beed8c8794d0f7ae178deeb294707740de2bfaa8d35156",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "洪水|hóng shuǐ": {
     "src": "./assets/speech/e94da00c996c09884eb7.mp3",
@@ -5608,7 +11118,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏ中2ㄕ为3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/e94da00c996c09884eb7.mp3",
+      "originalSha256": "386a25e3d6ec8d3251d21d78f0b6cfaaaae25e194257b49f3862c1bda8fb7ecb",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "高气压|gāo qì yā": {
     "src": "./assets/speech/29802fd23ee45da490e7.mp3",
@@ -5619,7 +11139,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍㄠ1ㄑㄧ4压1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.45,
+      "originalSrc": "./assets/speech/29802fd23ee45da490e7.mp3",
+      "originalSha256": "cf0779d3e9030be9a6c989ade62ff3f3b6056013abf2cfee591fb1bc5a341f04",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "低气压|dī qì yā": {
     "src": "./assets/speech/38362079f51272639bc2.mp3",
@@ -5630,7 +11160,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉㄧ1ㄑㄧ4压1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.4,
+      "originalSrc": "./assets/speech/38362079f51272639bc2.mp3",
+      "originalSha256": "550b4be6fb0cb7ea3ccb9c758c1ade5d8ae5000db91e787bd5702a1539296fed",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "沙尘暴|shā chén bào": {
     "src": "./assets/speech/96449f0a0e51746be7fc.mp3",
@@ -5641,7 +11181,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕㄚ1ㄔㄣ2ㄅㄠ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.625,
+      "originalSrc": "./assets/speech/96449f0a0e51746be7fc.mp3",
+      "originalSha256": "3ae2d721104d586c2c3128b6cc4a0a4918eeb1947d5c0f4b4685b8892a79d68f",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "雾霾|wù mái": {
     "src": "./assets/speech/5c90438ae0797f37e3ff.mp3",
@@ -5652,7 +11202,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄨ4ㄇㄞ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.025,
+      "originalSrc": "./assets/speech/5c90438ae0797f37e3ff.mp3",
+      "originalSha256": "b8dc168b916778e825d032fa1904c622c6deb7c50fdaa199eac0d3a2d212d957",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "地震|dì zhèn": {
     "src": "./assets/speech/d513c55fbb781d892622.mp3",
@@ -5663,7 +11223,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉㄧ4ㄓㄣ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/d513c55fbb781d892622.mp3",
+      "originalSha256": "bb6fc0f8a8d4ea24194509398ccd61cfa16307557bcc40223b921cb976e61ce7",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "海啸|hǎi xiào": {
     "src": "./assets/speech/7101fca7c17c0f3236a9.mp3",
@@ -5674,7 +11244,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏㄞ3ㄒ要4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/7101fca7c17c0f3236a9.mp3",
+      "originalSha256": "2755daa5d8aa15100ce86599acd469aeec4f65403a21f4126630d1914d52a032",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "咖啡|kā fēi": {
     "src": "./assets/speech/71efee6e5f3d53f8af01.mp3",
@@ -5685,7 +11265,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄎㄚ1ㄈㄟ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/71efee6e5f3d53f8af01.mp3",
+      "originalSha256": "a927d4320242fdd2d1ccb874d08e226e26d7c8f08959286a1d05656bd719506d",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "橙汁|chéng zhī": {
     "src": "./assets/speech/5db5133e78dee7c9f50c.mp3",
@@ -5696,7 +11286,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔㄥ2ㄓ十1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.175,
+      "originalSrc": "./assets/speech/5db5133e78dee7c9f50c.mp3",
+      "originalSha256": "4ca4c5b5c2e519e656b988da70f9ae055d0396d0f27cd5013ebb34f2fea1904b",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "日餐|rì cān": {
     "src": "./assets/speech/364376c1952017f22b28.mp3",
@@ -5707,7 +11307,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄖ十4ㄘㄢ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/364376c1952017f22b28.mp3",
+      "originalSha256": "9eda9bdd424c8ca5319315000f253174e5b1426cf005e80f3f7e476266cf7159",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "水果|shuǐ guǒ": {
     "src": "./assets/speech/86496dbbea5cb66d0a01.mp3",
@@ -5718,7 +11328,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕ为2ㄍ我3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/86496dbbea5cb66d0a01.mp3",
+      "originalSha256": "240b9c5ec3e29dd01fe2ceca0ff5ab047951a2efe13500cb0ae05ff32a1fe892",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "西瓜|xī guā": {
     "src": "./assets/speech/d548f0e1539674fb48ae.mp3",
@@ -5729,7 +11349,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒㄧ1ㄍ穵1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/d548f0e1539674fb48ae.mp3",
+      "originalSha256": "82f537c73459d1fc84bf7b47e09aa0c44aeaf8c038a9b4e9fcbcf44cc829fc2f",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "蔬菜|shū cài": {
     "src": "./assets/speech/5b1d25306dc524694404.mp3",
@@ -5740,7 +11370,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕㄨ1ㄘㄞ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/5b1d25306dc524694404.mp3",
+      "originalSha256": "0e812374252de9e89e02e1b7de6da4b318954581fe24ce40ba6d49c806d72836",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "西红柿|xī hóng shì": {
     "src": "./assets/speech/222f1c4766229d49a8f7.mp3",
@@ -5751,7 +11391,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒㄧ1ㄏ中2ㄕ十4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.7,
+      "originalSrc": "./assets/speech/222f1c4766229d49a8f7.mp3",
+      "originalSha256": "3227a9a2385744e2935a3bc922bae5399785ea77103cae2e296b5d8f1758d8a4",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "鸡蛋|jī dàn": {
     "src": "./assets/speech/2461b338d85941b12925.mp3",
@@ -5762,7 +11412,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐㄧ1ㄉㄢ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/2461b338d85941b12925.mp3",
+      "originalSha256": "7f45d250f1dba6c2a2954de86646b02c5fa843dad9e7eb5da37a1d190b44a930",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "巧克力|qiǎo kè lì": {
     "src": "./assets/speech/b6996c9bdcc3ed08cbc6.mp3",
@@ -5773,7 +11433,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄑ要3ㄎㄜ4ㄌㄧ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.7,
+      "originalSrc": "./assets/speech/b6996c9bdcc3ed08cbc6.mp3",
+      "originalSha256": "06a0b1880bb78147235a73ce5cc203c3c5b5636bc2d3151201513580946415d4",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "蛋糕|dàn gāo": {
     "src": "./assets/speech/08f09619d26f0a784862.mp3",
@@ -5784,7 +11454,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉㄢ4ㄍㄠ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/08f09619d26f0a784862.mp3",
+      "originalSha256": "ae565570d336ed4e2a146317e1225d735a1d32efd0d5abea5104cb1dcd914c62",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "海鲜|hǎi xiān": {
     "src": "./assets/speech/17b1fc770dbeeb16fde1.mp3",
@@ -5795,7 +11475,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏㄞ3ㄒ言1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/17b1fc770dbeeb16fde1.mp3",
+      "originalSha256": "fd251f1f28c6f2833d639cf778fe02533f342f802cbfbfe53d81be805787d7ed",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "香油|xiāng yóu": {
     "src": "./assets/speech/55871088c64ff9ae18a1.mp3",
@@ -5806,7 +11496,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ阳1又2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/55871088c64ff9ae18a1.mp3",
+      "originalSha256": "d7a74991ea25925edbf71483a4194de891c3f485125d6b567fc0d122b842de0a",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "饮料|yǐn liào": {
     "src": "./assets/speech/3860be14657db3c45d3a.mp3",
@@ -5817,7 +11517,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "阴3ㄌ要4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/3860be14657db3c45d3a.mp3",
+      "originalSha256": "e1bd66be7dee13367701ab26b825479e1802955f5e0bef6c499b78f65f903193",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "冷饮|lěng yǐn": {
     "src": "./assets/speech/fe623686a175908104cf.mp3",
@@ -5828,7 +11538,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌㄥ2阴3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.025,
+      "originalSrc": "./assets/speech/fe623686a175908104cf.mp3",
+      "originalSha256": "16bb801cea0b3aecbc7c8a63d7a729a6716d0dffe0dc0a9e23ca57fa1422244c",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "热饮|rè yǐn": {
     "src": "./assets/speech/249411a6a537aced511f.mp3",
@@ -5839,7 +11559,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄖㄜ4阴3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/249411a6a537aced511f.mp3",
+      "originalSha256": "9ab9526d981c8e1fbc9509d29eedd92b330542ef1639a2ac493a9025f6577409",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "可乐|kě lè": {
     "src": "./assets/speech/3c471f8f4eca1b34c64b.mp3",
@@ -5850,7 +11580,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄎㄜ3ㄌㄜ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/3c471f8f4eca1b34c64b.mp3",
+      "originalSha256": "476e81fd95a2a9bd97bc6cc8e12ed37d39716fefd054ee21e64aefaae3c24b2c",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "红茶|hóng chá": {
     "src": "./assets/speech/ff1474779f6e3107ce58.mp3",
@@ -5861,7 +11601,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏ中2ㄔㄚ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/ff1474779f6e3107ce58.mp3",
+      "originalSha256": "3e4beea789718db5efcae0b2a8ebcfc5009daba38a181740ca1b855c3773adc6",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "花茶|huā chá": {
     "src": "./assets/speech/eda27e0675c936291794.mp3",
@@ -5872,7 +11622,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏ穵1ㄔㄚ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/eda27e0675c936291794.mp3",
+      "originalSha256": "cae0f2aa4f8b187c449d8481fcc8a48fec0cb6426ef521f99cb5e9af96f3f08d",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "绿茶|lǜ chá": {
     "src": "./assets/speech/639cd5d971ffc32f77e8.mp3",
@@ -5883,7 +11643,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌㄩ4ㄔㄚ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/639cd5d971ffc32f77e8.mp3",
+      "originalSha256": "57ee54d6b4a24e7040eadef7e2e1aa647b1c10a578197c8f7c2bf374e59a0d4a",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "乌龙茶|wū lóng chá": {
     "src": "./assets/speech/90aa3648f0cefa9459e6.mp3",
@@ -5894,7 +11664,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄨ1ㄌ中2ㄔㄚ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.525,
+      "originalSrc": "./assets/speech/90aa3648f0cefa9459e6.mp3",
+      "originalSha256": "4a8efb412b2cbb382b5f735c0bf05d9a5e39d3652d74a5f49a4a200ad9c1065d",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "矿泉水|kuàng quán shuǐ": {
     "src": "./assets/speech/fbcb1aa049edde01fd86.mp3",
@@ -5905,7 +11685,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄎ王4ㄑ元2ㄕ为3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.8,
+      "originalSrc": "./assets/speech/fbcb1aa049edde01fd86.mp3",
+      "originalSha256": "2723cd18db4730fe4173374b4c24dad5dcede6f42c3b2d734063bde6a22d53ed",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "白开水|bái kāi shuǐ": {
     "src": "./assets/speech/b60830608ee0dbf8b8b7.mp3",
@@ -5916,7 +11706,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄅㄞ2ㄎㄞ1ㄕ为3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.65,
+      "originalSrc": "./assets/speech/b60830608ee0dbf8b8b7.mp3",
+      "originalSha256": "1a52c9badb147ff00f8251a3fb75ac0c49d4b76397c92cc4a216ea88b69cec06",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "苹果汁|píng guǒ zhī": {
     "src": "./assets/speech/4a5926ceaffe7fd624db.mp3",
@@ -5927,7 +11727,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄆ应2ㄍ我3ㄓ十1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.525,
+      "originalSrc": "./assets/speech/4a5926ceaffe7fd624db.mp3",
+      "originalSha256": "901fd5ae52b974407a9deb77537863b82d8d4c72b9b0f5a1d671e6f4c0181916",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "番茄汁|fān qié zhī": {
     "src": "./assets/speech/2c5ccd0d5aa0f5aaa1d1.mp3",
@@ -5938,7 +11748,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄈㄢ1ㄑㄝ2ㄓ十1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.7,
+      "originalSrc": "./assets/speech/2c5ccd0d5aa0f5aaa1d1.mp3",
+      "originalSha256": "1e94330aed58b814d76cce4e7fe5bda277a235bd3deda95f090bb317f8af1057",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "清凉饮料|qīng liáng yǐn liào": {
     "src": "./assets/speech/d5f794fd20eac1d90aea.mp3",
@@ -5949,7 +11769,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄑ应1ㄌ阳2阴3ㄌ要4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.925,
+      "originalSrc": "./assets/speech/d5f794fd20eac1d90aea.mp3",
+      "originalSha256": "768de5112470b2ec2a1edbce74b14b3fe9da1f71155d9ff999aa48de5d8d978f",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "红酒|hóng jiǔ": {
     "src": "./assets/speech/ee6ac10ee2b9cc4b31c4.mp3",
@@ -5960,7 +11790,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏ中2ㄐ又3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/ee6ac10ee2b9cc4b31c4.mp3",
+      "originalSha256": "69b6af3fa5f60c7a22b86fd2c1919e9153031b802df4211123a8bf8dab04546f",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "绍兴酒|shào xīng jiǔ": {
     "src": "./assets/speech/3d104459ff7b813052a4.mp3",
@@ -5971,7 +11811,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕㄠ4ㄒ应1ㄐ又3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.75,
+      "originalSrc": "./assets/speech/3d104459ff7b813052a4.mp3",
+      "originalSha256": "988bb707ff9f651dbb18a65602a9b2366ba05f1c925e68ca792e91a0edd66225",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "啤酒|pí jiǔ": {
     "src": "./assets/speech/e1e1e815fb0a8cb4e37a.mp3",
@@ -5982,7 +11832,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄆㄧ2ㄐ又3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/e1e1e815fb0a8cb4e37a.mp3",
+      "originalSha256": "7b251f031a4f9625577c25a40c55ef90408c2b61814a66b05e9357e85b736053",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "早饭|zǎo fàn": {
     "src": "./assets/speech/5b8c23025fc3c790a171.mp3",
@@ -5993,7 +11853,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄗㄠ3ㄈㄢ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.2259583333333333,
+      "originalSrc": "./assets/speech/5b8c23025fc3c790a171.mp3",
+      "originalSha256": "9ec2e61c0a2bcca2b3ebbd8cd8d6d87540a412e384401b7fc5c6b8f43678f907",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "午饭|wǔ fàn": {
     "src": "./assets/speech/3bf507dc177f8d2795b1.mp3",
@@ -6004,7 +11874,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄨ3ㄈㄢ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.175,
+      "originalSrc": "./assets/speech/3bf507dc177f8d2795b1.mp3",
+      "originalSha256": "291f1851be2a8e87814e5865de90b7e21a2a7ab15b2606db1a65ee4fa6de7a77",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "晚饭|wǎn fàn": {
     "src": "./assets/speech/2307e90afdf63e71df9d.mp3",
@@ -6015,7 +11895,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "万3ㄈㄢ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.2,
+      "originalSrc": "./assets/speech/2307e90afdf63e71df9d.mp3",
+      "originalSha256": "665ee5f75a77cb0667d853495872bdf49f99a971284729b46baa61609bb3ba3b",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "中餐|zhōng cān": {
     "src": "./assets/speech/387fd11725dc2caf253e.mp3",
@@ -6026,7 +11916,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄓ中1ㄘㄢ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/387fd11725dc2caf253e.mp3",
+      "originalSha256": "4a795981d2475d1d009c5e4b8f1906149f0e9bad3ce6cec6e8738239676ab0e2",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "西餐|xī cān": {
     "src": "./assets/speech/2a6aeb1c3bd3d610d300.mp3",
@@ -6037,7 +11937,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒㄧ1ㄘㄢ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/2a6aeb1c3bd3d610d300.mp3",
+      "originalSha256": "43f48abce2b9a1951d274c915f366e3bf6db50a2c71b94af3f56b833e9f3127e",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "米饭|mǐ fàn": {
     "src": "./assets/speech/c8f6ace308850dc09fb0.mp3",
@@ -6048,7 +11958,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄇㄧ3ㄈㄢ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/c8f6ace308850dc09fb0.mp3",
+      "originalSha256": "653dfce93a01bb3d4fdd5f9cfe1f43c91a1ecd510ae9881e2b5a95e269665609",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "馒头|mán tou": {
     "src": "./assets/speech/56b356c9e95f4426227c.mp3",
@@ -6059,7 +11979,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄇㄢ2ㄊㄡ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/56b356c9e95f4426227c.mp3",
+      "originalSha256": "0be348c0161984f05947b1ce3313b2994a7ae67a7a46d6fd6b313402844ccb36",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "粥|zhōu": {
     "src": "./assets/speech/c4d4b7b59ab2a303039b.mp3",
@@ -6070,7 +12000,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄓㄡ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/c4d4b7b59ab2a303039b.mp3",
+      "originalSha256": "fbad46eeb351624bed62e54571cf3bb8c988aacdb3df4b1dcb6f9bbd9807d056",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "面条|miàn tiáo": {
     "src": "./assets/speech/9ee241b8e514ac862355.mp3",
@@ -6081,7 +12021,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄇ言4ㄊ要2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/9ee241b8e514ac862355.mp3",
+      "originalSha256": "b7a3e40a25c045d515a49f60a14bb6a21b30927042bb1c19ada71589e71c8515",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "面包|miàn bāo": {
     "src": "./assets/speech/da4563916a75a3945643.mp3",
@@ -6092,7 +12042,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄇ言4ㄅㄠ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/da4563916a75a3945643.mp3",
+      "originalSha256": "89638873f67699c23da56961237235489986470c4a9b29c30389ff906044c2db",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "包子|bāo zi": {
     "src": "./assets/speech/a48344d7f5e101c1ce8f.mp3",
@@ -6103,7 +12063,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄅㄠ1ㄗㄭ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/a48344d7f5e101c1ce8f.mp3",
+      "originalSha256": "76b8553ec06ec1798880d9628ed994dfb6840804704c72fe0ecbc7867e30939d",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "饺子|jiǎo zi": {
     "src": "./assets/speech/2c186fcbc6402078f4ad.mp3",
@@ -6114,7 +12084,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ要3ㄗㄭ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/2c186fcbc6402078f4ad.mp3",
+      "originalSha256": "328598a7ca30b6d1ab7ddf588b5fd9dc6e43a3ebc5cc6ae00794d1cba582e2f3",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "锅贴|guō tiē": {
     "src": "./assets/speech/45fded682c624fb3ed4b.mp3",
@@ -6125,7 +12105,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍ我1ㄊㄝ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/45fded682c624fb3ed4b.mp3",
+      "originalSha256": "46f3487dc002f44e81177aa5ec13242cca8fc2eeb9202caa58842d3706d81351",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "烧麦|shāo mài": {
     "src": "./assets/speech/94342bc35680b92460bd.mp3",
@@ -6136,7 +12126,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕㄠ1ㄇㄞ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/94342bc35680b92460bd.mp3",
+      "originalSha256": "f804f9d92cb4d0ca9fdf36221afbded2494b13c9c5c9849bc4a9db3683e62544",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "炒饭|chǎo fàn": {
     "src": "./assets/speech/dd0b6209c4e475f165e5.mp3",
@@ -6147,7 +12147,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔㄠ3ㄈㄢ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.25,
+      "originalSrc": "./assets/speech/dd0b6209c4e475f165e5.mp3",
+      "originalSha256": "c7f1e559cbc8ebc5792927ff0b68cc681e2f5f2776c9147945d323940d9007c6",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "奶酪|nǎi lào": {
     "src": "./assets/speech/25e7013402f4dea72586.mp3",
@@ -6158,7 +12168,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄋㄞ3ㄌㄠ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/25e7013402f4dea72586.mp3",
+      "originalSha256": "c9f843c434e36a054a2d68e786eed7b808b329a70f29674000bd91486d2451fe",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "苹果|píng guǒ": {
     "src": "./assets/speech/1b44f1f2dfd5ed578a93.mp3",
@@ -6169,7 +12189,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄆ应2ㄍ我3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/1b44f1f2dfd5ed578a93.mp3",
+      "originalSha256": "9fa65a1382d7a7783d192b164da9082a9d2b4a7fa725106096233a5c6ce73523",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "橘子|jú zi": {
     "src": "./assets/speech/69b0dcf458a6bdb0b09d.mp3",
@@ -6180,7 +12210,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐㄩ2ㄗㄭ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/69b0dcf458a6bdb0b09d.mp3",
+      "originalSha256": "f4a0d79ef9fe6b28c61f3c3d1c44c9364c0bb8da960a3f0d80095e0e7664e26e",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "草莓|cǎo méi": {
     "src": "./assets/speech/ca6d0a91b520552fbeec.mp3",
@@ -6191,18 +12231,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄘㄠ3ㄇㄟ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/ca6d0a91b520552fbeec.mp3",
+      "originalSha256": "39f89c96efacb9d444e3f08a69793b7660fd1c9d1e22cba4dd1e3ebc6819854b",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "梨|lí": {
-    "src": "./assets/speech/054125e285c36396f9b5.mp3",
-    "duration": 0.825,
+    "src": "./assets/speech/tail-c8dbacb6cf63bfaca670be0e.wav",
+    "duration": 0.6725,
     "hanzi": "梨",
     "pinyin": "lí",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌㄧ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.825,
+      "originalSrc": "./assets/speech/054125e285c36396f9b5.mp3",
+      "originalSha256": "bc12bd26d58022832fdfb5387dfe689e7ec93f45f7fb135faa048a36b3d49007",
+      "fadeStart": 0.6175,
+      "trimEnd": 0.6325,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 14820,
+      "preservedPrefixSha256": "80f7704c2dda8efa0d39ac8d94c09a63c15f1e2a9882fa325c19cdc5f2aa3c6b",
+      "prefixMaxAbsoluteError": 1.189691829495132e-07
+    }
   },
   "葡萄|pú tao": {
     "src": "./assets/speech/23cf87405e8ad8090bcf.mp3",
@@ -6213,18 +12276,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄆㄨ2ㄊㄠ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/23cf87405e8ad8090bcf.mp3",
+      "originalSha256": "dc88856369cadc66d99dfa17b91dbef11fa40ad2a91885634052ea8b72145c85",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "桃|táo": {
-    "src": "./assets/speech/5a48a89c982bc99b369d.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-d0896cde12b339d23a920265.wav",
+    "duration": 0.7525,
     "hanzi": "桃",
     "pinyin": "táo",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊㄠ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/5a48a89c982bc99b369d.mp3",
+      "originalSha256": "92236411f2f3faeac0fb4f358e55bc558280fc6af33f35e5d2b54837cddbce2c",
+      "fadeStart": 0.6975,
+      "trimEnd": 0.7125,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16740,
+      "preservedPrefixSha256": "b2384554bc2651d2e7a94fa06fd9cda0e59f279de7a3dcfb3acb00cf307dae3d",
+      "prefixMaxAbsoluteError": 1.189655449707061e-07
+    }
   },
   "甜瓜|tián guā": {
     "src": "./assets/speech/1b707e5a12d936487cde.mp3",
@@ -6235,7 +12321,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊ言2ㄍ穵1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/1b707e5a12d936487cde.mp3",
+      "originalSha256": "b817deb52e72a7fa4765f2c514fa9c76c276bfffa25cb165eefad8492a620404",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "菠萝|bō luó": {
     "src": "./assets/speech/e9b24ab3151ad4f44049.mp3",
@@ -6246,7 +12342,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄅㄛ1ㄌ我2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/e9b24ab3151ad4f44049.mp3",
+      "originalSha256": "1fa20fd4eba956d2ba6720b7cb7b479f4ff8287720a602c3a75121cf06af55d2",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "香蕉|xiāng jiāo": {
     "src": "./assets/speech/719eecf216255de633aa.mp3",
@@ -6257,7 +12363,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ阳1ㄐ要1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/719eecf216255de633aa.mp3",
+      "originalSha256": "358e1b01b37bf4453f8490c6fdf9d478d7cd8d51c15c1bef4b5b008e8a774ccb",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "青菜|qīng cài": {
     "src": "./assets/speech/6816df34a47f66d82602.mp3",
@@ -6268,7 +12384,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄑ应1ㄘㄞ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/6816df34a47f66d82602.mp3",
+      "originalSha256": "08c4bceaa120635efdf4d489b525735084856da0b13328e90e58e05473cfecaf",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "白菜|bái cài": {
     "src": "./assets/speech/c37fa7a91da81813e884.mp3",
@@ -6279,7 +12405,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄅㄞ2ㄘㄞ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/c37fa7a91da81813e884.mp3",
+      "originalSha256": "6d4e21cb3dc1e2044e9e80d984301444bd08b4ce52e2096424fc9ef64ca33e76",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "洋白菜|yáng bái cài": {
     "src": "./assets/speech/20961779877a468f2760.mp3",
@@ -6290,18 +12426,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "阳2ㄅㄞ2ㄘㄞ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.6,
+      "originalSrc": "./assets/speech/20961779877a468f2760.mp3",
+      "originalSha256": "4f10f46f5ceb78aad7231b5e44d118d918987b727959942c78bc6417eac3862e",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "葱|cōng": {
-    "src": "./assets/speech/8cd4b922cc08fad4a666.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-27226a8e3ebf4d6a59c2c1dd.wav",
+    "duration": 0.7275,
     "hanzi": "葱",
     "pinyin": "cōng",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄘ中1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/8cd4b922cc08fad4a666.mp3",
+      "originalSha256": "c0ae4ba129ebb4e58018dee98cc7fbf408d70c0750e54770a0d130dafa87dec9",
+      "fadeStart": 0.6725,
+      "trimEnd": 0.6875,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16140,
+      "preservedPrefixSha256": "406dd3885a9b46ce4639fab6ba4ce5f44ced4b11452d1868eedbaae1531bbe9b",
+      "prefixMaxAbsoluteError": 1.1897463991772383e-07
+    }
   },
   "洋葱|yáng cōng": {
     "src": "./assets/speech/1d5cfcc2efba30b8450c.mp3",
@@ -6312,7 +12471,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "阳2ㄘ中1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/1d5cfcc2efba30b8450c.mp3",
+      "originalSha256": "303cd08684c64b2535a6cd0b700fd2d75e072541059a57535c8332525c459f27",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "蒜|suàn": {
     "src": "./assets/speech/0265f8d011925d78e676.mp3",
@@ -6323,7 +12492,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄙ万4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.925,
+      "originalSrc": "./assets/speech/0265f8d011925d78e676.mp3",
+      "originalSha256": "d639e94b276a094d4eddafc9fb06ffe70d0789d02dc09fe1575a9ac0078e2ff5",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "生姜|shēng jiāng": {
     "src": "./assets/speech/1df93c6671df6e2d8a0f.mp3",
@@ -6334,7 +12513,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕㄥ1ㄐ阳1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/1df93c6671df6e2d8a0f.mp3",
+      "originalSha256": "909c6e44765d6e209ff14655997dacb9d51f165a50ec33c8fbea401c13105c85",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "茄子|qié zi": {
     "src": "./assets/speech/f231c0298961531631dc.mp3",
@@ -6345,7 +12534,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄑㄝ2ㄗㄭ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/f231c0298961531631dc.mp3",
+      "originalSha256": "8f1a8b6cc7b7211864a4da92bdb77814fb5f807637eb85e30ae106a2398dd999",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "菠菜|bō cài": {
     "src": "./assets/speech/111da3171c2745e4544f.mp3",
@@ -6356,7 +12555,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄅㄛ1ㄘㄞ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/111da3171c2745e4544f.mp3",
+      "originalSha256": "e12620a213dfea88df25bd36a9fd9ee238405392c811e4a6eac98ba0542d51b3",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "土豆|tǔ dòu": {
     "src": "./assets/speech/cedb74e67ae4dc24179a.mp3",
@@ -6367,7 +12576,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊㄨ3ㄉㄡ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/cedb74e67ae4dc24179a.mp3",
+      "originalSha256": "5e6e438c8952f9544b03dea9beeecbd7e884804cefb784bc3729a26e140ffa54",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "胡萝卜|hú luó bo": {
     "src": "./assets/speech/1e7ba5196cc01553a6e8.mp3",
@@ -6378,7 +12597,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏㄨ2ㄌ我2ㄅㄛ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.475,
+      "originalSrc": "./assets/speech/1e7ba5196cc01553a6e8.mp3",
+      "originalSha256": "37c2d1b9917c1455f27408010cd8d916fc82f6e8a97465543c7ed5dd3d1cd0b0",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "白萝卜|bái luó bo": {
     "src": "./assets/speech/82bd7d17beab8a152deb.mp3",
@@ -6389,7 +12618,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄅㄞ2ㄌ我2ㄅㄛ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.475,
+      "originalSrc": "./assets/speech/82bd7d17beab8a152deb.mp3",
+      "originalSha256": "6a1df967f712aad67300e925ea061ae91d841813a76f6deedbaddcba6c420b05",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "青椒|qīng jiāo": {
     "src": "./assets/speech/05f544aec7bfa9f0becf.mp3",
@@ -6400,7 +12639,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄑ应1ㄐ要1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/05f544aec7bfa9f0becf.mp3",
+      "originalSha256": "129c5e9b4ef6fbdee7f64d220420baf4824a99aeb860b172229edae296abfc02",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "黄瓜|huáng guā": {
     "src": "./assets/speech/d19711961732de1296f3.mp3",
@@ -6411,7 +12660,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏ王2ㄍ穵1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/d19711961732de1296f3.mp3",
+      "originalSha256": "eaa3b6a5d5660681eaa90ce4f1c088e7cdfff2a21fd8efce4f766f6714f7d72b",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "零食|líng shí": {
     "src": "./assets/speech/a84cc8d2c37a3e397d16.mp3",
@@ -6422,7 +12681,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌ应2ㄕ十2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/a84cc8d2c37a3e397d16.mp3",
+      "originalSha256": "e90a36f976ea8c11861ae1bbdc9a3f749bac5cbbb42a26af77979beb6b464a02",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "点心|diǎn xin": {
     "src": "./assets/speech/99928b2c9aec290279ae.mp3",
@@ -6433,7 +12702,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉ言3ㄒ阴5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/99928b2c9aec290279ae.mp3",
+      "originalSha256": "d278496c768c29efaae1ef4e70e5077db9871e8b55ca0d623ec51fb405290235",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "甜点|tián diǎn": {
     "src": "./assets/speech/218564401ae59716d85b.mp3",
@@ -6444,7 +12723,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊ言2ㄉ言3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.175,
+      "originalSrc": "./assets/speech/218564401ae59716d85b.mp3",
+      "originalSha256": "927d7b440955a180efa4712083d95d0b39715f192d94dbd34243df839415d975",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "冰淇淋|bīng qí lín": {
     "src": "./assets/speech/83634e487c963ecc81a5.mp3",
@@ -6455,7 +12744,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄅ应1ㄑㄧ2ㄌ阴2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.7,
+      "originalSrc": "./assets/speech/83634e487c963ecc81a5.mp3",
+      "originalSha256": "bb7b18932db04ca00b699bf3f7177ead1cab4e4c1e8fcd14d9c8899cf6cc6985",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "酸奶|suān nǎi": {
     "src": "./assets/speech/50cc428cfef60aecec0e.mp3",
@@ -6466,7 +12765,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄙ万1ㄋㄞ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/50cc428cfef60aecec0e.mp3",
+      "originalSha256": "9d0a9cef7ded87bf951d46a26c59e63c5550114ea9976dde802e2b23b3837255",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "食品|shí pǐn": {
     "src": "./assets/speech/5604c5e909a06a68f6cb.mp3",
@@ -6477,7 +12786,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕ十2ㄆ阴3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.2,
+      "originalSrc": "./assets/speech/5604c5e909a06a68f6cb.mp3",
+      "originalSha256": "77b2804c7e54af638e0256a6c5a79c11ca381232bd282f4ed3da470a82b8cdb4",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "鲜肉|xiān ròu": {
     "src": "./assets/speech/0cfb2ea3026312d06fa2.mp3",
@@ -6488,7 +12807,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ言1ㄖㄡ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/0cfb2ea3026312d06fa2.mp3",
+      "originalSha256": "25e793fed2d9afef97f2587ff75a59c4a4b88355c5c8d8b6e1c0f1621277da5c",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "鲜鱼|xiān yú": {
     "src": "./assets/speech/2a5f6002ae548dbdffee.mp3",
@@ -6499,7 +12828,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ言1ㄩ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/2a5f6002ae548dbdffee.mp3",
+      "originalSha256": "65e0489b4fd8ab4005c8a2008a77aa35e955db6ed4e0bd889b2f583b60b0c9be",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "猪肉|zhū ròu": {
     "src": "./assets/speech/58c0e22abd5ece9c47c6.mp3",
@@ -6510,7 +12849,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄓㄨ1ㄖㄡ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/58c0e22abd5ece9c47c6.mp3",
+      "originalSha256": "4a9cd3d4771e08ea2b5e2b2b3c924fe355febc56dab9009a0e96716e35335a31",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "牛肉|niú ròu": {
     "src": "./assets/speech/e5b8b48c05945a08e272.mp3",
@@ -6521,7 +12870,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄋ又2ㄖㄡ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/e5b8b48c05945a08e272.mp3",
+      "originalSha256": "9c703b9f0731bdbf7c4b4fa2af0f53b5a30e1f7f3d1c04515a028a810ed65abc",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "鸡肉|jī ròu": {
     "src": "./assets/speech/2a80e055592094235b80.mp3",
@@ -6532,7 +12891,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐㄧ1ㄖㄡ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/2a80e055592094235b80.mp3",
+      "originalSha256": "e2bf5b9d5ec82b990da977c4eb12bb43e5b76a7ccf97e6161126e818aab8de58",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "羊肉|yáng ròu": {
     "src": "./assets/speech/51bd1764c245eaae2cbd.mp3",
@@ -6543,40 +12912,89 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "阳2ㄖㄡ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/51bd1764c245eaae2cbd.mp3",
+      "originalSha256": "a66a099eec546f2cd5f3fcd47fbdaccde941d8283aeab63fede6858b5fdd8fa2",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "盐|yán": {
-    "src": "./assets/speech/de5c106529036968b2d1.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-123103a78f499a34e737a7d2.wav",
+    "duration": 0.7025,
     "hanzi": "盐",
     "pinyin": "yán",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "言2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/de5c106529036968b2d1.mp3",
+      "originalSha256": "49ee88c244161ad0809dc0a777ab2755706d7df043322b331f5925bfeaeb8018",
+      "fadeStart": 0.6475,
+      "trimEnd": 0.6625,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15540,
+      "preservedPrefixSha256": "93017720a902be70d0402f6420f2ccd47c8696a0fb26ae152696c85e516ac98e",
+      "prefixMaxAbsoluteError": 1.1896736396010965e-07
+    }
   },
   "糖|táng": {
-    "src": "./assets/speech/f7ad776eae3157a18816.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-98fd5370dc575bf59c64d38f.wav",
+    "duration": 0.6925,
     "hanzi": "糖",
     "pinyin": "táng",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊㄤ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/f7ad776eae3157a18816.mp3",
+      "originalSha256": "d27ba1a2b2f0eec6acc5b4addebe87cbaa782a425ad67c93eb95a07715dd89d4",
+      "fadeStart": 0.6375,
+      "trimEnd": 0.6525,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15300,
+      "preservedPrefixSha256": "ecdb473143bc638fb992efcee5334fd835ded15488f9a19dc964e122d305faba",
+      "prefixMaxAbsoluteError": 1.1896372598130256e-07
+    }
   },
   "醋|cù": {
-    "src": "./assets/speech/21708d94d8ee0ab1d7cf.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-5fe607bdf6128fb7556d599c.wav",
+    "duration": 0.7025,
     "hanzi": "醋",
     "pinyin": "cù",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄘㄨ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/21708d94d8ee0ab1d7cf.mp3",
+      "originalSha256": "0ef48a2e85057ad89cfd209ff3ddc4bec6c9b9b1009973eca59b1627a59d31ab",
+      "fadeStart": 0.6475,
+      "trimEnd": 0.6625,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15540,
+      "preservedPrefixSha256": "b0e286d53dc5810438f15d27d6eafe688ac120d5174df18c24a2dbdd502dae36",
+      "prefixMaxAbsoluteError": 1.1896372598130256e-07
+    }
   },
   "酱油|jiàng yóu": {
     "src": "./assets/speech/3f2e3b6026e9486595ba.mp3",
@@ -6587,7 +13005,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ阳4又2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/3f2e3b6026e9486595ba.mp3",
+      "originalSha256": "1bb15208fdd2f6557f22705199ec986e549bd2a5d0de63f276ae0e886819e96e",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "辣油|là yóu": {
     "src": "./assets/speech/76fbb404f962d0406f7a.mp3",
@@ -6598,7 +13026,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌㄚ4又2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/76fbb404f962d0406f7a.mp3",
+      "originalSha256": "3378dc36ba5d82bcc50f8a89cc712281655d9c11920fd419823eb4d1186a00f2",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "精品女装|jīng pǐn nǚ zhuāng": {
     "src": "./assets/speech/08dc419dab115ca5c889.mp3",
@@ -6609,7 +13047,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ应1ㄆ阴3ㄋㄩ3ㄓ王1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.95,
+      "originalSrc": "./assets/speech/08dc419dab115ca5c889.mp3",
+      "originalSha256": "bc7ddc9ce61f2b6b6fdda830686d15065c5c5ab1ab376c4bf60fb2752f840727",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "旗袍|qí páo": {
     "src": "./assets/speech/34beb9d654c9097f76e3.mp3",
@@ -6620,7 +13068,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄑㄧ2ㄆㄠ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/34beb9d654c9097f76e3.mp3",
+      "originalSha256": "d40de06b25a165157aba05176a1fd2b09a00fdc4bfc051dcf1e051a55ea4fc9b",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "连衣裙|lián yī qún": {
     "src": "./assets/speech/15c178e9869ef435bd4f.mp3",
@@ -6631,7 +13089,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌ言2ㄧ1ㄑ云2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.475,
+      "originalSrc": "./assets/speech/15c178e9869ef435bd4f.mp3",
+      "originalSha256": "eb7f043977027da35aa7417e537fcd7f5273dda45939e676b542e728679b156b",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "大衣|dà yī": {
     "src": "./assets/speech/574bb04b351f12bbd3e3.mp3",
@@ -6642,7 +13110,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉㄚ4ㄧ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/574bb04b351f12bbd3e3.mp3",
+      "originalSha256": "be86bbf3fd06ee19fc15d0f8cf54ec65a09fd32b5c9606f25f105975645d7538",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "蓝色|lán sè": {
     "src": "./assets/speech/c93510c2a65cc70ae148.mp3",
@@ -6653,7 +13131,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌㄢ2ㄙㄜ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/c93510c2a65cc70ae148.mp3",
+      "originalSha256": "b7f5681f2e05f7ffcbdb31a14e9dd3b7827350b5e02dda0128fa1c1b41a235f2",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "紫色|zǐ sè": {
     "src": "./assets/speech/6257d6e2d23b493e05ca.mp3",
@@ -6664,7 +13152,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄗㄭ3ㄙㄜ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/6257d6e2d23b493e05ca.mp3",
+      "originalSha256": "dca3bc5b3ece27178bb8f700fba8572f5d92272c6984ebbbd0e0022329c6f3c2",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "收银台|shōu yín tái": {
     "src": "./assets/speech/e8d771a721c6f44b77e0.mp3",
@@ -6675,7 +13173,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕㄡ1阴2ㄊㄞ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.65,
+      "originalSrc": "./assets/speech/e8d771a721c6f44b77e0.mp3",
+      "originalSha256": "2b284abec27b5b833b500c0cf15bfe4ba3ed7b231097e26bc8d543fa41ebb9eb",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "名牌|míng pái": {
     "src": "./assets/speech/de339b43188cbb94cb59.mp3",
@@ -6686,7 +13194,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄇ应2ㄆㄞ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/de339b43188cbb94cb59.mp3",
+      "originalSha256": "b1aee6d44362314666d0e9c50cd59cce74f88a011437ee27fdb79b7054ae8dd8",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "信用卡|xìn yòng kǎ": {
     "src": "./assets/speech/55db2e2c85044d310aa0.mp3",
@@ -6697,7 +13215,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ阴4用4ㄎㄚ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.525,
+      "originalSrc": "./assets/speech/55db2e2c85044d310aa0.mp3",
+      "originalSha256": "a6d8b924e8b1a53849e7f47bbae9ff8f251c82be0ce247ec607a42b4f8f5331c",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "便利店|biàn lì diàn": {
     "src": "./assets/speech/abe370e0328fb95b605b.mp3",
@@ -6708,7 +13236,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄅ言4ㄌㄧ4ㄉ言4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.625,
+      "originalSrc": "./assets/speech/abe370e0328fb95b605b.mp3",
+      "originalSha256": "edd4ac5431c81f733edc854e1875242c4b46abb31c962ce2574bce865789d6d3",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "精品男装|jīng pǐn nán zhuāng": {
     "src": "./assets/speech/c12f2d7c541b509a562c.mp3",
@@ -6719,7 +13257,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ应1ㄆ阴3ㄋㄢ2ㄓ王1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 2.0,
+      "originalSrc": "./assets/speech/c12f2d7c541b509a562c.mp3",
+      "originalSha256": "a9b8e9e4b7f731d3e8cd05ec9f2ee4a5345c09111a18e84cf207598616eb41f4",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "婴儿用品|yīng ér yòng pǐn": {
     "src": "./assets/speech/d82310b8879573822187.mp3",
@@ -6730,7 +13278,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "应1ㄦ2用4ㄆ阴3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.925,
+      "originalSrc": "./assets/speech/d82310b8879573822187.mp3",
+      "originalSha256": "7b80ed04d6c3221e856d5ec1e9d9d4d0dd810ceb0cad117cf91d9649d7fb3572",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "儿童服装|ér tóng fú zhuāng": {
     "src": "./assets/speech/e7fb6ae4151538136f93.mp3",
@@ -6741,7 +13299,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄦ2ㄊ中2ㄈㄨ2ㄓ王1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.975,
+      "originalSrc": "./assets/speech/e7fb6ae4151538136f93.mp3",
+      "originalSha256": "b9fabaa7d4c487883d176c34a12ec6ca4b6d9738738da0bd859d54cb183b469a",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "休闲服|xiū xián fú": {
     "src": "./assets/speech/141dcb936cb5dd84502d.mp3",
@@ -6752,7 +13320,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ又1ㄒ言2ㄈㄨ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.8,
+      "originalSrc": "./assets/speech/141dcb936cb5dd84502d.mp3",
+      "originalSha256": "ef3d1628c78925b846fdd259e23b841974505cd6d795298ef32bf108ff43bf4a",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "裙子|qún zi": {
     "src": "./assets/speech/6909d9816dcb3656f128.mp3",
@@ -6763,7 +13341,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄑ云2ㄗㄭ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/6909d9816dcb3656f128.mp3",
+      "originalSha256": "d1f4ca2b0d7407958515951413151bef6352e441cf979b8eaebfeda8f127f85c",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "毛衣|máo yī": {
     "src": "./assets/speech/35193d0a2535f8d765f3.mp3",
@@ -6774,7 +13362,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄇㄠ2ㄧ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/35193d0a2535f8d765f3.mp3",
+      "originalSha256": "8c34dfdbfa33f12aa25fe9a2bbc86bb21661fc61e8dc2bedef2cc23f40057c11",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "内衣|nèi yī": {
     "src": "./assets/speech/207177c08468d52c2798.mp3",
@@ -6785,7 +13383,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄋㄟ4ㄧ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/207177c08468d52c2798.mp3",
+      "originalSha256": "fe75ec45a602e5519c67515521728050b0110c1da49f9230f5ef2b97785b7e4b",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "裤子|kù zi": {
     "src": "./assets/speech/df5c26c020991885e540.mp3",
@@ -6796,7 +13404,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄎㄨ4ㄗㄭ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/df5c26c020991885e540.mp3",
+      "originalSha256": "29eaeec1fa62026aeee4fc514eb864038cb838df4709a6882a5fd78d68c444c4",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "西服套装|xī fú tào zhuāng": {
     "src": "./assets/speech/80814abf29a3673c8103.mp3",
@@ -6807,7 +13425,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒㄧ1ㄈㄨ2ㄊㄠ4ㄓ王1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.95,
+      "originalSrc": "./assets/speech/80814abf29a3673c8103.mp3",
+      "originalSha256": "f6f1aa20f3dee50da528b43c673638c17b1906010035c2f2a4ceb49887eeaade",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "衬衫|chèn shān": {
     "src": "./assets/speech/3eea46a6c7ba210b977b.mp3",
@@ -6818,7 +13446,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔㄣ4ㄕㄢ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/3eea46a6c7ba210b977b.mp3",
+      "originalSha256": "8165862ad9a9c2b23b20aa708a5d4f3878078a8e2a7380ff0d8b8e02a18ca351",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "袜子|wà zi": {
     "src": "./assets/speech/c310200ac0475e004f50.mp3",
@@ -6829,7 +13467,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "穵4ㄗㄭ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/c310200ac0475e004f50.mp3",
+      "originalSha256": "b7f658604bb9607f8cb813b42f5b0cb99e9883368d9f222a1d7e776e52a56f49",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "帽子|mào zi": {
     "src": "./assets/speech/232c7c23751918730b39.mp3",
@@ -6840,7 +13488,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄇㄠ4ㄗㄭ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/232c7c23751918730b39.mp3",
+      "originalSha256": "2679a417b50a9b2dacfbebc904a56a8a3c85de6825b4da89b8c640ab0a3d74b0",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "围巾|wéi jīn": {
     "src": "./assets/speech/754cb7d22c26487718fe.mp3",
@@ -6851,7 +13509,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "为2ㄐ阴1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/754cb7d22c26487718fe.mp3",
+      "originalSha256": "0f18110545be34024faec1ea6f749e9c1c4a424c7d9627ac81795ff680807361",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "手套|shǒu tào": {
     "src": "./assets/speech/91973a5d2cc5a648ffcf.mp3",
@@ -6862,7 +13530,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕㄡ3ㄊㄠ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/91973a5d2cc5a648ffcf.mp3",
+      "originalSha256": "6b91606b9ea4849aa16d2d36449f1d1805d1954300429b5aa90497cd4a11c7ed",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "鞋|xié": {
     "src": "./assets/speech/5e020a19154b7918f493.mp3",
@@ -6873,7 +13551,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒㄝ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.9,
+      "originalSrc": "./assets/speech/5e020a19154b7918f493.mp3",
+      "originalSha256": "42257025701553cd2920668a49652382b9d9cfb6d04bb3b0b72455aaeae27d96",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "靴子|xuē zi": {
     "src": "./assets/speech/c1990d387070f283e356.mp3",
@@ -6884,7 +13572,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ月1ㄗㄭ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/c1990d387070f283e356.mp3",
+      "originalSha256": "0121cdb18ae2abc5c1c57d330eba3409cc8d03f5362be8afa4d441deb5a9a80b",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "运动鞋|yùn dòng xié": {
     "src": "./assets/speech/bcb4be6e6da98461df44.mp3",
@@ -6895,7 +13593,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "云4ㄉ中4ㄒㄝ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.65,
+      "originalSrc": "./assets/speech/bcb4be6e6da98461df44.mp3",
+      "originalSha256": "e1019f357d6906a839c89975db517d8a765f0afe09e81104328e87f294bb9ac0",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "凉鞋|liáng xié": {
     "src": "./assets/speech/3fc1d1fcdaaf9011c234.mp3",
@@ -6906,7 +13614,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌ阳2ㄒㄝ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/3fc1d1fcdaaf9011c234.mp3",
+      "originalSha256": "69a06c2b3acf3f28bf4e24eee2f4289a337312e57659c4bc1301a83dcabd3639",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "皮带|pí dài": {
     "src": "./assets/speech/507f7b130d41eedc7a6a.mp3",
@@ -6917,7 +13635,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄆㄧ2ㄉㄞ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/507f7b130d41eedc7a6a.mp3",
+      "originalSha256": "ae4d52b353298c26fa06a3594920afcf5e60933647ec560796184a525ae35a4e",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "红色|hóng sè": {
     "src": "./assets/speech/d580be5cc9f8b825ca34.mp3",
@@ -6928,7 +13656,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏ中2ㄙㄜ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/d580be5cc9f8b825ca34.mp3",
+      "originalSha256": "500048bf783c44f1d36a39f488c989043a8bc6605220572b76d4aadd56a71617",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "白色|bái sè": {
     "src": "./assets/speech/097ab2f5335dd81fb1d3.mp3",
@@ -6939,7 +13677,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄅㄞ2ㄙㄜ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/097ab2f5335dd81fb1d3.mp3",
+      "originalSha256": "a543cf45d4a25685180fa753e43353fbaca1cb9e5d7d121559328059f6adc300",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "黑色|hēi sè": {
     "src": "./assets/speech/9a5bb5e191e85fe36528.mp3",
@@ -6950,7 +13698,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏㄟ1ㄙㄜ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/9a5bb5e191e85fe36528.mp3",
+      "originalSha256": "9a0734e2f8fec7b3ec1775e215e1c00ad2ec1e2775b51c66036951c1d33d2033",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "黄色|huáng sè": {
     "src": "./assets/speech/e8e0ee18d9ea4583000f.mp3",
@@ -6961,7 +13719,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏ王2ㄙㄜ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/e8e0ee18d9ea4583000f.mp3",
+      "originalSha256": "ce15dd292d6bfc786f2d4671536c96f703e5ad3e0f24789f6ada54724681a13f",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "粉红色|fěn hóng sè": {
     "src": "./assets/speech/4306ba375b1953effbf7.mp3",
@@ -6972,7 +13740,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄈㄣ3ㄏ中2ㄙㄜ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.675,
+      "originalSrc": "./assets/speech/4306ba375b1953effbf7.mp3",
+      "originalSha256": "f33c6293c0bff4909cc23239224f2ead65f6a9f2cba353130c2f0fd6564207f3",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "棕色|zōng sè": {
     "src": "./assets/speech/4015650daacb165633f3.mp3",
@@ -6983,7 +13761,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄗ中1ㄙㄜ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/4015650daacb165633f3.mp3",
+      "originalSha256": "da9f55bb2b1c6ced85cde188942196d64a523636ac68a723d80ca07d5299a37e",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "绿色|lǜ sè": {
     "src": "./assets/speech/b6e457166418a21a59d7.mp3",
@@ -6994,7 +13782,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌㄩ4ㄙㄜ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/b6e457166418a21a59d7.mp3",
+      "originalSha256": "de753c214c42b1d18847052f84afb50315537bdebd62d425e6799a23981216be",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "金黄色|jīn huáng sè": {
     "src": "./assets/speech/f8196a6f0ad159019b3c.mp3",
@@ -7005,7 +13803,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ阴1ㄏ王2ㄙㄜ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.625,
+      "originalSrc": "./assets/speech/f8196a6f0ad159019b3c.mp3",
+      "originalSha256": "5c7c1292300e79990626edbf3fe43a77375dddb5a7a418aab32229d7d693bf8f",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "银色|yín sè": {
     "src": "./assets/speech/8e45f3b3329da2ee098b.mp3",
@@ -7016,7 +13824,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "阴2ㄙㄜ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/8e45f3b3329da2ee098b.mp3",
+      "originalSha256": "06419642ff4b094e681de5121837395caa683327dd87a8f065dc0da48a920b65",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "灰色|huī sè": {
     "src": "./assets/speech/1d51ba2730d4b31374b0.mp3",
@@ -7027,7 +13845,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏ为1ㄙㄜ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/1d51ba2730d4b31374b0.mp3",
+      "originalSha256": "d4d76258a576e94cbfb6084a2ab421d7263d759addb65a2e5bf61c52deae8e1d",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "售货员|shòu huò yuán": {
     "src": "./assets/speech/34d62547d9f7524b0bf5.mp3",
@@ -7038,7 +13866,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕㄡ4ㄏ我4元2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.6,
+      "originalSrc": "./assets/speech/34d62547d9f7524b0bf5.mp3",
+      "originalSha256": "35fa16d21e0d12efeb84d625cd1aa49992069695a9f37bc58e61103107bc9db9",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "顾客|gù kè": {
     "src": "./assets/speech/c403a5552b9709c01d6f.mp3",
@@ -7049,7 +13887,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍㄨ4ㄎㄜ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/c403a5552b9709c01d6f.mp3",
+      "originalSha256": "adcb377a5977e5ce91fd3f8b4756c9ce14627e72123c4ae923c44ba3278b5971",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "柜台|guì tái": {
     "src": "./assets/speech/28abee347b55f3d242ae.mp3",
@@ -7060,7 +13908,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍ为4ㄊㄞ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/28abee347b55f3d242ae.mp3",
+      "originalSha256": "018fb1c5425aad49eda9877a44c32619d762b19828ac8c5fb39edeb05a4a39fd",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "标签|biāo qiān": {
     "src": "./assets/speech/a29989e31553bbc91770.mp3",
@@ -7071,7 +13929,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄅ要1ㄑ言1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/a29989e31553bbc91770.mp3",
+      "originalSha256": "13c90688a3fc1898e3b42c059fdd316cbc0edb96477d15fd40ada00326de5ca9",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "发票|fā piào": {
     "src": "./assets/speech/fd3ccad963624e3097ef.mp3",
@@ -7082,7 +13950,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄈㄚ1ㄆ要4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/fd3ccad963624e3097ef.mp3",
+      "originalSha256": "96234278d253ff0afb2f8c165a32a4ccbcac094633adfef9a318266cc0f6fc81",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "现金|xiàn jīn": {
     "src": "./assets/speech/fb826de05ce91b44aea0.mp3",
@@ -7093,7 +13971,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ言4ㄐ阴1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/fb826de05ce91b44aea0.mp3",
+      "originalSha256": "f6f7f4ae1526b30e76055e756fb74b5636683df31549c64f4d0ef38693e8daa6",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "银联卡|yín lián kǎ": {
     "src": "./assets/speech/8423ff5ad7277691b41c.mp3",
@@ -7104,7 +13992,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "阴2ㄌ言2ㄎㄚ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.5,
+      "originalSrc": "./assets/speech/8423ff5ad7277691b41c.mp3",
+      "originalSha256": "17535d5b0cd5bac1732e954ffd917ad3b37160bda33effde699f0264356131cd",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "公司|gōng sī": {
     "src": "./assets/speech/5052aad757426950e8a1.mp3",
@@ -7115,7 +14013,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍ中1ㄙㄭ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/5052aad757426950e8a1.mp3",
+      "originalSha256": "a039a3e4b52a965dcd9ebb24f593155ac9bd592d5c06b9362b5f9a9a4c31302c",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "工厂|gōng chǎng": {
     "src": "./assets/speech/94c7ddb29e30c1f11a15.mp3",
@@ -7126,7 +14034,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍ中1ㄔㄤ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/94c7ddb29e30c1f11a15.mp3",
+      "originalSha256": "8208d9659cc22e6a89a0edd9d9773c45f747e1e6d229bb5e0c18b80013adff0d",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "银行|yín háng": {
     "src": "./assets/speech/0c3012642dc51b142402.mp3",
@@ -7137,7 +14055,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "阴2ㄏㄤ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/0c3012642dc51b142402.mp3",
+      "originalSha256": "39911be3e7410964fb3c35419ee27243b134120a90c0b4814b8d2f7649831166",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "商店|shāng diàn": {
     "src": "./assets/speech/f94e38617b0bb7141770.mp3",
@@ -7148,7 +14076,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕㄤ1ㄉ言4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.2259583333333333,
+      "originalSrc": "./assets/speech/f94e38617b0bb7141770.mp3",
+      "originalSha256": "de057602e2d6212460aab42ce0e0d795a5971d28c71fa6432279ce9f30e29bde",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "超市|chāo shì": {
     "src": "./assets/speech/61d9d57a9024499db01c.mp3",
@@ -7159,7 +14097,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔㄠ1ㄕ十4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.175,
+      "originalSrc": "./assets/speech/61d9d57a9024499db01c.mp3",
+      "originalSha256": "630a29057eca228960a72c854f9f8f14b5b33e1d7d0af77c48c9ae7dcb606ce3",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "购物中心|gòu wù zhōng xīn": {
     "src": "./assets/speech/9b6e48bf0712f4ccf8c2.mp3",
@@ -7170,7 +14118,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍㄡ4ㄨ4ㄓ中1ㄒ阴1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.95,
+      "originalSrc": "./assets/speech/9b6e48bf0712f4ccf8c2.mp3",
+      "originalSha256": "70204a710c0e034804fe231330011e2c5eddb936a12688ec53b1329908220c94",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "自由市场|zì yóu shì chǎng": {
     "src": "./assets/speech/b46581c7da69f38d1d7b.mp3",
@@ -7181,7 +14139,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄗㄭ4又2ㄕ十4ㄔㄤ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.95,
+      "originalSrc": "./assets/speech/b46581c7da69f38d1d7b.mp3",
+      "originalSha256": "bf3ebe2eb774260987c59268ed29dd79f39a155a05e75a536705fd10f2036674",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "免税店|miǎn shuì diàn": {
     "src": "./assets/speech/1059fa20e1bc30896557.mp3",
@@ -7192,7 +14160,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄇ言3ㄕ为4ㄉ言4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.675,
+      "originalSrc": "./assets/speech/1059fa20e1bc30896557.mp3",
+      "originalSha256": "27d93e0e5c529f915e79423955854c21a569b1b26b00965b95efdbaea9d0e5cd",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "证券公司|zhèng quàn gōng sī": {
     "src": "./assets/speech/de5078d6000a2648c31d.mp3",
@@ -7203,7 +14181,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄓㄥ4ㄑ元4ㄍ中1ㄙㄭ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 2.025,
+      "originalSrc": "./assets/speech/de5078d6000a2648c31d.mp3",
+      "originalSha256": "d85c842ad75095829c73775dcf1bcc19232e338a558d4594610f65ecdfe55a04",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "头发|tóu fa": {
     "src": "./assets/speech/859aceb4c64d2e21a514.mp3",
@@ -7214,7 +14202,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊㄡ2ㄈㄚ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/859aceb4c64d2e21a514.mp3",
+      "originalSha256": "e55bc3b28c347409b9d18447bddc9c1e2f3ce838e099d3cbcfd2f560be04df1c",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "脾气|pí qi": {
     "src": "./assets/speech/1a80dcb14977d08f48cb.mp3",
@@ -7225,7 +14223,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄆㄧ2ㄑㄧ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/1a80dcb14977d08f48cb.mp3",
+      "originalSha256": "9f79a696f1a26ed99e2aa849d33802aa680bdfba8ea5d75e1cfd6f2004769249",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "脚|jiǎo": {
     "src": "./assets/speech/0850ffa020a58a1b08c1.mp3",
@@ -7236,7 +14244,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ要3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.925,
+      "originalSrc": "./assets/speech/0850ffa020a58a1b08c1.mp3",
+      "originalSha256": "f3123a79b9cf80a1b281d3382be13b7045ea52142e82ba9fa59c34d0bdedcd09",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "胳膊|gē bo": {
     "src": "./assets/speech/e1a5ee063391c9fb521c.mp3",
@@ -7247,7 +14265,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍㄜ1ㄅㄛ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/e1a5ee063391c9fb521c.mp3",
+      "originalSha256": "1010159c99a17df79cd407c3d086587a19c80bf78cd76f91abfde5877fa80392",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "医院|yī yuàn": {
     "src": "./assets/speech/1a9a4bd0c6aef0847148.mp3",
@@ -7258,7 +14286,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄧ1元4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/1a9a4bd0c6aef0847148.mp3",
+      "originalSha256": "345cad9891b18f66a7dced676b0b2fc6f8e58b66d138725b4a3dbe1e775a0fd2",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "中医|zhōng yī": {
     "src": "./assets/speech/da42e97e3b0a0a960698.mp3",
@@ -7269,7 +14307,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄓ中1ㄧ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/da42e97e3b0a0a960698.mp3",
+      "originalSha256": "5a5f37f21cf36e03984ee457decf899289c9ef82e044a801b8cecc86249a1c39",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "西医|xī yī": {
     "src": "./assets/speech/45d7ea76e6e25412d44a.mp3",
@@ -7280,7 +14328,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒㄧ1ㄧ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/45d7ea76e6e25412d44a.mp3",
+      "originalSha256": "7ea6e39926588d06bebd1bae34f4ad36c26f41e7321bde87ee5f0c897083370b",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "救护车|jiù hù chē": {
     "src": "./assets/speech/68e28ddafd09e2280d08.mp3",
@@ -7291,18 +14349,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ又4ㄏㄨ4ㄔㄜ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.5,
+      "originalSrc": "./assets/speech/68e28ddafd09e2280d08.mp3",
+      "originalSha256": "3527d44544704ab639d9453807785de2cccc72cf392a7b2b95b5c9ab435db2e6",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "药|yào": {
-    "src": "./assets/speech/abba885103ab39574d94.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-f109e515495162bf30a30c37.wav",
+    "duration": 0.6725,
     "hanzi": "药",
     "pinyin": "yào",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "要4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/abba885103ab39574d94.mp3",
+      "originalSha256": "26a92564f16c36171305ce922294d55cc63086ea330ec1e67b4a65801ed21b5b",
+      "fadeStart": 0.6175,
+      "trimEnd": 0.6325,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 14820,
+      "preservedPrefixSha256": "ef6773eef939e940bfa4dafa6be5a2572d72c3fb9416a2881ae19c4eb6aefc7c",
+      "prefixMaxAbsoluteError": 1.1894780982402153e-07
+    }
   },
   "中药|zhōng yào": {
     "src": "./assets/speech/ca0cdbbf63af6ffb5b8f.mp3",
@@ -7313,7 +14394,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄓ中1要4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/ca0cdbbf63af6ffb5b8f.mp3",
+      "originalSha256": "7dec2331be0f718378c272b711b4bc549ce953a674a5c466501e23fd96713002",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "止疼药|zhǐ téng yào": {
     "src": "./assets/speech/9c30a062e577a7138b90.mp3",
@@ -7324,7 +14415,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄓ十3ㄊㄥ2要4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.45,
+      "originalSrc": "./assets/speech/9c30a062e577a7138b90.mp3",
+      "originalSha256": "55a4373f0de9ec5d2d09dacbe7baedfe0ecd98b7f86da324a49b4deff93e6188",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "身体|shēn tǐ": {
     "src": "./assets/speech/8754d8d44f67f38efca4.mp3",
@@ -7335,7 +14436,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕㄣ1ㄊㄧ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.2,
+      "originalSrc": "./assets/speech/8754d8d44f67f38efca4.mp3",
+      "originalSha256": "25c5012bc9db50da435dcb2a6d8c79494355df615efd7f3d234c6fdbb790ff2a",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "身高|shēn gāo": {
     "src": "./assets/speech/279b123fbf2d02e6df66.mp3",
@@ -7346,7 +14457,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕㄣ1ㄍㄠ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/279b123fbf2d02e6df66.mp3",
+      "originalSha256": "7954cf8b8fc9b4f48d6c5d9dc1c8f3231f9879494297747408322d4d3d33242a",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "姿势|zī shì": {
     "src": "./assets/speech/5b05a8997f4349cca55a.mp3",
@@ -7357,7 +14478,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄗㄭ1ㄕ十4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/5b05a8997f4349cca55a.mp3",
+      "originalSha256": "d8e0d07f69556a1d05d83d93d535abebf306d25497659ad7d8b7e3c7b6d8da43",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "性格|xìng gé": {
     "src": "./assets/speech/efe4cdb8fc07bce52163.mp3",
@@ -7368,29 +14499,65 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ应4ㄍㄜ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/efe4cdb8fc07bce52163.mp3",
+      "originalSha256": "99059806e804856845282122b899d52231d6a9192de54ba0fb554051501d3c72",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "头|tóu": {
-    "src": "./assets/speech/18ebd9b5e5576567e37d.mp3",
-    "duration": 0.9,
+    "src": "./assets/speech/tail-f7e76a51444018445284f07b.wav",
+    "duration": 0.7475,
     "hanzi": "头",
     "pinyin": "tóu",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊㄡ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.9,
+      "originalSrc": "./assets/speech/18ebd9b5e5576567e37d.mp3",
+      "originalSha256": "b286d05adba93760bcdb06e71b24e708893400e79f655ee1256990a4c15d1c37",
+      "fadeStart": 0.6925,
+      "trimEnd": 0.7075,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16620,
+      "preservedPrefixSha256": "f006378660e2695a8d01a0d2dbb3862ccf670be9ac471b896cb3b139d7b6a527",
+      "prefixMaxAbsoluteError": 1.1896190699189901e-07
+    }
   },
   "脸|liǎn": {
-    "src": "./assets/speech/4aee411670d32b95f64f.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-1278974b2da63901f62439b0.wav",
+    "duration": 0.7225,
     "hanzi": "脸",
     "pinyin": "liǎn",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌ言3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/4aee411670d32b95f64f.mp3",
+      "originalSha256": "7b603b5b0ca448ff7eb7ceefa9f59471119d1b2c896bc4c79f5e1908841a469c",
+      "fadeStart": 0.6675,
+      "trimEnd": 0.6825,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16020,
+      "preservedPrefixSha256": "422701b4f0ebbe53fe5004ca52390ba7e9d84f8ab7b7b7f195c6e31e9df26438",
+      "prefixMaxAbsoluteError": 1.1895099305547774e-07
+    }
   },
   "脸色|liǎn sè": {
     "src": "./assets/speech/fa695f5ee29a879f24c9.mp3",
@@ -7401,18 +14568,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌ言3ㄙㄜ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/fa695f5ee29a879f24c9.mp3",
+      "originalSha256": "ca3283c380326663d2fe987c6dfbcd0cc748d147adeb509c1cc5b64354242940",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "腰|yāo": {
-    "src": "./assets/speech/2ef485db7b1c0f1870d1.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-7b186e0bc3fa7b86c6baa413.wav",
+    "duration": 0.6725,
     "hanzi": "腰",
     "pinyin": "yāo",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "要1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/2ef485db7b1c0f1870d1.mp3",
+      "originalSha256": "f84ccd9c0aec872a2393701499c6f95352d8eacaf32faefcc96b21fe5b34d18b",
+      "fadeStart": 0.6175,
+      "trimEnd": 0.6325,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 14820,
+      "preservedPrefixSha256": "8193c86f48238662452771c63caf7e0d2136e5af3a43732040877e90101a687f",
+      "prefixMaxAbsoluteError": 1.1897282092832029e-07
+    }
   },
   "嘴|zuǐ": {
     "src": "./assets/speech/a5ecda50682de4b5f853.mp3",
@@ -7423,7 +14613,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄗ为3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.95,
+      "originalSrc": "./assets/speech/a5ecda50682de4b5f853.mp3",
+      "originalSha256": "d43a46a29ef83c77f9c7d2501fcef3934e23c5fcdc4a1bc91745dfe6d937c0f6",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "耳朵|ěr duo": {
     "src": "./assets/speech/d8d4ccdba7f9b2cbe609.mp3",
@@ -7434,7 +14634,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄦ3ㄉ我5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/d8d4ccdba7f9b2cbe609.mp3",
+      "originalSha256": "1573635ec70b10aa829a752e743c5c9fc3779e81d89f6e6b09672665f3fc5e43",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "眼睛|yǎn jing": {
     "src": "./assets/speech/3f16374c637f4e8af18b.mp3",
@@ -7445,7 +14655,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "言3ㄐ应5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/3f16374c637f4e8af18b.mp3",
+      "originalSha256": "497c20a7bd1d5fe13a00d264fd5a3bb7f011dd07111a2e57ff29b2b2939eee7f",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "鼻子|bí zi": {
     "src": "./assets/speech/7aeeb50b1935c8d9ae7c.mp3",
@@ -7456,29 +14676,65 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄅㄧ2ㄗㄭ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/7aeeb50b1935c8d9ae7c.mp3",
+      "originalSha256": "8c47ea3eb104309358b1a2942e9747e4d7e54e25d0818e604ea73f1c32ff0fe5",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "腿|tuǐ": {
-    "src": "./assets/speech/ba4e4f69abc6c1c61911.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-7db83b9b17de98165fddf85e.wav",
+    "duration": 0.6975,
     "hanzi": "腿",
     "pinyin": "tuǐ",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊ为3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/ba4e4f69abc6c1c61911.mp3",
+      "originalSha256": "8e5bebc29ee268b683626ce239d29d6a65859c16c076f54cf4ff1b9686796978",
+      "fadeStart": 0.6425,
+      "trimEnd": 0.6575,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15420,
+      "preservedPrefixSha256": "67ddc61a18478ada608ea38c428277647c8ecbac85f79dc40624903ba9bbaa9c",
+      "prefixMaxAbsoluteError": 1.1896372598130256e-07
+    }
   },
   "手|shǒu": {
-    "src": "./assets/speech/8c6318fab06c74838257.mp3",
-    "duration": 0.9,
+    "src": "./assets/speech/tail-0fe8e54383a327625bea7d8f.wav",
+    "duration": 0.7525,
     "hanzi": "手",
     "pinyin": "shǒu",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕㄡ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.9,
+      "originalSrc": "./assets/speech/8c6318fab06c74838257.mp3",
+      "originalSha256": "2e8ffa5f72378d9293c725c476975a354d178734e7c6ba065ad907bbc7640816",
+      "fadeStart": 0.6975,
+      "trimEnd": 0.7125,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16740,
+      "preservedPrefixSha256": "6924e31a23b2902ffc405de3c343cc8280c0e13c55058ff0cb1ffa78d6888215",
+      "prefixMaxAbsoluteError": 1.1892916518263519e-07
+    }
   },
   "手指|shǒu zhǐ": {
     "src": "./assets/speech/0b7d905fcf4967f95b81.mp3",
@@ -7489,7 +14745,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕㄡ2ㄓ十3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.175,
+      "originalSrc": "./assets/speech/0b7d905fcf4967f95b81.mp3",
+      "originalSha256": "f689cc95ec9b35de11e221c507cad3ec4784ff4ece9ae2f93aadb3d448de49ff",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "脖子|bó zi": {
     "src": "./assets/speech/de77a05b7eb26b86b774.mp3",
@@ -7500,7 +14766,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄅㄛ2ㄗㄭ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/de77a05b7eb26b86b774.mp3",
+      "originalSha256": "0c4f6be1dc0e3d534f4c453cff96e60dfb2798cbd05ed9eee82ab5ecdaf0fd6d",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "肩|jiān": {
     "src": "./assets/speech/7e5e4c4d0b0e825be672.mp3",
@@ -7511,7 +14787,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ言1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/7e5e4c4d0b0e825be672.mp3",
+      "originalSha256": "12fe2d3e17effa39dafbede21a3ce9174f77a54e18150161bca2ace7c999d9bc",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "后背|hòu bèi": {
     "src": "./assets/speech/3fd3fe9160fff2e3f88f.mp3",
@@ -7522,7 +14808,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏㄡ4ㄅㄟ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/3fd3fe9160fff2e3f88f.mp3",
+      "originalSha256": "a44b4ab77806ffce8eb1c24756ca1ea8c9b9eed63e0bfa769c8b66377c04c22a",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "肚子|dù zi": {
     "src": "./assets/speech/6413ede5562631787f02.mp3",
@@ -7533,7 +14829,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉㄨ4ㄗㄭ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/6413ede5562631787f02.mp3",
+      "originalSha256": "eaaa2c66877112a749aa917c54a4fe8ce755ac8bc426e9f99f407b358b850fc8",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "屁股|pì gu": {
     "src": "./assets/speech/a9862b482e8c8949ab18.mp3",
@@ -7544,7 +14850,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄆㄧ4ㄍㄨ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/a9862b482e8c8949ab18.mp3",
+      "originalSha256": "046d61db472620a5ede831bbdc03ee98cbfd5ee9a203c194aa195b3f59fe9060",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "门诊|mén zhěn": {
     "src": "./assets/speech/2e06fb23742f29e02146.mp3",
@@ -7555,7 +14871,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄇㄣ2ㄓㄣ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/2e06fb23742f29e02146.mp3",
+      "originalSha256": "fbbc89b34d1e9142b7c81fb0b19704815aad638063ba8189ad7ec22742ca7ddb",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "急诊|jí zhěn": {
     "src": "./assets/speech/d0e35d0f930ccb002982.mp3",
@@ -7566,7 +14892,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐㄧ2ㄓㄣ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/d0e35d0f930ccb002982.mp3",
+      "originalSha256": "417f131ef106e287521448bc1ba6d15732b5df5912c77223f370c40fcf798c0e",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "内科|nèi kē": {
     "src": "./assets/speech/29022532bb1a1bbb4db1.mp3",
@@ -7577,7 +14913,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄋㄟ4ㄎㄜ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/29022532bb1a1bbb4db1.mp3",
+      "originalSha256": "10572dcd8b1c79c9721d0b9b5e2f3e651c592b6d1adbf2d61ea89142b762d641",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "外科|wài kē": {
     "src": "./assets/speech/5ba0a8855efdf8038f0d.mp3",
@@ -7588,7 +14934,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "外4ㄎㄜ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/5ba0a8855efdf8038f0d.mp3",
+      "originalSha256": "cf24e2a2d9806d17a4b64080287feeca36754e05e0ed3b30b31c088789281074",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "小儿科|xiǎo ér kē": {
     "src": "./assets/speech/7f95a7e20f2fe7d26b6f.mp3",
@@ -7599,7 +14955,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ要3ㄦ2ㄎㄜ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.375,
+      "originalSrc": "./assets/speech/7f95a7e20f2fe7d26b6f.mp3",
+      "originalSha256": "95d98cabca68b48affd3730395cb175e07d69ca419d4d9578080c4dc401fbc05",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "感冒药|gǎn mào yào": {
     "src": "./assets/speech/5872d78b8d1977e18325.mp3",
@@ -7610,7 +14976,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍㄢ3ㄇㄠ4要4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.525,
+      "originalSrc": "./assets/speech/5872d78b8d1977e18325.mp3",
+      "originalSha256": "a5a82556c044bec7352340cd203caf36e403904499cdb42df9eea7ce5c4b7ed7",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "肠胃药|cháng wèi yào": {
     "src": "./assets/speech/488d1ba3b979feecc639.mp3",
@@ -7621,7 +14997,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔㄤ2为4要4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.5,
+      "originalSrc": "./assets/speech/488d1ba3b979feecc639.mp3",
+      "originalSha256": "2ce8e7d5941c29a044c8e28564832d3164d994760fd4952975752d0fbdfdaa56",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "安眠药|ān mián yào": {
     "src": "./assets/speech/36d63ed36cd76522993e.mp3",
@@ -7632,7 +15018,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄢ1ㄇ言2要4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.425,
+      "originalSrc": "./assets/speech/36d63ed36cd76522993e.mp3",
+      "originalSha256": "3e977aac64462d69415b835aeb767a4b98254585e62723dcd4ff6451eef7a91d",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "止疼片|zhǐ téng piàn": {
     "src": "./assets/speech/207c935a0a0c61ca2943.mp3",
@@ -7643,7 +15039,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄓ十3ㄊㄥ2ㄆ言4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.65,
+      "originalSrc": "./assets/speech/207c935a0a0c61ca2943.mp3",
+      "originalSha256": "cb771168ec98b927758b7919f56d1ffcfbbd925defe209170cd472c86721678d",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "退烧药|tuì shāo yào": {
     "src": "./assets/speech/6966787bad58710dd1e0.mp3",
@@ -7654,7 +15060,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊ为4ㄕㄠ1要4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.575,
+      "originalSrc": "./assets/speech/6966787bad58710dd1e0.mp3",
+      "originalSha256": "4b363ed4e1bd4f755856ea257a8d24d8cf2dcbe8e359dd5e87e114bc81a8d0c4",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "消炎药|xiāo yán yào": {
     "src": "./assets/speech/5341cf128e50c89bdd2f.mp3",
@@ -7665,7 +15081,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ要1言2要4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.525,
+      "originalSrc": "./assets/speech/5341cf128e50c89bdd2f.mp3",
+      "originalSha256": "3844eb6b6683e5490081b7720a3c68332e07469de08fd1ce58d5ada62999ebdd",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "晕车药|yùn chē yào": {
     "src": "./assets/speech/a9fb0d6bd623abc8bc29.mp3",
@@ -7676,7 +15102,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "云4ㄔㄜ1要4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.55,
+      "originalSrc": "./assets/speech/a9fb0d6bd623abc8bc29.mp3",
+      "originalSha256": "b8f8e6cd46e838fee8b950da0ba3a5125c50b85559054b0b016410c6365ab1a1",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "消毒液|xiāo dú yè": {
     "src": "./assets/speech/f1c557b57793c8888fc4.mp3",
@@ -7687,7 +15123,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ要1ㄉㄨ2ㄝ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.5,
+      "originalSrc": "./assets/speech/f1c557b57793c8888fc4.mp3",
+      "originalSha256": "4d73e4a0ffa7d530466ff081bfd76f6e2d83f9e1f3a1971da62fd38d77c56ebe",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "创可贴|chuāng kě tiē": {
     "src": "./assets/speech/80d6e1ac8534c23090ca.mp3",
@@ -7698,7 +15144,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔ王1ㄎㄜ3ㄊㄝ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.675,
+      "originalSrc": "./assets/speech/80d6e1ac8534c23090ca.mp3",
+      "originalSha256": "66edb17e5ca13004f0434d1f517abef3247839fbcfcfcb386cd4181f3b829b68",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "房子|fáng zi": {
     "src": "./assets/speech/1ddc05a3fb30524324c1.mp3",
@@ -7709,7 +15165,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄈㄤ2ㄗㄭ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/1ddc05a3fb30524324c1.mp3",
+      "originalSha256": "7d4c8822a47af169192f9da77ef53cc70d62ce935bb9ec3795050ee9c08abd8f",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "客厅|kè tīng": {
     "src": "./assets/speech/7c9bd26710eda4a7a902.mp3",
@@ -7720,7 +15186,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄎㄜ4ㄊ应1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.2,
+      "originalSrc": "./assets/speech/7c9bd26710eda4a7a902.mp3",
+      "originalSha256": "888a16c2993f04130fc9768d1d601e4ab3e06a7ee7778d3f25f682f0e7cd86e7",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "卧室|wò shì": {
     "src": "./assets/speech/4aa332099605aa6224dc.mp3",
@@ -7731,7 +15207,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "我4ㄕ十4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/4aa332099605aa6224dc.mp3",
+      "originalSha256": "151251acafc33197ad4857d935d4a5f1189ace0e552a61a93427f11b6266d741",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "厨房|chú fáng": {
     "src": "./assets/speech/0ed8331ff224efa7e55d.mp3",
@@ -7742,7 +15228,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔㄨ2ㄈㄤ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.175,
+      "originalSrc": "./assets/speech/0ed8331ff224efa7e55d.mp3",
+      "originalSha256": "1601bf366e0de37482d730ac929157c8cc742ca302a32af25e63ac36845d6447",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "家具|jiā jù": {
     "src": "./assets/speech/edb2a71a54eddcb69e38.mp3",
@@ -7753,7 +15249,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ压1ㄐㄩ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.175,
+      "originalSrc": "./assets/speech/edb2a71a54eddcb69e38.mp3",
+      "originalSha256": "3abd382293065333e19504e798d3efc6a3698d063650a21f627975b394f0d786",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "书架|shū jià": {
     "src": "./assets/speech/026163ee83f667578c5c.mp3",
@@ -7764,7 +15270,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕㄨ1ㄐ压4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/026163ee83f667578c5c.mp3",
+      "originalSha256": "e7ffa67bf4bf4ce28caf3b7b5367d062abac7d8559aa5d53559cf87e152f360a",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "家电|jiā diàn": {
     "src": "./assets/speech/809d524e110d3cb18904.mp3",
@@ -7775,7 +15291,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ压1ㄉ言4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.2,
+      "originalSrc": "./assets/speech/809d524e110d3cb18904.mp3",
+      "originalSha256": "25fa295637284fddab858a91cb825c29dfed088c4a0899e39ef7cca2b7527104",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "冰箱|bīng xiāng": {
     "src": "./assets/speech/35829fdcc488f6d18262.mp3",
@@ -7786,7 +15312,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄅ应1ㄒ阳1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/35829fdcc488f6d18262.mp3",
+      "originalSha256": "e523fce49f156412d35907a5cf1debbaf38bb120c4b6c396ef40034b32ba2ee6",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "空调|kōng tiáo": {
     "src": "./assets/speech/e7ed09be1a6de6ae5430.mp3",
@@ -7797,7 +15333,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄎ中1ㄊ要2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/e7ed09be1a6de6ae5430.mp3",
+      "originalSha256": "e0a2b093d0f047883974a5b7abfd6d718bf57d2b42e2996b1259603723d2e85b",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "吹风机|chuī fēng jī": {
     "src": "./assets/speech/e9f4a87edde7285752f8.mp3",
@@ -7808,7 +15354,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔ为1ㄈㄥ1ㄐㄧ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.65,
+      "originalSrc": "./assets/speech/e9f4a87edde7285752f8.mp3",
+      "originalSha256": "391a7ab1f44a5bb6a23809babc84479e67bcb8d9e2269019bbb082a4635ccdb3",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "四合院|sìhéyuàn": {
     "src": "./assets/speech/b063686e39195f63c205.mp3",
@@ -7819,7 +15375,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄙㄭ4ㄏㄜ2元4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.575,
+      "originalSrc": "./assets/speech/b063686e39195f63c205.mp3",
+      "originalSha256": "ac794c4768f365e8d8ae4a4ba1cedb40a067085b8968b85fbeb62e4396c1b6ca",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "房间|fángjiān": {
     "src": "./assets/speech/212012aea57b7607f7c7.mp3",
@@ -7830,7 +15396,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄈㄤ2ㄐ言1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/212012aea57b7607f7c7.mp3",
+      "originalSha256": "4181ed188e5b7169aa715e41fc8b3e2a223fb36cf9be6d525f4d87ca1b92e56b",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "大门|dàmén": {
     "src": "./assets/speech/3ff4d1d39182f670a30d.mp3",
@@ -7841,7 +15417,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉㄚ4ㄇㄣ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/3ff4d1d39182f670a30d.mp3",
+      "originalSha256": "0386f1f4947c1e5f8483fbd4f111948f9a7bfe45ab9b1c4c3d0ad9df1198c7e9",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "窗户|chuānghu": {
     "src": "./assets/speech/93d8b3c8553f0faef9eb.mp3",
@@ -7852,7 +15438,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔ王1ㄏㄨ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.175,
+      "originalSrc": "./assets/speech/93d8b3c8553f0faef9eb.mp3",
+      "originalSha256": "3dc3de501739661ab991e08bf6ddbf6eca872fc0f278d025eaac7e110ba1d7c7",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "院子|yuànzi": {
     "src": "./assets/speech/0dbd2c4fc8a8d383414f.mp3",
@@ -7863,7 +15459,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "元4ㄗㄭ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/0dbd2c4fc8a8d383414f.mp3",
+      "originalSha256": "2a59d4b91b3f13f7eff1913843969004d8b9a7aa3e0b3c8b280130a7d3e3f6fb",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "浴室|yùshì": {
     "src": "./assets/speech/64fc2e078f6d9551d021.mp3",
@@ -7874,7 +15480,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄩ4ㄕ十4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/64fc2e078f6d9551d021.mp3",
+      "originalSha256": "19af563a2a52011063c3d30c8f54ce823ad511b6760867b482d896fd693670b3",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "卫生间|wèishēngjiān": {
     "src": "./assets/speech/fcc03053ff0d9238c3c8.mp3",
@@ -7885,7 +15501,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "为4ㄕㄥ1ㄐ言1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.675,
+      "originalSrc": "./assets/speech/fcc03053ff0d9238c3c8.mp3",
+      "originalSha256": "a4f18ab4fc264d29f84d8e3f4b4dc41905d7efaaa81bd8965f866bc3dfa8c2da",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "阳台|yángtái": {
     "src": "./assets/speech/44426d69badcb58aaa48.mp3",
@@ -7896,7 +15522,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "阳2ㄊㄞ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/44426d69badcb58aaa48.mp3",
+      "originalSha256": "e5e4c871e48b81d5e85bfab842d72dfa30cfa6fdb2a135b7deb00e5cca20ded7",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "桌子|zhuōzi": {
     "src": "./assets/speech/64a2e5dc0688055e62a7.mp3",
@@ -7907,7 +15543,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄓ我1ㄗㄭ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/64a2e5dc0688055e62a7.mp3",
+      "originalSha256": "251cbc4192374799f0011874a5339b1500d7222c63addf9318b1b3cc9d927a8c",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "椅子|yǐzi": {
     "src": "./assets/speech/5e7323343a7729a6f3c5.mp3",
@@ -7918,7 +15564,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄧ3ㄗㄭ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.025,
+      "originalSrc": "./assets/speech/5e7323343a7729a6f3c5.mp3",
+      "originalSha256": "eff024c7893f409e937ce5cec67845170cca4aed2cafe9e40c89dce579d17288",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "沙发|shāfā": {
     "src": "./assets/speech/63a5c0c43120a8af6735.mp3",
@@ -7929,7 +15585,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕㄚ1ㄈㄚ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/63a5c0c43120a8af6735.mp3",
+      "originalSha256": "237fe7c684de7ab2bbdab4f4d0b2f50c6ec824c36e93c0298c221d9047da191c",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "大衣柜|dàyīguì": {
     "src": "./assets/speech/5bdfdd283cb3f073ccf8.mp3",
@@ -7940,7 +15606,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉㄚ4ㄧ1ㄍ为4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.475,
+      "originalSrc": "./assets/speech/5bdfdd283cb3f073ccf8.mp3",
+      "originalSha256": "72e96ccff8e50be6b2f77874ac6924203fda69a247a891f02ede20733dfa9981",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "单人床|dānrénchuáng": {
     "src": "./assets/speech/9dbf81d2f1bfbccf6561.mp3",
@@ -7951,7 +15627,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉㄢ1ㄖㄣ2ㄔ王2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.6,
+      "originalSrc": "./assets/speech/9dbf81d2f1bfbccf6561.mp3",
+      "originalSha256": "0c077767af08d944a11b440dddcd3cb8cafad35c7c1120f2f7f905f0f7771edf",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "双人床|shuāngrénchuáng": {
     "src": "./assets/speech/fbffd9b55ab8fb9b8433.mp3",
@@ -7962,7 +15648,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕ王1ㄖㄣ2ㄔ王2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.675,
+      "originalSrc": "./assets/speech/fbffd9b55ab8fb9b8433.mp3",
+      "originalSha256": "2fdb9a8db47d98cb07fc4b7ed68c8ec8952b61392cba7177fa37632832f091c9",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "茶几|chájī": {
     "src": "./assets/speech/a6e71a8f4e561d990621.mp3",
@@ -7973,7 +15669,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔㄚ2ㄐㄧ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.175,
+      "originalSrc": "./assets/speech/a6e71a8f4e561d990621.mp3",
+      "originalSha256": "19b3f531236aeba9fae64fe541feb1e28b994687e04c616364955e05b9ed685d",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "梳妆台|shūzhuāngtái": {
     "src": "./assets/speech/1b9c1850a455a8452eb1.mp3",
@@ -7984,7 +15690,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕㄨ1ㄓ王1ㄊㄞ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.625,
+      "originalSrc": "./assets/speech/1b9c1850a455a8452eb1.mp3",
+      "originalSha256": "f0e55b09efc2d5cab8dd7557b91ad91f251839d21bae6ebd1a7861482256c94a",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "电视|diànshì": {
     "src": "./assets/speech/7214e818510831faa3d6.mp3",
@@ -7995,7 +15711,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉ言4ㄕ十4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/7214e818510831faa3d6.mp3",
+      "originalSha256": "f49fcdd67655005449d7109d21e95eff11bd2065d859f52a6e8dea99e415ae4b",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "洗衣机|xǐyījī": {
     "src": "./assets/speech/f0392515bcc0da0c0208.mp3",
@@ -8006,7 +15732,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒㄧ3ㄧ1ㄐㄧ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.5,
+      "originalSrc": "./assets/speech/f0392515bcc0da0c0208.mp3",
+      "originalSha256": "6d4b9bc1cd168290a93082d558cff998c384185207c963acbb4baa5318ee2565",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "电饭煲|diànfànbāo": {
     "src": "./assets/speech/ed359e1969c096f7365b.mp3",
@@ -8017,7 +15753,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉ言4ㄈㄢ4ㄅㄠ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.625,
+      "originalSrc": "./assets/speech/ed359e1969c096f7365b.mp3",
+      "originalSha256": "8d6d2b4ad74af2c909134d5b250c92545152aef67e6de7fe46fbb3ef165b3e30",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "微波炉|wēibōlú": {
     "src": "./assets/speech/6c0df575813e2dd3d561.mp3",
@@ -8028,7 +15774,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "为1ㄅㄛ1ㄌㄨ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.625,
+      "originalSrc": "./assets/speech/6c0df575813e2dd3d561.mp3",
+      "originalSha256": "e74bae8a611daa39cd1389606ec2d3b52f1537dad7fb48d03e911097dab33606",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "吸尘器|xīchénqì": {
     "src": "./assets/speech/40271c96c0fb3292d898.mp3",
@@ -8039,7 +15795,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒㄧ1ㄔㄣ2ㄑㄧ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.7,
+      "originalSrc": "./assets/speech/40271c96c0fb3292d898.mp3",
+      "originalSha256": "0226b713ce4cb7a5948afda686f38753b355d5489b5c4ca0c99a85c8a29aa256",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "电风扇|diànfēngshàn": {
     "src": "./assets/speech/173efe0b917ebb13acc3.mp3",
@@ -8050,7 +15816,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉ言4ㄈㄥ1ㄕㄢ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.65,
+      "originalSrc": "./assets/speech/173efe0b917ebb13acc3.mp3",
+      "originalSha256": "520adebb05eee5a34ec0e6034d6be60d7a95b3c9a4e7a4fb1e18b33e6559ae18",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "毛巾|máojīn": {
     "src": "./assets/speech/241911921a2c6b33b9af.mp3",
@@ -8061,7 +15837,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄇㄠ2ㄐ阴1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/241911921a2c6b33b9af.mp3",
+      "originalSha256": "bcf94ccfa1ee5124832aabcc6f26b57d82a93f184a75d2dcc11c962a26171ad2",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "雨伞|yǔsǎn": {
     "src": "./assets/speech/9b5e7c17e4094aba4758.mp3",
@@ -8072,7 +15858,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄩ2ㄙㄢ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/9b5e7c17e4094aba4758.mp3",
+      "originalSha256": "b3334c9db8de030d4f26b823f2f6de61c2fa306c48ffbbec26f8fc4f47287329",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "遮阳伞|zhēyángsǎn": {
     "src": "./assets/speech/8078baffb59ac5809871.mp3",
@@ -8083,7 +15879,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄓㄜ1阳2ㄙㄢ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.675,
+      "originalSrc": "./assets/speech/8078baffb59ac5809871.mp3",
+      "originalSha256": "e50a35ca3203ea28bfee6a28012daca8183f4798cf5459aea9e204c392e36072",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "钥匙|yàoshi": {
     "src": "./assets/speech/60d6732454dd594380d8.mp3",
@@ -8094,7 +15900,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "要4ㄕ十5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/60d6732454dd594380d8.mp3",
+      "originalSha256": "ed7564bbae6205f950a44525cbea1a532b838f5649edbf1aa3acc4eef3336fe5",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "牙刷|yáshuā": {
     "src": "./assets/speech/41843cf775b25d6c6d44.mp3",
@@ -8105,7 +15921,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "压2ㄕ穵1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/41843cf775b25d6c6d44.mp3",
+      "originalSha256": "759bcc6485a0a6c84a6767083d1b93fe4b2f8472fc49d1803a96215985717300",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "牙膏|yágāo": {
     "src": "./assets/speech/b9bd453efabacdf46717.mp3",
@@ -8116,7 +15942,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "压2ㄍㄠ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/b9bd453efabacdf46717.mp3",
+      "originalSha256": "763499de2f6ac40df3dd2d40837be35f3d2cfd182ecbe4d5974c3611bb43bcf6",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "香皂|xiāngzào": {
     "src": "./assets/speech/a9793b92d3c0fffbb94d.mp3",
@@ -8127,7 +15963,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ阳1ㄗㄠ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/a9793b92d3c0fffbb94d.mp3",
+      "originalSha256": "666b58ed46bc7e16bc5716535fcce7e9ff8b3bb43a294b1e594162f990082a47",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "隐形眼镜|yǐnxíngyǎnjìng": {
     "src": "./assets/speech/8f3938f598e7ca3a5f81.mp3",
@@ -8138,7 +15984,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "阴3ㄒ应2言3ㄐ应4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 2.05,
+      "originalSrc": "./assets/speech/8f3938f598e7ca3a5f81.mp3",
+      "originalSha256": "f8b45c213a7af97ee9f426f5f986a6b4e981f011d5a2b97771a4d0bee9edaeba",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "指甲刀|zhǐjiadāo": {
     "src": "./assets/speech/aeab84c82864ec0b2983.mp3",
@@ -8149,7 +16005,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄓ十3ㄐ压5ㄉㄠ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.375,
+      "originalSrc": "./assets/speech/aeab84c82864ec0b2983.mp3",
+      "originalSha256": "be2a44c1e68c0d9eecc98a3bbba32b9da7f00f84344236ce1579cb97c6436001",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "妇女用品|fùnǚyòngpǐn": {
     "src": "./assets/speech/6046b52e38a0ba4dd446.mp3",
@@ -8160,7 +16026,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄈㄨ4ㄋㄩ3用4ㄆ阴3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.95,
+      "originalSrc": "./assets/speech/6046b52e38a0ba4dd446.mp3",
+      "originalSha256": "a450bf685fd0b0f02928f846922e6e404bcd5a0789b33d9f8d6704997db23c6b",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "手帕|shǒupà": {
     "src": "./assets/speech/a7964544e31b31dddb2f.mp3",
@@ -8171,7 +16047,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕㄡ3ㄆㄚ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/a7964544e31b31dddb2f.mp3",
+      "originalSha256": "c8eb77a91418b3e32a30ee015157394614f731561bc9ad865487f043c8aad522",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "皮包|píbāo": {
     "src": "./assets/speech/a68efebe12b4f9076bc5.mp3",
@@ -8182,7 +16068,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄆㄧ2ㄅㄠ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/a68efebe12b4f9076bc5.mp3",
+      "originalSha256": "9fb316b5c32225ada90c4ad87dcc5280760b5f22f773de9ca7bdcee080207c01",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "钱包|qiánbāo": {
     "src": "./assets/speech/be526e78173b1eb19f54.mp3",
@@ -8193,7 +16089,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄑ言2ㄅㄠ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/be526e78173b1eb19f54.mp3",
+      "originalSha256": "b3621d809b161dabb786fe03f1d9c2980e7e7d1659243fa4636336edab1c8985",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "墨镜|mòjìng": {
     "src": "./assets/speech/ece5797fb4d81ba406ee.mp3",
@@ -8204,7 +16110,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄇㄛ4ㄐ应4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.175,
+      "originalSrc": "./assets/speech/ece5797fb4d81ba406ee.mp3",
+      "originalSha256": "0450420876f2423e83dda1d76613bdcb8cd8d1a99f8b6b340a3f80d2468614bb",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "口罩|kǒuzhào": {
     "src": "./assets/speech/f1496cb99721e2a1a9ad.mp3",
@@ -8215,7 +16131,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄎㄡ3ㄓㄠ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/f1496cb99721e2a1a9ad.mp3",
+      "originalSha256": "ccf1896d8443ae410361a1524a30f4b168364d3c2d08ead6beca8d77f23b4da6",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "充电器|chōngdiànqì": {
     "src": "./assets/speech/ee35cc1913e10019672e.mp3",
@@ -8226,7 +16152,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔ中1ㄉ言4ㄑㄧ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.725,
+      "originalSrc": "./assets/speech/ee35cc1913e10019672e.mp3",
+      "originalSha256": "e317027b313d50ca59bb4c4c612ccbf637e618294b70e447c722995d5edc52ee",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "打火机|dǎhuǒjī": {
     "src": "./assets/speech/2c063d7da7e2243b0755.mp3",
@@ -8237,7 +16173,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉㄚ2ㄏ我3ㄐㄧ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.55,
+      "originalSrc": "./assets/speech/2c063d7da7e2243b0755.mp3",
+      "originalSha256": "2a89d09c3f141a212f403653298a8476913d7122a9ef9a70e35c7a8d3e43a79e",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "餐具|cānjù": {
     "src": "./assets/speech/74a0b3ff77977594dff6.mp3",
@@ -8248,7 +16194,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄘㄢ1ㄐㄩ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.175,
+      "originalSrc": "./assets/speech/74a0b3ff77977594dff6.mp3",
+      "originalSha256": "5eb873e592e3256dedc93a3a05f32b6ae4baa634fce1af8282ac5b435360278a",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "洗涤灵|xǐdílíng": {
     "src": "./assets/speech/527b5ef0270d0857af9b.mp3",
@@ -8259,18 +16215,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒㄧ3ㄉㄧ2ㄌ应2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.575,
+      "originalSrc": "./assets/speech/527b5ef0270d0857af9b.mp3",
+      "originalSha256": "ca352411ced45788d3e0e18ab6f9737a4c746401a97027b528229c60d02e341f",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "锅|guō": {
-    "src": "./assets/speech/93b85d4327073a490909.mp3",
-    "duration": 0.85,
+    "src": "./assets/speech/tail-98d18a989132791591354708.wav",
+    "duration": 0.7025,
     "hanzi": "锅",
     "pinyin": "guō",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍ我1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.85,
+      "originalSrc": "./assets/speech/93b85d4327073a490909.mp3",
+      "originalSha256": "f06743dcda8e49087079a9817c8593870ed764fe4ff0c001c72ad5e9a75e172a",
+      "fadeStart": 0.6475,
+      "trimEnd": 0.6625,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15540,
+      "preservedPrefixSha256": "bcbdef052061dc9139aae1356ffb0610c89684ef9c43814f346ba941d3cd04fa",
+      "prefixMaxAbsoluteError": 1.1895099305547774e-07
+    }
   },
   "茶杯|chábēi": {
     "src": "./assets/speech/26d515e191ef75585d5c.mp3",
@@ -8281,7 +16260,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔㄚ2ㄅㄟ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/26d515e191ef75585d5c.mp3",
+      "originalSha256": "e3f28ee89af2e1003cb4eba338fb843e3e36ef0c4eba8c8c81f0efd3e2c881fd",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "茶壶|cháhú": {
     "src": "./assets/speech/1669480108708f478c90.mp3",
@@ -8292,7 +16281,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔㄚ2ㄏㄨ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.175,
+      "originalSrc": "./assets/speech/1669480108708f478c90.mp3",
+      "originalSha256": "03e8c56d550a9b1e8cc2dee11c32b9eafa0ec62b7ab9bd840f6f48ffe625765d",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "筷子|kuàizi": {
     "src": "./assets/speech/20f01050db6b24775ced.mp3",
@@ -8303,18 +16302,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄎ外4ㄗㄭ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/20f01050db6b24775ced.mp3",
+      "originalSha256": "6bf70ecbe40eee4d727ed55a68bd71dbf2d120942af61d59bac74fdad085cbf7",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "刀|dāo": {
-    "src": "./assets/speech/f6f7c42a57fec1dc9a40.mp3",
-    "duration": 0.825,
+    "src": "./assets/speech/tail-56bea53d6e7f28053f9b3b9c.wav",
+    "duration": 0.6475,
     "hanzi": "刀",
     "pinyin": "dāo",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉㄠ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.825,
+      "originalSrc": "./assets/speech/f6f7c42a57fec1dc9a40.mp3",
+      "originalSha256": "7b2cd6af0b0979676c57922abb5e0f4508afd2a57c263c1e71cffafdc1fb918e",
+      "fadeStart": 0.5925,
+      "trimEnd": 0.6075,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 14220,
+      "preservedPrefixSha256": "dcac5012ff66a93aaf3f603087df5edab3c09df5533091f1292ae1efa7b38f61",
+      "prefixMaxAbsoluteError": 1.1896372598130256e-07
+    }
   },
   "叉子|chāzi": {
     "src": "./assets/speech/7abc357f3a8e0d62ec3b.mp3",
@@ -8325,7 +16347,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔㄚ1ㄗㄭ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/7abc357f3a8e0d62ec3b.mp3",
+      "originalSha256": "fe7ce8cca7026dcfb639fbf07726b96d797b452ed258223faee70f143019d0d3",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "勺子|sháozi": {
     "src": "./assets/speech/0ac628136bca30787ffe.mp3",
@@ -8336,7 +16368,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕㄠ2ㄗㄭ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/0ac628136bca30787ffe.mp3",
+      "originalSha256": "8f9eab78473c2631d95121e1166ebdee8130ac0c7694c07799f616082cda89f8",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "杯子|bēizi": {
     "src": "./assets/speech/65bbbe99c56443beacc1.mp3",
@@ -8347,7 +16389,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄅㄟ1ㄗㄭ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/65bbbe99c56443beacc1.mp3",
+      "originalSha256": "5cdd711ec4ae8ec5a41dfa04c8bd7baa8feb81e9c5ae956493fcf878201ff7e5",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "盘子|pánzi": {
     "src": "./assets/speech/2ca872826dda91dd9315.mp3",
@@ -8358,7 +16410,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄆㄢ2ㄗㄭ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/2ca872826dda91dd9315.mp3",
+      "originalSha256": "ac7e83321cd9c94bcc78e94e444d8ca746e596e3cad93d6cf32c8002708dfc0f",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "枕头|zhěntou": {
     "src": "./assets/speech/97d22db70d646c823bc2.mp3",
@@ -8369,7 +16431,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄓㄣ3ㄊㄡ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/97d22db70d646c823bc2.mp3",
+      "originalSha256": "328978cc8d0be57cc46f4f727ae794e33692894be2965e872b444eeff3e3ae57",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "床单|chuángdān": {
     "src": "./assets/speech/b2ce6abbe41e681cc487.mp3",
@@ -8380,7 +16452,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔ王2ㄉㄢ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.2,
+      "originalSrc": "./assets/speech/b2ce6abbe41e681cc487.mp3",
+      "originalSha256": "36d2fdb6b97133959e3960ce60e1ccc1c818010e6401d1c8b86240b25ee091a3",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "被子|bèizi": {
     "src": "./assets/speech/aab39bf72c8d21f72fd9.mp3",
@@ -8391,7 +16473,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄅㄟ4ㄗㄭ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/aab39bf72c8d21f72fd9.mp3",
+      "originalSha256": "2f0169eb7512cd8b3e4c9bb3f058717b6c302c205ffd83df87c9e5efbd175bca",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "羽毛被|yǔmáobèi": {
     "src": "./assets/speech/5ab596dd10203bf20ddc.mp3",
@@ -8402,7 +16494,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄩ3ㄇㄠ2ㄅㄟ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.575,
+      "originalSrc": "./assets/speech/5ab596dd10203bf20ddc.mp3",
+      "originalSha256": "549f477b29d60e36f23e7a411cd585e4372dbd89bc74e8af0db79ebba02fdda1",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "毛毯|máotǎn": {
     "src": "./assets/speech/c3d0738fe1dec16b7b19.mp3",
@@ -8413,7 +16515,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄇㄠ2ㄊㄢ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.2259583333333333,
+      "originalSrc": "./assets/speech/c3d0738fe1dec16b7b19.mp3",
+      "originalSha256": "63cd4b54bf90b852182416909ce2cfbfc7e5a71e7223639c933ebd7eb3b7dd7b",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "窗帘|chuānglián": {
     "src": "./assets/speech/0fbb7fc2a886ac4abd44.mp3",
@@ -8424,7 +16536,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔ王1ㄌ言2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.175,
+      "originalSrc": "./assets/speech/0fbb7fc2a886ac4abd44.mp3",
+      "originalSha256": "d1c2aba5ae05e37368ce67662d9eaa26ef6505ec75400e36320bddc5d18df0a3",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "信封|xìnfēng": {
     "src": "./assets/speech/5303c804e034d4741a43.mp3",
@@ -8435,7 +16557,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ阴4ㄈㄥ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.2259583333333333,
+      "originalSrc": "./assets/speech/5303c804e034d4741a43.mp3",
+      "originalSha256": "90d6605d4a2eddef3ccb00ab5ebd9058cf2e5bbe7674166234136fa355c9611f",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "信纸|xìnzhǐ": {
     "src": "./assets/speech/11f3f3699e315a709d36.mp3",
@@ -8446,7 +16578,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ阴4ㄓ十3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.2,
+      "originalSrc": "./assets/speech/11f3f3699e315a709d36.mp3",
+      "originalSha256": "a4b24f01bb568d5308157a6381e2b27f8f286dd989e66ad8fd1d0962a6bea5ee",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "铅笔|qiānbǐ": {
     "src": "./assets/speech/968f3481c620ef8e974b.mp3",
@@ -8457,7 +16599,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄑ言1ㄅㄧ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/968f3481c620ef8e974b.mp3",
+      "originalSha256": "6ffb2edb8b4021eec5a06214b6d76891b8347fca262249e822835f8d1d73de9e",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "钢笔|gāngbǐ": {
     "src": "./assets/speech/2bb972f4fa74cf414daa.mp3",
@@ -8468,7 +16620,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍㄤ1ㄅㄧ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/2bb972f4fa74cf414daa.mp3",
+      "originalSha256": "808eba058ff398f92f61c5c440314aea21c922a303ecd898e6faf1c3fff84255",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "毛笔|máobǐ": {
     "src": "./assets/speech/2f21528432495c1c1c03.mp3",
@@ -8479,7 +16641,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄇㄠ2ㄅㄧ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/2f21528432495c1c1c03.mp3",
+      "originalSha256": "b478188155858b056741891e08e57f6be4ed2cd6ade198cd19bca0c3bc9987ea",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "圆珠笔|yuánzhūbǐ": {
     "src": "./assets/speech/38cd7c5eb6327ccf9ee8.mp3",
@@ -8490,7 +16662,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "元2ㄓㄨ1ㄅㄧ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.625,
+      "originalSrc": "./assets/speech/38cd7c5eb6327ccf9ee8.mp3",
+      "originalSha256": "ef74fd16ee40ab7b400e96e6de9411f9d370be11418cb5f2696026b85afcad6d",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "自动铅笔|zìdòngqiānbǐ": {
     "src": "./assets/speech/807385ebf96d9106e22c.mp3",
@@ -8501,7 +16683,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄗㄭ4ㄉ中4ㄑ言1ㄅㄧ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.95,
+      "originalSrc": "./assets/speech/807385ebf96d9106e22c.mp3",
+      "originalSha256": "c234e688cf32f06638cc3db13e04335e5fa04ff24e26100ec7dd0bd5fb1cd0ce",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "笔记本|bǐjìběn": {
     "src": "./assets/speech/c6484aefff7b33fc1051.mp3",
@@ -8512,7 +16704,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄅㄧ3ㄐㄧ4ㄅㄣ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.525,
+      "originalSrc": "./assets/speech/c6484aefff7b33fc1051.mp3",
+      "originalSha256": "a25f894849ea967e6016cf9121dfd96fbfe35804715868e8fb4fad8db1b5c829",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "图章|túzhāng": {
     "src": "./assets/speech/b08812c95238f60e4a59.mp3",
@@ -8523,7 +16725,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊㄨ2ㄓㄤ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/b08812c95238f60e4a59.mp3",
+      "originalSha256": "b4434e023b869f0c615e90a9c880f772a2a12c24a17455818fb4293a7ea8830d",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "大家|dàjiā": {
     "src": "./assets/speech/35c933481dcde6da02b8.mp3",
@@ -8534,7 +16746,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉㄚ4ㄐ压1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/35c933481dcde6da02b8.mp3",
+      "originalSha256": "e1abf00835d690a1db9b4e1b1cb8af187210335e509cd6590d92a0983a388f8e",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "老人|lǎorén": {
     "src": "./assets/speech/dbb57865cb566bc4c680.mp3",
@@ -8545,7 +16767,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌㄠ3ㄖㄣ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/dbb57865cb566bc4c680.mp3",
+      "originalSha256": "df19ad6c687ff6897f8ae475e0c43a0c561494ec0410dce9f3b149ea924383a6",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "年轻人|niánqīngrén": {
     "src": "./assets/speech/3f8caeb9f5b864ba50c0.mp3",
@@ -8556,7 +16788,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄋ言2ㄑ应1ㄖㄣ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.575,
+      "originalSrc": "./assets/speech/3f8caeb9f5b864ba50c0.mp3",
+      "originalSha256": "8646146bc46284cdeff27ecef867716f5bb1d7405baf2107392f7439413bafa4",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "孩子|háizi": {
     "src": "./assets/speech/cfabbe275902de5349c2.mp3",
@@ -8567,7 +16809,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏㄞ2ㄗㄭ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/cfabbe275902de5349c2.mp3",
+      "originalSha256": "69a34c004494817ab1e6fecea1422d8d0d44cfa68d970bbd05913d88afed6cfe",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "女孩|nǚhái": {
     "src": "./assets/speech/ccf4619b3630e8c4cb5d.mp3",
@@ -8578,7 +16830,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄋㄩ3ㄏㄞ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/ccf4619b3630e8c4cb5d.mp3",
+      "originalSha256": "c188ecdcfb30bfa643f4b8dbbdbdc97254bb45fbbdd127a8bb9a22ce41cdca18",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "客人|kèren": {
     "src": "./assets/speech/3bc59038f3124cde1b0d.mp3",
@@ -8589,7 +16851,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄎㄜ4ㄖㄣ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/3bc59038f3124cde1b0d.mp3",
+      "originalSha256": "495cd1ee19d807a66981480132623e7623f1cf3c7be9c93e841007638ed978ac",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "同学|tóngxué": {
     "src": "./assets/speech/371b4f3c9191a62a2cf7.mp3",
@@ -8600,7 +16872,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊ中2ㄒ月2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/371b4f3c9191a62a2cf7.mp3",
+      "originalSha256": "d2593f4f7f0db34bede01e98692b836ba24062a18eb3cb66dcffa34bb8229d6c",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "爷爷|yéye": {
     "src": "./assets/speech/fed0454a54ef0aa7efb4.mp3",
@@ -8611,7 +16893,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄝ2ㄝ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/fed0454a54ef0aa7efb4.mp3",
+      "originalSha256": "2cbe0bd28bf5e7bf90dab31d85a0124dab14b518c644de416deffc5bb2f226ac",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "奶奶|nǎinai": {
     "src": "./assets/speech/3ac62312a10e661fca25.mp3",
@@ -8622,7 +16914,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄋㄞ3ㄋㄞ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/3ac62312a10e661fca25.mp3",
+      "originalSha256": "b073094765df445930f2e48810325894af50ff91f865693c2f56d53be430deae",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "妹妹|mèimei": {
     "src": "./assets/speech/0b501e445a98e98552b8.mp3",
@@ -8633,7 +16935,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄇㄟ4ㄇㄟ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/0b501e445a98e98552b8.mp3",
+      "originalSha256": "641beaf237ce30a7f56639e1942f8029ccfe5d35dfddcb3dca336feaaedc4c35",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "家乡|jiāxiāng": {
     "src": "./assets/speech/5056a3b1074bc89dd298.mp3",
@@ -8644,7 +16956,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ压1ㄒ阳1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/5056a3b1074bc89dd298.mp3",
+      "originalSha256": "9a3b42eab570c4dc3003d85d7e6516c33e59afe6ec06d828fd50227b156486a0",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "男人|nánrén": {
     "src": "./assets/speech/1fe08b21de68ca278072.mp3",
@@ -8655,7 +16977,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄋㄢ2ㄖㄣ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/1fe08b21de68ca278072.mp3",
+      "originalSha256": "5e69dbe2dee6ae5982994355d55fdf966f5490144a18227f95531af525a1e643",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "女人|nǚrén": {
     "src": "./assets/speech/5194636af6918fef5317.mp3",
@@ -8666,7 +16998,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄋㄩ3ㄖㄣ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.025,
+      "originalSrc": "./assets/speech/5194636af6918fef5317.mp3",
+      "originalSha256": "f6420befcfd4128abecb71a523700001d7e296fc6289a80586c95ba50a231a7d",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "妇女|fùnǚ": {
     "src": "./assets/speech/44bc73fa863b36b5383f.mp3",
@@ -8677,7 +17019,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄈㄨ4ㄋㄩ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/44bc73fa863b36b5383f.mp3",
+      "originalSha256": "96f215afa3cd92eedfd4e8d2d9bdb3c7d0971a93f5ad3d9377da2d87ea167f19",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "老大爷|lǎodàye": {
     "src": "./assets/speech/b2a090879743bcc1b0f5.mp3",
@@ -8688,7 +17040,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌㄠ3ㄉㄚ4ㄝ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.55,
+      "originalSrc": "./assets/speech/b2a090879743bcc1b0f5.mp3",
+      "originalSha256": "19b4e44f8456657bad740f1130d3876a0c011b9fedfc0ed276b5f399d9ddc38b",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "老大娘|lǎodàniáng": {
     "src": "./assets/speech/00f68ef2abbf33bb8d80.mp3",
@@ -8699,7 +17061,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌㄠ3ㄉㄚ4ㄋ阳2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.575,
+      "originalSrc": "./assets/speech/00f68ef2abbf33bb8d80.mp3",
+      "originalSha256": "2a8782e613754351a146437a2fecde15fceaa7b189d36743fa963493c094f43b",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "大人|dàrén": {
     "src": "./assets/speech/d4e17b2fab41e70e5af8.mp3",
@@ -8710,7 +17082,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉㄚ4ㄖㄣ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/d4e17b2fab41e70e5af8.mp3",
+      "originalSha256": "35b2a25dc6a6060cc066e7e675a658e5eeb70fb913c7672c188ff7ac5670bf18",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "儿童|értóng": {
     "src": "./assets/speech/ab83be0d089af89107e6.mp3",
@@ -8721,7 +17103,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄦ2ㄊ中2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/ab83be0d089af89107e6.mp3",
+      "originalSha256": "c09226b8903165521ef72bd44dc4a90c0a90aa16173d56fe2ffed4113a9d5bdc",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "男孩|nánhái": {
     "src": "./assets/speech/cbe88922fe91fef78ba0.mp3",
@@ -8732,7 +17124,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄋㄢ2ㄏㄞ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/cbe88922fe91fef78ba0.mp3",
+      "originalSha256": "cf832dc001b3f44431f4882df265295d20460ab831544194fa53956fdc60354f",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "儿子|érzi": {
     "src": "./assets/speech/628a05e5b1c5fabde6fa.mp3",
@@ -8743,7 +17145,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄦ2ㄗㄭ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/628a05e5b1c5fabde6fa.mp3",
+      "originalSha256": "1eccd4c525ad7da94181cfaeab8591974f2edc3fe75e8a440ca08398ecd7bfda",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "女儿|nǚ'ér": {
     "src": "./assets/speech/512d234f415c87f3d2a9.mp3",
@@ -8754,7 +17166,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄋㄩ3ㄦ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.025,
+      "originalSrc": "./assets/speech/512d234f415c87f3d2a9.mp3",
+      "originalSha256": "7d16677a347b166465fdc93e67429dbc1cb7f4f0a5bf4f75d8d67c0ff7db8887",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "孙子|sūnzi": {
     "src": "./assets/speech/2124cc734ded23906102.mp3",
@@ -8765,7 +17187,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄙ文1ㄗㄭ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/2124cc734ded23906102.mp3",
+      "originalSha256": "dd23409bce3c97791c6410f531874febe4c732b9ac3c5162c24471b8c6748261",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "孙女|sūnnǚ": {
     "src": "./assets/speech/10e212461ac4170c169f.mp3",
@@ -8776,7 +17208,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄙ文1ㄋㄩ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/10e212461ac4170c169f.mp3",
+      "originalSha256": "ae1f55d5a6db7a877fd29d077f348441f4d3462d0db2197450f19a5b0e61e273",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "同志|tóngzhì": {
     "src": "./assets/speech/8f48f0797328484fbcbc.mp3",
@@ -8787,7 +17229,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊ中2ㄓ十4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/8f48f0797328484fbcbc.mp3",
+      "originalSha256": "233132ccbf53791518cf83107a4ab7493e1f745b202ace279898023b2370f112",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "先生|xiānsheng": {
     "src": "./assets/speech/dcc02a8a3baebddc3e91.mp3",
@@ -8798,7 +17250,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ言1ㄕㄥ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/dcc02a8a3baebddc3e91.mp3",
+      "originalSha256": "136767d81d95645486d75da17cd0a6cca0f2b00a442a469b71a71a0f6b9f876e",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "女士|nǚshì": {
     "src": "./assets/speech/77f47a399b465d436172.mp3",
@@ -8809,7 +17271,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄋㄩ3ㄕ十4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/77f47a399b465d436172.mp3",
+      "originalSha256": "81ca03306c210e24cd9fb07ad26be823d2c814c291622f1cea47af26d0fca4e7",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "朋友|péngyou": {
     "src": "./assets/speech/5ac4605d05dff0c6a607.mp3",
@@ -8820,7 +17292,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄆㄥ2又5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/5ac4605d05dff0c6a607.mp3",
+      "originalSha256": "0565c1d1a053b1d7b83d2dc5d9d6296bec1a42625922856cb250dbc4c16dd691",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "同事|tóngshì": {
     "src": "./assets/speech/a165bf0b721fde352b7f.mp3",
@@ -8831,7 +17313,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊ中2ㄕ十4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/a165bf0b721fde352b7f.mp3",
+      "originalSha256": "4973483e98ff5dbabecd26835ea7477e6c44411cd6348fafff990c3fceaf4f60",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "师父|shīfu": {
     "src": "./assets/speech/1b86d41a2c7f420ae0e4.mp3",
@@ -8842,7 +17334,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕ十1ㄈㄨ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/1b86d41a2c7f420ae0e4.mp3",
+      "originalSha256": "3efc09d5bd44092ff33ecde930b75afc458a7ead17a33789d0166afd1be94dbc",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "徒弟|túdì": {
     "src": "./assets/speech/32859b0de7b0f1b419af.mp3",
@@ -8853,7 +17355,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊㄨ2ㄉㄧ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/32859b0de7b0f1b419af.mp3",
+      "originalSha256": "775a42a7cec91873475f784c1aadac2c4858dcd8293a1f685863e9c9e40d067c",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "老师|lǎoshī": {
     "src": "./assets/speech/c2ad18921ab6acbb05af.mp3",
@@ -8864,7 +17376,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌㄠ3ㄕ十1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/c2ad18921ab6acbb05af.mp3",
+      "originalSha256": "a52a6f7dad22ebb5a994429faab9f54e7a6cf7347f977819d59f028d90f5b2ee",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "学生|xuésheng": {
     "src": "./assets/speech/3967836b218af64cbc93.mp3",
@@ -8875,7 +17397,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ月2ㄕㄥ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/3967836b218af64cbc93.mp3",
+      "originalSha256": "1f72508614427b99f8b4fe2ea9f5f6c066e7343d72272a4491d1a230e1152f8a",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "小学生|xiǎoxuéshēng": {
     "src": "./assets/speech/3179e5c6f28c5eb5291c.mp3",
@@ -8886,7 +17418,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ要3ㄒ月2ㄕㄥ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.65,
+      "originalSrc": "./assets/speech/3179e5c6f28c5eb5291c.mp3",
+      "originalSha256": "900c3ba1e9f405ab4ed3c1fc18ca004236e11b79f0e0f8ae373130ed971e0de1",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "中学生|zhōngxuéshēng": {
     "src": "./assets/speech/6cd73ede01ce08a2e279.mp3",
@@ -8897,7 +17439,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄓ中1ㄒ月2ㄕㄥ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.65,
+      "originalSrc": "./assets/speech/6cd73ede01ce08a2e279.mp3",
+      "originalSha256": "80c94d9f2326d618c88c80324dedcbfa1bf10c26627316413b1aee7024471f81",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "初中生|chūzhōngshēng": {
     "src": "./assets/speech/008845531ffb350da2ed.mp3",
@@ -8908,7 +17460,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔㄨ1ㄓ中1ㄕㄥ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.575,
+      "originalSrc": "./assets/speech/008845531ffb350da2ed.mp3",
+      "originalSha256": "3ddfbff91232b52ef2a0fb7fb8077b521fd6afc311c2e74aa7834bba62aeed09",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "高中生|gāozhōngshēng": {
     "src": "./assets/speech/efab9d722c3833c62d8d.mp3",
@@ -8919,7 +17481,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍㄠ1ㄓ中1ㄕㄥ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.575,
+      "originalSrc": "./assets/speech/efab9d722c3833c62d8d.mp3",
+      "originalSha256": "7fa867713dc16a542f520a7d41f53764f9cda725b3e7613e05c066e5fe61fa4e",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "大学生|dàxuéshēng": {
     "src": "./assets/speech/d2f60ebe38489f832edb.mp3",
@@ -8930,7 +17502,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉㄚ4ㄒ月2ㄕㄥ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.65,
+      "originalSrc": "./assets/speech/d2f60ebe38489f832edb.mp3",
+      "originalSha256": "dcb9e4d2cd4ed5ca40a99b7e9dc19ede2add6da2b9b9859d001b0dcd56c158d6",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "爸爸|bàba": {
     "src": "./assets/speech/5bcfdb4cc64da64101a3.mp3",
@@ -8941,7 +17523,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄅㄚ4ㄅㄚ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/5bcfdb4cc64da64101a3.mp3",
+      "originalSha256": "47cad28ffe44e8f391184276bf0400dc6ad975ec4326f919b56344c4f585e9da",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "妈妈|māma": {
     "src": "./assets/speech/fef1963fda2605c52e39.mp3",
@@ -8952,7 +17544,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄇㄚ1ㄇㄚ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/fef1963fda2605c52e39.mp3",
+      "originalSha256": "513caf98ef95b70a202ef574dd18bd99318a25d8b760b5d8ebd9708716e912cf",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "哥哥|gēge": {
     "src": "./assets/speech/1675ecc5b684723061a8.mp3",
@@ -8963,7 +17565,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍㄜ1ㄍㄜ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/1675ecc5b684723061a8.mp3",
+      "originalSha256": "cbfc0ce1ffb866a0ef5164bf0b89884b00293defa723ca4c2a2630e310d608bc",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "姐姐|jiějie": {
     "src": "./assets/speech/a4b0be2130e8cb9370b9.mp3",
@@ -8974,7 +17586,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐㄝ3ㄐㄝ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/a4b0be2130e8cb9370b9.mp3",
+      "originalSha256": "d9f1793696e31b424296387cc7367fd595cb4e6beb6b9c7808d50c371d69d430",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "弟弟|dìdi": {
     "src": "./assets/speech/88c45600e6615a4b3a38.mp3",
@@ -8985,7 +17607,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉㄧ4ㄉㄧ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/88c45600e6615a4b3a38.mp3",
+      "originalSha256": "62088680f1066e89cc6c72f49fda74853108e587b9172c12d02303f10fd9e386",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "妻子|qīzi": {
     "src": "./assets/speech/0969741cb6a3d276c1b7.mp3",
@@ -8996,7 +17628,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄑㄧ1ㄗㄭ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/0969741cb6a3d276c1b7.mp3",
+      "originalSha256": "0fabee430b66887668d9e2a9e0180651b3b5b0efb9d840e24bd875e223f1e0c5",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "丈夫|zhàngfu": {
     "src": "./assets/speech/000895aeaf7cdfd0157b.mp3",
@@ -9007,7 +17649,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄓㄤ4ㄈㄨ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.175,
+      "originalSrc": "./assets/speech/000895aeaf7cdfd0157b.mp3",
+      "originalSha256": "0cbe23e4023f80bdf52cb2c5d7985938026b250f956a1d1bd4761f42ada57e3b",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "家庭|jiātíng": {
     "src": "./assets/speech/eb5dcf07ea12c325ca82.mp3",
@@ -9018,7 +17670,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ压1ㄊ应2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/eb5dcf07ea12c325ca82.mp3",
+      "originalSha256": "b861ce0e65fd2bb3e626123c33924909967526114c9542d18b312e8f10b1e5b9",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "老家|lǎojiā": {
     "src": "./assets/speech/fa78938ced99cfe0dd1a.mp3",
@@ -9029,7 +17691,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌㄠ3ㄐ压1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/fa78938ced99cfe0dd1a.mp3",
+      "originalSha256": "58772a1d5315901839b96c8764f5ae10223647c6a17fbb88f06bed6b022d0782",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "医生|yīshēng": {
     "src": "./assets/speech/950277f3ff1d43b50a5a.mp3",
@@ -9040,7 +17712,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄧ1ㄕㄥ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/950277f3ff1d43b50a5a.mp3",
+      "originalSha256": "136ccc3baccbe503913abc869912f4423d92ce2dfb68998de3d44ced78fd9fb5",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "演员|yǎnyuán": {
     "src": "./assets/speech/c7b4eff0c3d05757cf0a.mp3",
@@ -9051,7 +17733,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "言3元2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/c7b4eff0c3d05757cf0a.mp3",
+      "originalSha256": "d23b8c79162e8a35acd66598873ed1531aae594034fff465d4fe22d7f2212857",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "司机|sījī": {
     "src": "./assets/speech/86b9d152120555347df9.mp3",
@@ -9062,7 +17754,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄙㄭ1ㄐㄧ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/86b9d152120555347df9.mp3",
+      "originalSha256": "198e4e86b475c8ef068e64fb46b0ab9b039f2a59aa7fa3929b953382cc5c50f1",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "服务员|fúwùyuán": {
     "src": "./assets/speech/a73ea892ef272632e692.mp3",
@@ -9073,7 +17775,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄈㄨ2ㄨ4元2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.275,
+      "originalSrc": "./assets/speech/a73ea892ef272632e692.mp3",
+      "originalSha256": "645913fc38148d1a2c1c40e7358c2a1b9662097f936c05cdfeac143a53820677",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "旅游业|lǚyóuyè": {
     "src": "./assets/speech/37d1f993b29ca06cba99.mp3",
@@ -9084,7 +17796,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌㄩ3又2ㄝ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.35,
+      "originalSrc": "./assets/speech/37d1f993b29ca06cba99.mp3",
+      "originalSha256": "a2d1d23daf2c140af1fc83c0149b3ef26001fd1b8e4ff10e64967bc7b15db34f",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "广告|guǎnggào": {
     "src": "./assets/speech/1eb29f87a597fc3ada49.mp3",
@@ -9095,7 +17817,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍ王3ㄍㄠ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/1eb29f87a597fc3ada49.mp3",
+      "originalSha256": "18ba86c7b044b8bd42276138ce09286b64677835286e19780ca4c1732dfd223e",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "密码|mìmǎ": {
     "src": "./assets/speech/610eb09d35c7ebd03279.mp3",
@@ -9106,7 +17838,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄇㄧ4ㄇㄚ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/610eb09d35c7ebd03279.mp3",
+      "originalSha256": "01ddaef8ef9dc447764cc6b7d7a4b3938b9d95684ceb8ca78020eaaae0fa1d85",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "通信|tōngxìn": {
     "src": "./assets/speech/fef803961719b4cc2d71.mp3",
@@ -9117,7 +17859,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊ中1ㄒ阴4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.175,
+      "originalSrc": "./assets/speech/fef803961719b4cc2d71.mp3",
+      "originalSha256": "5c5357e03ea1f1b42baf8b37360976fda411eb99833c5573e39d9d1792a1122e",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "手机|shǒujī": {
     "src": "./assets/speech/f16fef422ee5abc9e303.mp3",
@@ -9128,7 +17880,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕㄡ3ㄐㄧ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/f16fef422ee5abc9e303.mp3",
+      "originalSha256": "ca23fcb499326ca8c4369bfe075a7123291146d63c70b2a3caf9574f9fc2d495",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "职业|zhíyè": {
     "src": "./assets/speech/9a54dcc3139514d59117.mp3",
@@ -9139,7 +17901,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄓ十2ㄝ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/9a54dcc3139514d59117.mp3",
+      "originalSha256": "6533e9e89b092f544c5a2125076ad5d9c712e254d6f78c0c9595e826b2c9b265",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "工人|gōngrén": {
     "src": "./assets/speech/e33070b45b535b6d9980.mp3",
@@ -9150,7 +17922,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍ中1ㄖㄣ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/e33070b45b535b6d9980.mp3",
+      "originalSha256": "db1ef366817ad5d3e02dc4b2470760c1e07e7e2922ee7f402cfa093f5611a9b5",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "农民|nóngmín": {
     "src": "./assets/speech/333de84baacfe1ff2e17.mp3",
@@ -9161,7 +17943,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄋ中2ㄇ阴2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/333de84baacfe1ff2e17.mp3",
+      "originalSha256": "c908f2204521863cea92a38e8ef10bf04712cb74e1a9307c701c885c5a8a73c2",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "护士|hùshi": {
     "src": "./assets/speech/ae0daa31f9f7d75a1516.mp3",
@@ -9172,7 +17964,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏㄨ4ㄕ十5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/ae0daa31f9f7d75a1516.mp3",
+      "originalSha256": "ebd13e86e1e353fe8fb45741401baefc10253ebd2fd09fe7013ceffe0bea09d9",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "工程师|gōngchéngshī": {
     "src": "./assets/speech/1624585a8db9919beb93.mp3",
@@ -9183,7 +17985,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍ中1ㄔㄥ2ㄕ十1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.65,
+      "originalSrc": "./assets/speech/1624585a8db9919beb93.mp3",
+      "originalSha256": "792fd9550938b138000677843ae9192a83f4fc08bd85a006dbdaf0feffa13449",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "作家|zuòjiā": {
     "src": "./assets/speech/0e3db4796e1632b10d02.mp3",
@@ -9194,7 +18006,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄗ我4ㄐ压1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/0e3db4796e1632b10d02.mp3",
+      "originalSha256": "036c350dad6ce82d2a602e5fec8ad2a53680e3743cf1fefa680c83d9acc00ec9",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "翻译|fānyì": {
     "src": "./assets/speech/155792346de31e335848.mp3",
@@ -9205,7 +18027,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄈㄢ1ㄧ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/155792346de31e335848.mp3",
+      "originalSha256": "4b7347efc292eb8983c54ab74ebddea6dc6d49656c4eca8f37b4fb7d9760031a",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "画家|huàjiā": {
     "src": "./assets/speech/9b01c19b85aba6fd3075.mp3",
@@ -9216,7 +18048,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏ穵4ㄐ压1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/9b01c19b85aba6fd3075.mp3",
+      "originalSha256": "6e4390fea7127a1bd04bfb7fff7a04eec95c8d16f342eb33b3f38d8095c7917f",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "歌手|gēshǒu": {
     "src": "./assets/speech/aa0f9f3e5cd71a3ad3d3.mp3",
@@ -9227,7 +18069,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍㄜ1ㄕㄡ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/aa0f9f3e5cd71a3ad3d3.mp3",
+      "originalSha256": "03fc680111fded19a21d04225a1b96b258544bad9b73bb4d5523a5e61384ee89",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "厨师|chúshī": {
     "src": "./assets/speech/3840d8e950f5e2673be0.mp3",
@@ -9238,7 +18090,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔㄨ2ㄕ十1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.175,
+      "originalSrc": "./assets/speech/3840d8e950f5e2673be0.mp3",
+      "originalSha256": "941fd28086878909d839a1637c45bd0a9d51e01fc2ac961d476c255b52c7a191",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "律师|lǜshī": {
     "src": "./assets/speech/ea1e2256daddb12e19be.mp3",
@@ -9249,7 +18111,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌㄩ4ㄕ十1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/ea1e2256daddb12e19be.mp3",
+      "originalSha256": "0aff02673678e45ffa7652ace57d5c5c794434cfe6de9b2c5f12ed1dbfa87cc8",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "教师|jiàoshī": {
     "src": "./assets/speech/a8f6c39d8896375adda6.mp3",
@@ -9260,7 +18132,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ要4ㄕ十1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.175,
+      "originalSrc": "./assets/speech/a8f6c39d8896375adda6.mp3",
+      "originalSha256": "a93616878cc129dbbd010de1c392de326ff0d471f01e5ab998d6acab563386e2",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "公务员|gōngwùyuán": {
     "src": "./assets/speech/6fbaaefb8788c06a67e2.mp3",
@@ -9271,7 +18153,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍ中1ㄨ4元2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.45,
+      "originalSrc": "./assets/speech/6fbaaefb8788c06a67e2.mp3",
+      "originalSha256": "0e3610629607dcf539d0bdaaf54036b6169a9cdd9138fbe5b37ef2e138f0e08c",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "售票员|shòupiàoyuán": {
     "src": "./assets/speech/a8c9dfdbd1590cd52bd0.mp3",
@@ -9282,7 +18174,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕㄡ4ㄆ要4元2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.75,
+      "originalSrc": "./assets/speech/a8c9dfdbd1590cd52bd0.mp3",
+      "originalSha256": "d64b75212f3887699be4e6a8de1267f9ff673ffe2dc1fc870fee1caf339b7982",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "公司职员|gōngsīzhíyuán": {
     "src": "./assets/speech/012541347154d8e26677.mp3",
@@ -9293,7 +18195,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍ中1ㄙㄭ1ㄓ十2元2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.975,
+      "originalSrc": "./assets/speech/012541347154d8e26677.mp3",
+      "originalSha256": "7abca6f1434e4624ee52242a89e485833be759b1af24068130f36bffbbdec0ba",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "工业|gōngyè": {
     "src": "./assets/speech/27bb462f3ef6d49ff4bf.mp3",
@@ -9304,7 +18216,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍ中1ㄝ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/27bb462f3ef6d49ff4bf.mp3",
+      "originalSha256": "5ca4b83eda4b8acf7f3a2e1dbf1893eb69de4236450b17bc7c435e054f0c980f",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "农业|nóngyè": {
     "src": "./assets/speech/2c637ca3addcf5be0749.mp3",
@@ -9315,7 +18237,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄋ中2ㄝ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/2c637ca3addcf5be0749.mp3",
+      "originalSha256": "28794d8a415cbe370fe57f72c563342c42bc51796eba7fd97b0ecba99a819a77",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "工商业|gōngshāngyè": {
     "src": "./assets/speech/ea6ff3c0b2080c27c03f.mp3",
@@ -9326,7 +18258,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍ中1ㄕㄤ1ㄝ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.625,
+      "originalSrc": "./assets/speech/ea6ff3c0b2080c27c03f.mp3",
+      "originalSha256": "04d6acb033ea8ee9c6ee7feba4e99432c0c23dd89eb95d59c06ce21e3a9d6304",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "服务行业|fúwùhángyè": {
     "src": "./assets/speech/5c9bd543640d99462110.mp3",
@@ -9337,7 +18279,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄈㄨ2ㄨ4ㄏㄤ2ㄝ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.925,
+      "originalSrc": "./assets/speech/5c9bd543640d99462110.mp3",
+      "originalSha256": "c2685d163c83eb458db26e55ab88f615e3b7aaa3237b57fae6fb70aa83121911",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "饮食业|yǐnshíyè": {
     "src": "./assets/speech/b39b845faad354d0a2b1.mp3",
@@ -9348,7 +18300,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "阴3ㄕ十2ㄝ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.575,
+      "originalSrc": "./assets/speech/b39b845faad354d0a2b1.mp3",
+      "originalSha256": "ee7aef83dc756dc42bcc95761c70290e785fd545d247daf8fbe9b2b6047df7f9",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "金融业|jīnróngyè": {
     "src": "./assets/speech/d4e727882bf7299ab8e7.mp3",
@@ -9359,7 +18321,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ阴1ㄖ中2ㄝ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.4,
+      "originalSrc": "./assets/speech/d4e727882bf7299ab8e7.mp3",
+      "originalSha256": "cafe8a83a9cf2a6bfc178fe1a36649a18b7eb9fcebb4c7d918185e31355e26d9",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "教育|jiàoyù": {
     "src": "./assets/speech/79a2e5dc2375943abfb2.mp3",
@@ -9370,7 +18342,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ要4ㄩ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/79a2e5dc2375943abfb2.mp3",
+      "originalSha256": "f09804916408ff3344601e4c23c341980eaccaf7301aa62a9b2140e4266a7390",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "文化|wénhuà": {
     "src": "./assets/speech/be35591843ee8cd92c3d.mp3",
@@ -9381,7 +18363,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "文2ㄏ穵4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/be35591843ee8cd92c3d.mp3",
+      "originalSha256": "11e5dac96d7999fb205a1db5d8bd9bffaaae92082c909e23164e9af8bce5d05e",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "财政|cáizhèng": {
     "src": "./assets/speech/c9ff6d05c6bb04d8ba2e.mp3",
@@ -9392,7 +18384,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄘㄞ2ㄓㄥ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.2,
+      "originalSrc": "./assets/speech/c9ff6d05c6bb04d8ba2e.mp3",
+      "originalSha256": "c09dd9c941fd61d35ee50e98d8f8665b2ab7fcee49145351c42430bf36ef3754",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "人民币|rénmínbì": {
     "src": "./assets/speech/150da76f9f46b7392f4e.mp3",
@@ -9403,7 +18405,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄖㄣ2ㄇ阴2ㄅㄧ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.55,
+      "originalSrc": "./assets/speech/150da76f9f46b7392f4e.mp3",
+      "originalSha256": "dfee9d6b685ec239ae1e15b696cccd1d26b0b69edffd27b1f4c9a5333d22f8b6",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "港币|gǎngbì": {
     "src": "./assets/speech/1ebb8e43d5a6f424e637.mp3",
@@ -9414,7 +18426,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍㄤ3ㄅㄧ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/1ebb8e43d5a6f424e637.mp3",
+      "originalSha256": "5a4c3a1bd70974ccac0ebcd34ce8f1caa3b9f4fe56c3e13abca80e96a100d4ae",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "台币|táibì": {
     "src": "./assets/speech/5db798cd21f3ce1d141c.mp3",
@@ -9425,7 +18447,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊㄞ2ㄅㄧ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/5db798cd21f3ce1d141c.mp3",
+      "originalSha256": "a75866b2d13e39db81276f45c26821502a9691cd523a95f24c86116fce54797a",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "美金|měijīn": {
     "src": "./assets/speech/563d36c362fb81edeafd.mp3",
@@ -9436,7 +18468,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄇㄟ3ㄐ阴1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/563d36c362fb81edeafd.mp3",
+      "originalSha256": "4ba78f42f943103e486e06be4f417e3bf4e265a418525f0b9da42d5581bb852a",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "存折|cúnzhé": {
     "src": "./assets/speech/69a4b465b1afcaebeee4.mp3",
@@ -9447,7 +18489,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄘ文2ㄓㄜ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/69a4b465b1afcaebeee4.mp3",
+      "originalSha256": "0bfd0caff3150232de0540d807895d248f6e0f16ec88d2d3cb7dbcf6ef7fabf5",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "账号|zhànghào": {
     "src": "./assets/speech/22ff0a535bf6aa62d32b.mp3",
@@ -9458,7 +18510,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄓㄤ4ㄏㄠ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/22ff0a535bf6aa62d32b.mp3",
+      "originalSha256": "cd7078e341881b140f65ae68be749295fed40e2b947eeca3a78badd5b331a0a6",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "用户|yònghù": {
     "src": "./assets/speech/ecdcf0db87798e17f42a.mp3",
@@ -9469,7 +18531,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "用4ㄏㄨ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/ecdcf0db87798e17f42a.mp3",
+      "originalSha256": "7baad401637b77d9cb4ee537f6da3a807362dc0a08ff9df863f3307a01912299",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "利息|lìxī": {
     "src": "./assets/speech/e6b85ea477de74175ca5.mp3",
@@ -9480,7 +18552,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌㄧ4ㄒㄧ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/e6b85ea477de74175ca5.mp3",
+      "originalSha256": "9a10305b6cc6984ec65f4f4d35d9153d5f1b97c229659f7165ceae5a5966d360",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "外汇|wàihuì": {
     "src": "./assets/speech/e5dbbf3953273702261c.mp3",
@@ -9491,7 +18573,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "外4ㄏ为4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/e5dbbf3953273702261c.mp3",
+      "originalSha256": "fda42a3f3121e831e3b19f7c26174b409e4f98ab4af6ffe17ca59cf502f32eb2",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "自动提款机|zìdòngtíkuǎnjī": {
     "src": "./assets/speech/03225a9fc9bec28d7436.mp3",
@@ -9502,7 +18594,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄗㄭ4ㄉ中4ㄊㄧ2ㄎ万3ㄐㄧ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 2.25,
+      "originalSrc": "./assets/speech/03225a9fc9bec28d7436.mp3",
+      "originalSha256": "6cb680ee43796c58b9371e642efb8dbbf2e4a2d263c8ee04f119a6c79049669c",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "电话|diànhuà": {
     "src": "./assets/speech/a9ab925cc9c047a20109.mp3",
@@ -9513,7 +18615,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉ言4ㄏ穵4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/a9ab925cc9c047a20109.mp3",
+      "originalSha256": "ad7d6fd2db58d68e1ca35620f0d64c7c61a2d58b1db17143046fa5dbcae02eb8",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "电报|diànbào": {
     "src": "./assets/speech/00f74936a80a9c5d2b87.mp3",
@@ -9524,7 +18636,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉ言4ㄅㄠ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/00f74936a80a9c5d2b87.mp3",
+      "originalSha256": "5102db0eb436e2db8dc043ce16b3011e17da1c90e574468339b8ca5f760fb642",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "电脑|diànnǎo": {
     "src": "./assets/speech/da5913d60fb898a37802.mp3",
@@ -9535,7 +18657,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉ言4ㄋㄠ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/da5913d60fb898a37802.mp3",
+      "originalSha256": "6a4dbb15a09b055687096ebb7c10f9de67ed8319c802970a2c5324e529c5ae89",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "笔记本电脑|bǐjìběndiànnǎo": {
     "src": "./assets/speech/0108fb8a3667c6d2e865.mp3",
@@ -9546,7 +18678,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄅㄧ3ㄐㄧ4ㄅㄣ3ㄉ言4ㄋㄠ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 2.15,
+      "originalSrc": "./assets/speech/0108fb8a3667c6d2e865.mp3",
+      "originalSha256": "6d31e507b865592ac60d75cfc23c6fc841ee043b90d9242f011a1cf4bc7b3c01",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "台式机|táishìjī": {
     "src": "./assets/speech/bef55db41afd9d0efb56.mp3",
@@ -9557,7 +18699,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊㄞ2ㄕ十4ㄐㄧ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.6,
+      "originalSrc": "./assets/speech/bef55db41afd9d0efb56.mp3",
+      "originalSha256": "980577edf881e9f496b645781475fc6ff09f8aff0a08b6d15dbbe9531d7720ba",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "平板电脑|píngbǎndiànnǎo": {
     "src": "./assets/speech/5f8fd65593b52d316953.mp3",
@@ -9568,7 +18720,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄆ应2ㄅㄢ3ㄉ言4ㄋㄠ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 2.0,
+      "originalSrc": "./assets/speech/5f8fd65593b52d316953.mp3",
+      "originalSha256": "cb176cf928c35b2eb81d63d4301f31dca1eb82f07b20da8ba131af5a89a2b459",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "网络|wǎngluò": {
     "src": "./assets/speech/9a5a72bf085b5195c644.mp3",
@@ -9579,7 +18741,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "王3ㄌ我4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/9a5a72bf085b5195c644.mp3",
+      "originalSha256": "e15bf28e8283be7f91e01886815c9822eb663a4864eed847b653e81eb51637a4",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "因特网|yīntèwǎng": {
     "src": "./assets/speech/e848377e46b590cd5b61.mp3",
@@ -9590,7 +18762,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "阴1ㄊㄜ4王3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.65,
+      "originalSrc": "./assets/speech/e848377e46b590cd5b61.mp3",
+      "originalSha256": "ed6e0d821de21065b9152a1de5f286464305ed3fdfdd669103c800233bf39caf",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "无线网|wúxiànwǎng": {
     "src": "./assets/speech/29ae8ac2a9fb67be9c5d.mp3",
@@ -9601,7 +18783,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄨ2ㄒ言4王3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.55,
+      "originalSrc": "./assets/speech/29ae8ac2a9fb67be9c5d.mp3",
+      "originalSha256": "b642f666794d5750c5e74e2adae9878418f229ebe9d27cceee75f6d267f09f74",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "智能手机|zhìnéngshǒujī": {
     "src": "./assets/speech/0045fffdf1ae575fc3cc.mp3",
@@ -9612,7 +18804,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄓ十4ㄋㄥ2ㄕㄡ3ㄐㄧ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.95,
+      "originalSrc": "./assets/speech/0045fffdf1ae575fc3cc.mp3",
+      "originalSha256": "920f346d4e514aa634e668facbc322c4b4f0eb21be3226131aa6904898c85217",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "邮件|yóujiàn": {
     "src": "./assets/speech/3d5658f6a606d26896b4.mp3",
@@ -9623,7 +18825,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "又2ㄐ言4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/3d5658f6a606d26896b4.mp3",
+      "originalSha256": "fcc2b49ec09bada379e5507cf1a43f24da459249ce86d07403ed326433f7521e",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "邮箱|yóuxiāng": {
     "src": "./assets/speech/94a19de1f4246c5fb834.mp3",
@@ -9634,7 +18846,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "又2ㄒ阳1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/94a19de1f4246c5fb834.mp3",
+      "originalSha256": "08351347097ab87edc4e69e7b5e266e07830830782b2b2fa33d6d43779808fd2",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "交通|jiāotōng": {
     "src": "./assets/speech/3f5c352a161029cb78b2.mp3",
@@ -9645,7 +18867,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ要1ㄊ中1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/3f5c352a161029cb78b2.mp3",
+      "originalSha256": "ed06d305b5a2193259c5ff8ea9ad3910dd03ca6fc67466718f2ca18a91cd6e37",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "小路|xiǎolù": {
     "src": "./assets/speech/e7ffc7cb1b7eace3d76d.mp3",
@@ -9656,7 +18888,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ要3ㄌㄨ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/e7ffc7cb1b7eace3d76d.mp3",
+      "originalSha256": "3ddc10e4e59bba0b81968dca30074c10b4afaa79a0cf7cf1ac5f0716946ae399",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "马路|mǎlù": {
     "src": "./assets/speech/c0db86e3244a72907a91.mp3",
@@ -9667,7 +18909,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄇㄚ3ㄌㄨ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/c0db86e3244a72907a91.mp3",
+      "originalSha256": "2672219d6dfb34c42c39f5c837e07905d17d625db35de9c99a37e86428f77ba9",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "步行街|bùxíngjiē": {
     "src": "./assets/speech/a366f3a284f37f8ee0b3.mp3",
@@ -9678,7 +18930,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄅㄨ4ㄒ应2ㄐㄝ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.575,
+      "originalSrc": "./assets/speech/a366f3a284f37f8ee0b3.mp3",
+      "originalSha256": "d136b6cca372aa944f3f189e7ec0a0c23d9b85f9680a6cdb298bb61f68164c78",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "地铁站|dìtiězhàn": {
     "src": "./assets/speech/763af9679a8b391984ce.mp3",
@@ -9689,7 +18951,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉㄧ4ㄊㄝ3ㄓㄢ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.575,
+      "originalSrc": "./assets/speech/763af9679a8b391984ce.mp3",
+      "originalSha256": "485ebbc7c1f5e49f8c674b22319784ff3386bae9d688304d81ac4ab142a45249",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "机场|jīchǎng": {
     "src": "./assets/speech/187adb7134e8de70243d.mp3",
@@ -9700,7 +18972,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐㄧ1ㄔㄤ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/187adb7134e8de70243d.mp3",
+      "originalSha256": "ce92974939d004984a178bc0b28cf3416e5ac669ff8cb5ada137050d2cb35a3e",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "飞机|fēijī": {
     "src": "./assets/speech/3a474a363a10cfc358b8.mp3",
@@ -9711,7 +18993,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄈㄟ1ㄐㄧ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/3a474a363a10cfc358b8.mp3",
+      "originalSha256": "f54bb4d1635cbd17dc27d31a3d93b8cc1a428186092eb6f9811dd9b8cb6b2458",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "公交车|gōngjiāochē": {
     "src": "./assets/speech/b502ac184ff0de614939.mp3",
@@ -9722,7 +19014,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍ中1ㄐ要1ㄔㄜ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.575,
+      "originalSrc": "./assets/speech/b502ac184ff0de614939.mp3",
+      "originalSha256": "66e03171f9daf73cea152f1fd41b95419b40f4461ad9fe4ef1941e64afa49a62",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "往返|wǎngfǎn": {
     "src": "./assets/speech/238b1e061af9d6e994fa.mp3",
@@ -9733,18 +19035,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "王2ㄈㄢ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/238b1e061af9d6e994fa.mp3",
+      "originalSha256": "5e302c93b021d390f92b316f2f3c4ad56dfb18ba5546503bedca86560c486128",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "票|piào": {
-    "src": "./assets/speech/82d25415f4b8ee2499dd.mp3",
-    "duration": 0.9,
+    "src": "./assets/speech/tail-72f8e828b8ee5d604e13163a.wav",
+    "duration": 0.7375,
     "hanzi": "票",
     "pinyin": "piào",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄆ要4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.9,
+      "originalSrc": "./assets/speech/82d25415f4b8ee2499dd.mp3",
+      "originalSha256": "10b19490b3d9f286b18f5f1e7245015613e1844fc64e10be34a6d842fac38adb",
+      "fadeStart": 0.6825,
+      "trimEnd": 0.6975,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 16380,
+      "preservedPrefixSha256": "129ab2ffc9a2c006ba974f54fa23aba2b02a68b5d29f43468949a09b45597629",
+      "prefixMaxAbsoluteError": 1.1894371709786355e-07
+    }
   },
   "餐厅|cāntīng": {
     "src": "./assets/speech/8a9358fce050be458855.mp3",
@@ -9755,7 +19080,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄘㄢ1ㄊ应1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.25,
+      "originalSrc": "./assets/speech/8a9358fce050be458855.mp3",
+      "originalSha256": "f323f142a6beb7c002e5e4c36b0216477a950a7931c8a4017437be1899e8a979",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "旅行|lǚxíng": {
     "src": "./assets/speech/dc3d4eedf016e8e9c662.mp3",
@@ -9766,7 +19101,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌㄩ3ㄒ应2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/dc3d4eedf016e8e9c662.mp3",
+      "originalSha256": "b22ac9d9b9661e6d13b99eed3f185eb6ee5c77bdf6aea677440598b60eddbbd5",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "街道|jiēdào": {
     "src": "./assets/speech/f6af63675c58878ae951.mp3",
@@ -9777,7 +19122,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐㄝ1ㄉㄠ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/f6af63675c58878ae951.mp3",
+      "originalSha256": "150b894dab154f357adde10580ea32418876e6da78e5c311ada81bf1d7916e08",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "道路|dàolù": {
     "src": "./assets/speech/11c22ec3fe659d296e9c.mp3",
@@ -9788,7 +19143,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉㄠ4ㄌㄨ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/11c22ec3fe659d296e9c.mp3",
+      "originalSha256": "dde99018a1bbbbc05f4f500ab6656fe4900873ba2cd5c87ce65c120695e93d36",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "天桥|tiānqiáo": {
     "src": "./assets/speech/3b3f0c7f9750f0b81a2b.mp3",
@@ -9799,7 +19164,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊ言1ㄑ要2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/3b3f0c7f9750f0b81a2b.mp3",
+      "originalSha256": "37bad43a73770c6e3f9bca2c30089a46a5ea857ed706776c59a733376cb004d9",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "停车场|tíngchēchǎng": {
     "src": "./assets/speech/7296a17358ae60ff277e.mp3",
@@ -9810,7 +19185,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊ应2ㄔㄜ1ㄔㄤ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.725,
+      "originalSrc": "./assets/speech/7296a17358ae60ff277e.mp3",
+      "originalSha256": "f817b3589d13dce71e64ae10867a019b59fad55921021235750ba02f3e054936",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "红绿灯|hónglǜdēng": {
     "src": "./assets/speech/e8cb858a71ba36ea517b.mp3",
@@ -9821,7 +19206,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏ中2ㄌㄩ4ㄉㄥ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.55,
+      "originalSrc": "./assets/speech/e8cb858a71ba36ea517b.mp3",
+      "originalSha256": "10579bf606383ff9a2dcee170874f4cb7d7ef1b72b01594f626d68d8e938cc08",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "十字路口|shízìlùkǒu": {
     "src": "./assets/speech/7f0eb83a17ca07c4b9bf.mp3",
@@ -9832,7 +19227,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕ十2ㄗㄭ4ㄌㄨ4ㄎㄡ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.95,
+      "originalSrc": "./assets/speech/7f0eb83a17ca07c4b9bf.mp3",
+      "originalSha256": "f018e65bd98458ac9f56f726732e35c72d6dc35c8c77a5feb5bbc5c03086b29b",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "人行横道|rénxínghéngdào": {
     "src": "./assets/speech/6951c077ee0dd7ae8fca.mp3",
@@ -9843,7 +19248,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄖㄣ2ㄒ应2ㄏㄥ2ㄉㄠ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.95,
+      "originalSrc": "./assets/speech/6951c077ee0dd7ae8fca.mp3",
+      "originalSha256": "b2f1117806b60aafe2cb9042c4a30d028f031c89969cf16fa554f822eced2ce0",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "车|chē": {
     "src": "./assets/speech/708f0c6d477b8119bad7.mp3",
@@ -9854,7 +19269,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔㄜ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.9,
+      "originalSrc": "./assets/speech/708f0c6d477b8119bad7.mp3",
+      "originalSha256": "9f19c31d797678aceabdd0b5463f9259488ee014edfcb69926e0a4ad395a62b7",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "车站|chēzhàn": {
     "src": "./assets/speech/60b6acd528bc4e25455a.mp3",
@@ -9865,7 +19290,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔㄜ1ㄓㄢ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/60b6acd528bc4e25455a.mp3",
+      "originalSha256": "5ddd1f16a75db3f4fa7b44fbb2db8cc16498e9b11b2343bedeaf9df2f7423963",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "站台|zhàntái": {
     "src": "./assets/speech/454996126add32fa319d.mp3",
@@ -9876,7 +19311,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄓㄢ4ㄊㄞ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/454996126add32fa319d.mp3",
+      "originalSha256": "9a79f0fa7a422649643414b9302cb1f5171bd4052682444ba3e705d69a460281",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "检票口|jiǎnpiàokǒu": {
     "src": "./assets/speech/c71453be1e36d68063c4.mp3",
@@ -9887,7 +19332,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ言3ㄆ要4ㄎㄡ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.675,
+      "originalSrc": "./assets/speech/c71453be1e36d68063c4.mp3",
+      "originalSha256": "bbb7b599ea727cb5af76593dc756cc5b5d95e84f0cca18cb88faf0bfa2d7ee75",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "电梯|diàntī": {
     "src": "./assets/speech/cc61571d57a0495fe0e0.mp3",
@@ -9898,7 +19353,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉ言4ㄊㄧ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/cc61571d57a0495fe0e0.mp3",
+      "originalSha256": "b0549c33cc42e51cd85de7532d063b29b3acc0ac4e8370df7208630e78a105db",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "地铁|dìtiě": {
     "src": "./assets/speech/4c87e90b56732e821468.mp3",
@@ -9909,7 +19374,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉㄧ4ㄊㄝ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/4c87e90b56732e821468.mp3",
+      "originalSha256": "9e4976f2bc7c4f3207fade3485c6848cb479f79bb37c680d755b4b68bf16801a",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "海关|hǎiguān": {
     "src": "./assets/speech/47c341827994ee9b9ecb.mp3",
@@ -9920,7 +19395,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏㄞ3ㄍ万1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/47c341827994ee9b9ecb.mp3",
+      "originalSha256": "b3e3ab83a0b6f8ffdaeb66ef0348c06ee6c8ae869ee9028e2585c385ef1617c5",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "国际航班|guójìhángbān": {
     "src": "./assets/speech/efb214cd5510de471ce8.mp3",
@@ -9931,7 +19416,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍ我2ㄐㄧ4ㄏㄤ2ㄅㄢ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.925,
+      "originalSrc": "./assets/speech/efb214cd5510de471ce8.mp3",
+      "originalSha256": "1a91cb728412fd580caebbe62e6bc53db49d73c4c7191775248ff1fb55979d94",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "国内航班|guónèihángbān": {
     "src": "./assets/speech/f9fff029bfc08e4f8659.mp3",
@@ -9942,7 +19437,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍ我2ㄋㄟ4ㄏㄤ2ㄅㄢ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.925,
+      "originalSrc": "./assets/speech/f9fff029bfc08e4f8659.mp3",
+      "originalSha256": "db30abbd987123bd076143481260a96035758f54c551dd2aef8378da75ee81bc",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "火车|huǒchē": {
     "src": "./assets/speech/f5823b065bf5ab7266c8.mp3",
@@ -9953,7 +19458,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏ我3ㄔㄜ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/f5823b065bf5ab7266c8.mp3",
+      "originalSha256": "bbcb7effdb795d2d2dbd4d68bf75c40a8cf12c52b4ff79a78ff604f59baa8002",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "出租车|chūzūchē": {
     "src": "./assets/speech/a8e5f284f7c993381a90.mp3",
@@ -9964,7 +19479,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔㄨ1ㄗㄨ1ㄔㄜ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.525,
+      "originalSrc": "./assets/speech/a8e5f284f7c993381a90.mp3",
+      "originalSha256": "89eb7868404cb792cdbc79bbff2c51c8eae7135db57f6ae828d36c3d44e16c43",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "船|chuán": {
     "src": "./assets/speech/feff63bb55b63dd68b13.mp3",
@@ -9975,7 +19500,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔ万2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.9,
+      "originalSrc": "./assets/speech/feff63bb55b63dd68b13.mp3",
+      "originalSha256": "5e813150cf146b89a07284102772281f31b11b073bd01a6a5c95d2ec72df8c9f",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "自行车|zìxíngchē": {
     "src": "./assets/speech/403db9de9fe419027833.mp3",
@@ -9986,7 +19521,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄗㄭ4ㄒ应2ㄔㄜ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.625,
+      "originalSrc": "./assets/speech/403db9de9fe419027833.mp3",
+      "originalSha256": "e17e6bdb70d029e765c92a3d9124cefe055bf98d30dbb8bd1c44374027ce4d89",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "票价|piàojià": {
     "src": "./assets/speech/bfdf1cc3a98088145a81.mp3",
@@ -9997,7 +19542,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄆ要4ㄐ压4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/bfdf1cc3a98088145a81.mp3",
+      "originalSha256": "f4d1d6fc80286537f4099b3c39e3b240c1e75b0b93b9f2d95a3447ae2138813e",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "乘客|chéngkè": {
     "src": "./assets/speech/69e570cd7338e40dd191.mp3",
@@ -10008,7 +19563,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔㄥ2ㄎㄜ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/69e570cd7338e40dd191.mp3",
+      "originalSha256": "969d99266a503ab0546a9d6d7c701ae6f44da07edfb1d2f8bc9e8b329ba3629d",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "行李|xíngli": {
     "src": "./assets/speech/b699bf56df49ed9d24b8.mp3",
@@ -10019,7 +19584,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ应2ㄌㄧ5.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/b699bf56df49ed9d24b8.mp3",
+      "originalSha256": "a0513455ebf542596ba3fb1e833056e58785f7128f85ba838c2cd8862cba67a5",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "时刻表|shíkèbiǎo": {
     "src": "./assets/speech/2e5967722e1135db213c.mp3",
@@ -10030,7 +19605,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕ十2ㄎㄜ4ㄅ要3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.6,
+      "originalSrc": "./assets/speech/2e5967722e1135db213c.mp3",
+      "originalSha256": "e89c250d6dc35e104dd5bf7a9816a226c530d67aeb8e2440ba11457cccd2ba8c",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "单程|dānchéng": {
     "src": "./assets/speech/ef7467e7d9719b36d168.mp3",
@@ -10041,7 +19626,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉㄢ1ㄔㄥ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/ef7467e7d9719b36d168.mp3",
+      "originalSha256": "204986125754063eb93309412ee0923837c47b7f5bb5ee56c45547614e99c4ad",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "驾驶执照|jiàshǐzhízhào": {
     "src": "./assets/speech/b932d64ec3ad4d4d66d5.mp3",
@@ -10052,7 +19647,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ压4ㄕ十3ㄓ十2ㄓㄠ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.975,
+      "originalSrc": "./assets/speech/b932d64ec3ad4d4d66d5.mp3",
+      "originalSha256": "23fd50efe3a4dc2f2db4b667c1f0f8a38ef027d8dcc43ddf5e146a9d5bdd05f6",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "图书馆|túshūguǎn": {
     "src": "./assets/speech/b697e87cccd65eb84129.mp3",
@@ -10063,7 +19668,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊㄨ2ㄕㄨ1ㄍ万3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.625,
+      "originalSrc": "./assets/speech/b697e87cccd65eb84129.mp3",
+      "originalSha256": "61814e74f49cb6d97a6d2a3a09f909df9d5a7f63de27f6b2594013e77ef5aeb8",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "电影院|diànyǐngyuàn": {
     "src": "./assets/speech/85da1a5ecd0cb9d3cafe.mp3",
@@ -10074,7 +19689,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉ言4应3元4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.5,
+      "originalSrc": "./assets/speech/85da1a5ecd0cb9d3cafe.mp3",
+      "originalSha256": "02eacb6e38b1c23b1649f3cbd9ae5552d6d16bb9e755f6fdfdbca0e0c979dae4",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "博物馆|bówùguǎn": {
     "src": "./assets/speech/54662c76ecf2a7363a44.mp3",
@@ -10085,7 +19710,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄅㄛ2ㄨ4ㄍ万3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.475,
+      "originalSrc": "./assets/speech/54662c76ecf2a7363a44.mp3",
+      "originalSha256": "6e2eae884d421ff455a48df740c03ed1ddfd99f7e5153362f77b5c3c4b50a7c2",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "美术馆|měishùguǎn": {
     "src": "./assets/speech/1e3905e168001f447853.mp3",
@@ -10096,7 +19731,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄇㄟ3ㄕㄨ4ㄍ万3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.575,
+      "originalSrc": "./assets/speech/1e3905e168001f447853.mp3",
+      "originalSha256": "a1f57ab15967447be79252b3d4d5ed13abc62d1b1f9cc11982bf8094278b3eca",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "美容院|měiróngyuàn": {
     "src": "./assets/speech/25260faf8480d74aa14b.mp3",
@@ -10107,7 +19752,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄇㄟ3ㄖ中2元4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.45,
+      "originalSrc": "./assets/speech/25260faf8480d74aa14b.mp3",
+      "originalSha256": "ab76f5b016938beacfdb7d8ce891a74f70ab5695bc63a5394a3c0338c8fa883c",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "酒店|jiǔdiàn": {
     "src": "./assets/speech/11393f7d576ecd50a3a6.mp3",
@@ -10118,7 +19773,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ又3ㄉ言4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/11393f7d576ecd50a3a6.mp3",
+      "originalSha256": "1280aaf68dd61c0f9d872a88877edd42d3f9b78405040c22f8a09eca172c44ac",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "饭店|fàndiàn": {
     "src": "./assets/speech/c6671e5609ca4d4351bb.mp3",
@@ -10129,7 +19794,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄈㄢ4ㄉ言4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.2,
+      "originalSrc": "./assets/speech/c6671e5609ca4d4351bb.mp3",
+      "originalSha256": "0cc83dd7ecb86283ce80b323419f5960fdb6c1fe11ec58241f772a27d79a261d",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "广场|guǎngchǎng": {
     "src": "./assets/speech/91c5aa5fda00f3402c19.mp3",
@@ -10140,7 +19815,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍ王2ㄔㄤ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.2,
+      "originalSrc": "./assets/speech/91c5aa5fda00f3402c19.mp3",
+      "originalSha256": "96dde6f442702f7197429c44d0387888b13ac0597963c318d4fb2c49224c630a",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "公园|gōngyuán": {
     "src": "./assets/speech/33f15dffb1bb693408c7.mp3",
@@ -10151,7 +19836,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍ中1元2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/33f15dffb1bb693408c7.mp3",
+      "originalSha256": "3f271e9fafe88035cea75538a512624db4e7dd6d3dae2dada625afa3955cc074",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "动物园|dòngwùyuán": {
     "src": "./assets/speech/c1ea0b259d679a77033d.mp3",
@@ -10162,7 +19857,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉ中4ㄨ4元2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.475,
+      "originalSrc": "./assets/speech/c1ea0b259d679a77033d.mp3",
+      "originalSha256": "ffde0283a7c4b104b38ac3f1383da68d9737d47a7805ed40de573a6c1d998f94",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "游乐园|yóulèyuán": {
     "src": "./assets/speech/e87fe8c811c57329e57f.mp3",
@@ -10173,7 +19878,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "又2ㄌㄜ4元2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.575,
+      "originalSrc": "./assets/speech/e87fe8c811c57329e57f.mp3",
+      "originalSha256": "52a70f27bac29babfa76ed0c768e057f6606fd1f1ba5007e5d89ca11e304463b",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "音乐厅|yīnyuètīng": {
     "src": "./assets/speech/fa8b66fde10ac9350c06.mp3",
@@ -10184,7 +19899,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "阴1月4ㄊ应1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.6,
+      "originalSrc": "./assets/speech/fa8b66fde10ac9350c06.mp3",
+      "originalSha256": "5f788a905786fd50f696f35ab38b587f2f7396ab51e467797b583d0bb4508961",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "音乐会|yīnyuèhuì": {
     "src": "./assets/speech/0bb0e0d05ff85d7a55c7.mp3",
@@ -10195,7 +19920,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "阴1月4ㄏ为4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.4,
+      "originalSrc": "./assets/speech/0bb0e0d05ff85d7a55c7.mp3",
+      "originalSha256": "0e914d08a95578c2da22c49e4bd044ff4f3b4a79ef513feb89db2e91f27fbc18",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "京剧|jīngjù": {
     "src": "./assets/speech/9da0127a58a2cc75299f.mp3",
@@ -10206,7 +19941,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ应1ㄐㄩ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/9da0127a58a2cc75299f.mp3",
+      "originalSha256": "de53a4117cd7f12f96ef6f87658d158ccdd7df41987c493ee9328ed2a3a60c66",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "乒乓球|pīngpāngqiú": {
     "src": "./assets/speech/72f9368401d48878d40d.mp3",
@@ -10217,7 +19962,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄆ应1ㄆㄤ1ㄑ又2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.675,
+      "originalSrc": "./assets/speech/72f9368401d48878d40d.mp3",
+      "originalSha256": "25f6a2deabe64879e3e23dcf6cf1ac5fce7813b718ace1039b54f054b4997330",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "比赛|bǐsài": {
     "src": "./assets/speech/4966a640eaf592364611.mp3",
@@ -10228,7 +19983,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄅㄧ3ㄙㄞ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/4966a640eaf592364611.mp3",
+      "originalSha256": "63ce535bc3abad6f6697e8b7c2fb690b13817276c20d4c6a744777a593883d79",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "教练|jiàoliàn": {
     "src": "./assets/speech/5c9b4e529a0a71545442.mp3",
@@ -10239,7 +20004,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ要4ㄌ言4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/5c9b4e529a0a71545442.mp3",
+      "originalSha256": "427225eec941a346d59091609e306630225425555aaf785c540b38ac2a5ecb2b",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "媒体|méitǐ": {
     "src": "./assets/speech/8b6da7efc32ca78d23e9.mp3",
@@ -10250,7 +20025,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄇㄟ2ㄊㄧ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/8b6da7efc32ca78d23e9.mp3",
+      "originalSha256": "f0efc07ef0365855235ec71601d070bb991a06af7edecc04b079e6e8393a1b55",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "电影|diànyǐng": {
     "src": "./assets/speech/8349257f56cc5360f968.mp3",
@@ -10261,7 +20046,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉ言4应3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/8349257f56cc5360f968.mp3",
+      "originalSha256": "616840c1c141291e0e5f05366181eb96a0e830e65ec8e92454a4e863213aaa70",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "综艺|zōngyì": {
     "src": "./assets/speech/f7e72b2e3878a8d2ab8e.mp3",
@@ -10272,7 +20067,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄗ中1ㄧ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/f7e72b2e3878a8d2ab8e.mp3",
+      "originalSha256": "8a453cfadeb370f79e5097fb962b6fc28505dd780286d477deec3fac212a0a7a",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "频道|píndào": {
     "src": "./assets/speech/3e308e3f45af1e0df446.mp3",
@@ -10283,7 +20088,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄆ阴2ㄉㄠ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/3e308e3f45af1e0df446.mp3",
+      "originalSha256": "ba206b10dca83a6fd4ef759de765177d163bb7bfe728b82de79afbbe106a462e",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "电视剧|diànshìjù": {
     "src": "./assets/speech/b7c305595af82edecbfd.mp3",
@@ -10294,7 +20109,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉ言4ㄕ十4ㄐㄩ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.7,
+      "originalSrc": "./assets/speech/b7c305595af82edecbfd.mp3",
+      "originalSha256": "2a098b4397376eeac3adee994c74f5c7acda8db61cfa346dd4d1ffab339e3c50",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "直辖市|zhíxiáshì": {
     "src": "./assets/speech/b3776f1937f8f452f072.mp3",
@@ -10305,7 +20130,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄓ十2ㄒ压2ㄕ十4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.65,
+      "originalSrc": "./assets/speech/b3776f1937f8f452f072.mp3",
+      "originalSha256": "7f775c54d3a5dde724725fa6fc7ef4ba0bc7ae4c9407206ff2c834db565e7007",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "音乐|yīnyuè": {
     "src": "./assets/speech/d38edc2d5739fd8bc769.mp3",
@@ -10316,7 +20151,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "阴1月4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/d38edc2d5739fd8bc769.mp3",
+      "originalSha256": "b4dde645b87f8a61351b342d8cc2be566e1a00bd2c99deaea5c7fcca9ab39299",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "民乐|mínyuè": {
     "src": "./assets/speech/63776de5f753e55fb487.mp3",
@@ -10327,7 +20172,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄇ阴2月4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/63776de5f753e55fb487.mp3",
+      "originalSha256": "632604f6fecf02b240d74bf49734a63b9db9f095dec6b00fd87dc9f7b2eca83f",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "古典音乐|gǔdiǎnyīnyuè": {
     "src": "./assets/speech/bc0542fd25493ef50039.mp3",
@@ -10338,7 +20193,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍㄨ2ㄉ言3阴1月4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.925,
+      "originalSrc": "./assets/speech/bc0542fd25493ef50039.mp3",
+      "originalSha256": "7a8711b315b486d4c379dadf969249d738087085ec258e438366e229517b211e",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "交响乐|jiāoxiǎngyuè": {
     "src": "./assets/speech/417072467f6ff4855e65.mp3",
@@ -10349,7 +20214,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ要1ㄒ阳3月4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.625,
+      "originalSrc": "./assets/speech/417072467f6ff4855e65.mp3",
+      "originalSha256": "5d33339c52aae89fa402d30196812b1912b50664761eb3cb43f941f35b27f94f",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "钢琴|gāngqín": {
     "src": "./assets/speech/feb6ec85d8235e9d6401.mp3",
@@ -10360,7 +20235,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍㄤ1ㄑ阴2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/feb6ec85d8235e9d6401.mp3",
+      "originalSha256": "b1348161e45957b32080bc42c41d53fce6ea2511611499bb049498e1e20c9923",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "小提琴|xiǎotíqín": {
     "src": "./assets/speech/bf1c0a18797e0feca831.mp3",
@@ -10371,7 +20256,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ要3ㄊㄧ2ㄑ阴2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.625,
+      "originalSrc": "./assets/speech/bf1c0a18797e0feca831.mp3",
+      "originalSha256": "9c302a4f8c41a09abafe9ea5444c0cd190e68598ca01b3020aef30608f11e944",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "歌星|gēxīng": {
     "src": "./assets/speech/e2e2b012a2afab9a1547.mp3",
@@ -10382,7 +20277,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍㄜ1ㄒ应1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/e2e2b012a2afab9a1547.mp3",
+      "originalSha256": "1779dc15e5a7fc8ef25b6fab8de204c3cb5589ce9b707a71636cedac60fc9e85",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "歌曲|gēqǔ": {
     "src": "./assets/speech/e4c297bce41511f9b1cd.mp3",
@@ -10393,7 +20298,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍㄜ1ㄑㄩ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/e4c297bce41511f9b1cd.mp3",
+      "originalSha256": "f462c09be6bf088dcc9fd923beadb8dd33754bdad78f2c88deb9af86530748b6",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "舞蹈|wǔdǎo": {
     "src": "./assets/speech/8750bf30e938cbe96c9e.mp3",
@@ -10404,7 +20319,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄨ2ㄉㄠ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/8750bf30e938cbe96c9e.mp3",
+      "originalSha256": "533300e6510045f9ad9e4fe617ea8cf67113b4882f395c3761e6789bbbe1fe71",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "网球|wǎngqiú": {
     "src": "./assets/speech/1c3e2eccc868f8a18b2c.mp3",
@@ -10415,7 +20340,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "王3ㄑ又2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/1c3e2eccc868f8a18b2c.mp3",
+      "originalSha256": "306b1aac5a1f26cbd1d7d09a8c2eea4639877c325844000af67c5e653be90a9e",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "棒球|bàngqiú": {
     "src": "./assets/speech/5891b12b31756f8e4933.mp3",
@@ -10426,7 +20361,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄅㄤ4ㄑ又2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/5891b12b31756f8e4933.mp3",
+      "originalSha256": "696755bcb6a67d9cc6a9bc49ad8da09ce204406553a350fcec42d23606f4bde1",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "足球|zúqiú": {
     "src": "./assets/speech/35baf096d1e65c732faa.mp3",
@@ -10437,7 +20382,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄗㄨ2ㄑ又2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/35baf096d1e65c732faa.mp3",
+      "originalSha256": "7c9edb9c379c59c230205876434d4e18b62de3e06103bc3e5260fd2ea03b357e",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "篮球|lánqiú": {
     "src": "./assets/speech/5a9ff256780de88959ca.mp3",
@@ -10448,7 +20403,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄌㄢ2ㄑ又2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/5a9ff256780de88959ca.mp3",
+      "originalSha256": "b173aa71eb2ce8e7f4920d34359bcb6a4576c56e18d60a33b613ade7fc243690",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "羽毛球|yǔmáoqiú": {
     "src": "./assets/speech/9868e73a2bf818979697.mp3",
@@ -10459,7 +20424,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄩ3ㄇㄠ2ㄑ又2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.575,
+      "originalSrc": "./assets/speech/9868e73a2bf818979697.mp3",
+      "originalSha256": "4c7a4e0abc7d2cc80381e221eee55a924426de37d184f9441a030eacdbd4c076",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "高尔夫球|gāo'ěrfūqiú": {
     "src": "./assets/speech/ea3a7f61d591d3f05821.mp3",
@@ -10470,7 +20445,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍㄠ1ㄦ3ㄈㄨ1ㄑ又2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.9,
+      "originalSrc": "./assets/speech/ea3a7f61d591d3f05821.mp3",
+      "originalSha256": "92f2b1a2093480d854ea0d72daef4c64f808e70c9cb5353c482d8977705d81a7",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "马拉松|mǎlāsōng": {
     "src": "./assets/speech/1643122acb3de56e0ff5.mp3",
@@ -10481,7 +20466,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄇㄚ3ㄌㄚ1ㄙ中1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.475,
+      "originalSrc": "./assets/speech/1643122acb3de56e0ff5.mp3",
+      "originalSha256": "9579bc6c4d8c6170fe3eb74c4f40ee813aceae0ab6a0b4a7a82ddadf35019b63",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "太极拳|tàijíquán": {
     "src": "./assets/speech/29220392f8e2ce41e742.mp3",
@@ -10492,7 +20487,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊㄞ4ㄐㄧ2ㄑ元2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.75,
+      "originalSrc": "./assets/speech/29220392f8e2ce41e742.mp3",
+      "originalSha256": "da0486a818c955991dc88e2e83c138e84d9934d63b2c979b3f83f9d60587fed1",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "体操|tǐcāo": {
     "src": "./assets/speech/957b65cee2d8d9be05c1.mp3",
@@ -10503,7 +20508,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊㄧ3ㄘㄠ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/957b65cee2d8d9be05c1.mp3",
+      "originalSha256": "86133bb157ffa5c0ec4b7f4b7d0153e2d43458b236d3d66c361db76f771263f7",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "游泳|yóuyǒng": {
     "src": "./assets/speech/71b11fff7a619164870b.mp3",
@@ -10514,7 +20529,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "又2用3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/71b11fff7a619164870b.mp3",
+      "originalSha256": "931c15ec59118adf6e7484c67ffcd8476d8c73318b913e29ada16ae9eb5374a1",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "滑冰|huábīng": {
     "src": "./assets/speech/beaa98fce1e21fb17e0e.mp3",
@@ -10525,7 +20550,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏ穵2ㄅ应1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/beaa98fce1e21fb17e0e.mp3",
+      "originalSha256": "547142c5b02414c4e4d823aa6fd7b80ce1d0f75d9feab5a87254b6f28cc7b06f",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "奥运会|àoyùnhuì": {
     "src": "./assets/speech/705ff24b1fa232d20e48.mp3",
@@ -10536,7 +20571,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄠ4云4ㄏ为4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.425,
+      "originalSrc": "./assets/speech/705ff24b1fa232d20e48.mp3",
+      "originalSha256": "0df845e90319d091b871c1556751049d453e2dbd29d2da2ed4c36708c69ee35c",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "残奥会|cán'àohuì": {
     "src": "./assets/speech/11339c93d31ea4ca686e.mp3",
@@ -10547,7 +20592,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄘㄢ2ㄠ4ㄏ为4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.5,
+      "originalSrc": "./assets/speech/11339c93d31ea4ca686e.mp3",
+      "originalSha256": "ea9a717dc4cd2ff1202b28364847c59513c4bb5a7e6dff3c0c2fb2d7c44dc0e6",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "运动员|yùndòngyuán": {
     "src": "./assets/speech/daa9295337847705f5d7.mp3",
@@ -10558,7 +20613,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "云4ㄉ中4元2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.625,
+      "originalSrc": "./assets/speech/daa9295337847705f5d7.mp3",
+      "originalSha256": "27dbabdcbde78a402d25f5ae5acfb8aebb8fff713be95cdf5127c6936293f379",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "新闻|xīnwén": {
     "src": "./assets/speech/bf26cc9cd441b774b238.mp3",
@@ -10569,7 +20634,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ阴1文2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/bf26cc9cd441b774b238.mp3",
+      "originalSha256": "36bf98fd46d84f268af8bb71f39962784f53c70bfdf2bb751419b880ad786c57",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "报纸|bàozhǐ": {
     "src": "./assets/speech/2a174bc4d2a2de11bbf5.mp3",
@@ -10580,7 +20655,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄅㄠ4ㄓ十3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/2a174bc4d2a2de11bbf5.mp3",
+      "originalSha256": "9f145c3aa26733ae3245c2fcfc3a9368a9b90049b2a7a53fa90fb22e6bd96f4b",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "杂志|zázhì": {
     "src": "./assets/speech/b15e6489ed8255a22ba4.mp3",
@@ -10591,7 +20676,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄗㄚ2ㄓ十4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.175,
+      "originalSrc": "./assets/speech/b15e6489ed8255a22ba4.mp3",
+      "originalSha256": "f624d0bdbacc70c0a70232912ae0deaa2884bab48baf29ca0df7617e580b3cdc",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "信息|xìnxī": {
     "src": "./assets/speech/06d917e9371dceefac8f.mp3",
@@ -10602,7 +20697,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ阴4ㄒㄧ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.175,
+      "originalSrc": "./assets/speech/06d917e9371dceefac8f.mp3",
+      "originalSha256": "25d838f201cab852b3ae553f2bac1008f0039e2a450964288369f8ba658a1868",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "节目|jiémù": {
     "src": "./assets/speech/e61b5344a63a65baeed5.mp3",
@@ -10613,7 +20718,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐㄝ2ㄇㄨ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/e61b5344a63a65baeed5.mp3",
+      "originalSha256": "eb0c3148e5c3cdebd3361089cd547b9eec2506b5e949683563f74827dec9f106",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "收音机|shōuyīnjī": {
     "src": "./assets/speech/0f687c3bb49fad7aa78d.mp3",
@@ -10624,7 +20739,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕㄡ1阴1ㄐㄧ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.65,
+      "originalSrc": "./assets/speech/0f687c3bb49fad7aa78d.mp3",
+      "originalSha256": "42e087470f3cf7b2d2a7b23b276c57301992cb09dc149d8078878d158173368b",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "广播|guǎngbō": {
     "src": "./assets/speech/a17724cc55fee8f64950.mp3",
@@ -10635,7 +20760,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍ王3ㄅㄛ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/a17724cc55fee8f64950.mp3",
+      "originalSha256": "e75751d31d07ff47cb3ca42398680a83c4ae0f0f25d96bbbc9b5cf4cff9b4be0",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "电视节目|diànshìjiémù": {
     "src": "./assets/speech/884d846140f17980686c.mp3",
@@ -10646,7 +20781,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉ言4ㄕ十4ㄐㄝ2ㄇㄨ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 2.025,
+      "originalSrc": "./assets/speech/884d846140f17980686c.mp3",
+      "originalSha256": "00b4f7dc6b30d074974baff46c731f5557930a4a341f82bace065fac9717c8e4",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "视频|shìpín": {
     "src": "./assets/speech/6ddf88f99a4ac3be468d.mp3",
@@ -10657,7 +20802,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕ十4ㄆ阴2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/6ddf88f99a4ac3be468d.mp3",
+      "originalSha256": "88e8908a44ebbf0119cf8b72b7b32d593ec66db159d58e18ab24a76e96c4940f",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "主持人|zhǔchírén": {
     "src": "./assets/speech/93c92bc55de751139231.mp3",
@@ -10668,7 +20823,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄓㄨ3ㄔ十2ㄖㄣ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.6,
+      "originalSrc": "./assets/speech/93c92bc55de751139231.mp3",
+      "originalSha256": "cc9e9ccb14629e74fecd46505017d9094e05463b498c520ced5c98887f1389ff",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "嘉宾|jiābīn": {
     "src": "./assets/speech/645430c1602f1201539d.mp3",
@@ -10679,7 +20844,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄐ压1ㄅ阴1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.175,
+      "originalSrc": "./assets/speech/645430c1602f1201539d.mp3",
+      "originalSha256": "d89aeff833367942c11f089dd56517468ceff9b31d0a6dd0e6cd456550934897",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "观众|guānzhòng": {
     "src": "./assets/speech/38ca4132df8e4cbf5d1b.mp3",
@@ -10690,7 +20865,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍ万1ㄓ中4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.175,
+      "originalSrc": "./assets/speech/38ca4132df8e4cbf5d1b.mp3",
+      "originalSha256": "1a52a42b6fca5c4beb9acb00707a47a29f0dad53c17e2c122232ea16ff11f9bc",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "听众|tīngzhòng": {
     "src": "./assets/speech/fe02b44726ec5cba88f4.mp3",
@@ -10701,7 +20886,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊ应1ㄓ中4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/fe02b44726ec5cba88f4.mp3",
+      "originalSha256": "8e5a75522066fddb1a5ae3abdb01bb8842d5156d3c6bbadd3877c9a418be8977",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "天线|tiānxiàn": {
     "src": "./assets/speech/bde1c4b50ca983f81284.mp3",
@@ -10712,7 +20907,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄊ言1ㄒ言4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.2259583333333333,
+      "originalSrc": "./assets/speech/bde1c4b50ca983f81284.mp3",
+      "originalSha256": "3e0041413aacbc63056bbbb420057cb02bb30e63fd1c17cc83926e60a4788d5a",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "国家|guójiā": {
     "src": "./assets/speech/904d3e5ef3e1c5e8a944.mp3",
@@ -10723,7 +20928,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍ我2ㄐ压1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.025,
+      "originalSrc": "./assets/speech/904d3e5ef3e1c5e8a944.mp3",
+      "originalSha256": "647b7021598a00afb6e44199dd8f6e3538b980b5c82cd9e2491d109d60b4205f",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "全国|quánguó": {
     "src": "./assets/speech/87bf3fff51c7d3ff0267.mp3",
@@ -10734,7 +20949,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄑ元2ㄍ我2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/87bf3fff51c7d3ff0267.mp3",
+      "originalSha256": "6924f1e879a9b0941fcca5dfd1dd0ad06ed4167d1745707a01113e411c2a8335",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "祖国|zǔguó": {
     "src": "./assets/speech/a9b547d187b8def0c10c.mp3",
@@ -10745,7 +20970,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄗㄨ3ㄍ我2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/a9b547d187b8def0c10c.mp3",
+      "originalSha256": "fab2a3849b54b8787861cf95d4f9568c68b53f3db1b9bbd5c714819ff40f1f05",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "民族|mínzú": {
     "src": "./assets/speech/240830006f07ffe602a8.mp3",
@@ -10756,7 +20991,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄇ阴2ㄗㄨ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/240830006f07ffe602a8.mp3",
+      "originalSha256": "d6d5f2a739fbdfc3dd826e9a68c93a905ca22cb8fc1a2879d29b12856f5b0536",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "国际|guójì": {
     "src": "./assets/speech/a3b1e56dd0f93f4b9a37.mp3",
@@ -10767,7 +21012,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍ我2ㄐㄧ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/a3b1e56dd0f93f4b9a37.mp3",
+      "originalSha256": "60cff1d95bd88c457a667650dab904ea1ea0a940d3effc8b5139b197ba9a3e94",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "世界|shìjiè": {
     "src": "./assets/speech/5c583a588f7260b69a40.mp3",
@@ -10778,7 +21033,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕ十4ㄐㄝ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/5c583a588f7260b69a40.mp3",
+      "originalSha256": "beb00050dc69f1103169a0ebdf966816e6407f14b96022efecf4c86ce62c3c81",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "外国|wàiguó": {
     "src": "./assets/speech/358cbcb78ca85ee8b8ad.mp3",
@@ -10789,7 +21054,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "外4ㄍ我2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.05,
+      "originalSrc": "./assets/speech/358cbcb78ca85ee8b8ad.mp3",
+      "originalSha256": "7159cfc53779bd65ff3a6656f5e3a38c1d15c2b7c6d401ed8ce128bb286fbfdc",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "海外|hǎiwài": {
     "src": "./assets/speech/a14e71ae3a386de07fc9.mp3",
@@ -10800,18 +21075,41 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏㄞ3外4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/a14e71ae3a386de07fc9.mp3",
+      "originalSha256": "cf483ebb896cac797fbf0e4e8ec1fc72d1511e320b82ddcbc15b46120e7065e0",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "省|shěng": {
-    "src": "./assets/speech/7cd07df3b35c60284147.mp3",
-    "duration": 0.875,
+    "src": "./assets/speech/tail-0170f8d0334e640a6a670571.wav",
+    "duration": 0.6975,
     "hanzi": "省",
     "pinyin": "shěng",
     "voice": "zf_001",
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕㄥ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": true,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/7cd07df3b35c60284147.mp3",
+      "originalSha256": "234f2c249b6ba454269e56b7f23915442d2608480b1391581c80ac532f235a47",
+      "fadeStart": 0.6425,
+      "trimEnd": 0.6575,
+      "paddingSeconds": 0.04,
+      "preservedFrames": 15420,
+      "preservedPrefixSha256": "e20382b814d1f1e6c433a8dc56e70b39b068cc9ecd87d3666a3f92f36531b178",
+      "prefixMaxAbsoluteError": 1.1896219120899332e-07
+    }
   },
   "县|xiàn": {
     "src": "./assets/speech/b2b13c310c9790662be9.mp3",
@@ -10822,7 +21120,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ言4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.925,
+      "originalSrc": "./assets/speech/b2b13c310c9790662be9.mp3",
+      "originalSha256": "59a48f6356e3ef1e30f8306c5c201412df1c971da4460e0956a6c26d477a4e91",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "市|shì": {
     "src": "./assets/speech/8cf5d0c48ce224e7fa20.mp3",
@@ -10833,7 +21141,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕ十4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 0.875,
+      "originalSrc": "./assets/speech/8cf5d0c48ce224e7fa20.mp3",
+      "originalSha256": "d7f02d0d44ab640b93dfa062aa2ebcc520a86250a0dd7247859358aca5a2faf4",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "自治区|zìzhìqū": {
     "src": "./assets/speech/5b09b2480e6f486fc0f7.mp3",
@@ -10844,7 +21162,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄗㄭ4ㄓ十4ㄑㄩ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.475,
+      "originalSrc": "./assets/speech/5b09b2480e6f486fc0f7.mp3",
+      "originalSha256": "4e22f0fb8fcb7b15f4993da70262d48415bd56a69276142b36fcc5d82ba586f2",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "城市|chéngshì": {
     "src": "./assets/speech/1f79150330d3c28271e2.mp3",
@@ -10855,7 +21183,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄔㄥ2ㄕ十4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.2,
+      "originalSrc": "./assets/speech/1f79150330d3c28271e2.mp3",
+      "originalSha256": "f4bc613fd6829b64325fffb838adfa4d1a4e3e5c9c44d92681627706bfe05bcb",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "农村|nóngcūn": {
     "src": "./assets/speech/d1500d0500aba1fa1360.mp3",
@@ -10866,7 +21204,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄋ中2ㄘ文1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/d1500d0500aba1fa1360.mp3",
+      "originalSha256": "f65d3df77e747c245cc19b6849bc58f0680fbee1ef5cffce04e5e6408c1bad2c",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "首都|shǒudū": {
     "src": "./assets/speech/60a12b1045e1d19ef0ed.mp3",
@@ -10877,7 +21225,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕㄡ3ㄉㄨ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/60a12b1045e1d19ef0ed.mp3",
+      "originalSha256": "35c0b40f6bfb5d4ca08cfba2fceb0107fa5b36e895f5d10a8ad0567bea8e8598",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "省会|shěnghuì": {
     "src": "./assets/speech/0b77c113d09dbed311a2.mp3",
@@ -10888,7 +21246,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄕㄥ3ㄏ为4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/0b77c113d09dbed311a2.mp3",
+      "originalSha256": "36f9cb739f1d0d21398bba7fda8ed265fa34cc77037686d4916b1db548c3f108",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "胡同|hútòng": {
     "src": "./assets/speech/bd79cdd80aeebdd382dd.mp3",
@@ -10899,7 +21267,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏㄨ2ㄊ中4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.1,
+      "originalSrc": "./assets/speech/bd79cdd80aeebdd382dd.mp3",
+      "originalSha256": "70c91653e4607d42a1f39526cf21e8c88b6646d0ed87fb4dea741df34bc38dcd",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "户口|hùkǒu": {
     "src": "./assets/speech/6bb127d2b7a2b962abad.mp3",
@@ -10910,7 +21288,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄏㄨ4ㄎㄡ3.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/6bb127d2b7a2b962abad.mp3",
+      "originalSha256": "52601c20e21731550bb3a8cf3e3753ee72bce0b00b9b38e29da79078f8d4beb5",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "派对|pàiduì": {
     "src": "./assets/speech/37c711297a017232b94b.mp3",
@@ -10921,7 +21309,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄆㄞ4ㄉ为4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/37c711297a017232b94b.mp3",
+      "originalSha256": "7978925eb4e5e1e4545e3b01d384ac43cb729314c91c507125ffbc02dfb9d639",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "闺蜜|guīmì": {
     "src": "./assets/speech/4f6fab776e008a379671.mp3",
@@ -10932,7 +21330,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄍ为1ㄇㄧ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/4f6fab776e008a379671.mp3",
+      "originalSha256": "d1a623f05068481eb0f11148ca527b314d3db1f40674b284a5f4b62919dc3934",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "网红|wǎnghóng": {
     "src": "./assets/speech/0ba2a14173fb0f0840c4.mp3",
@@ -10943,7 +21351,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "王3ㄏ中2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/0ba2a14173fb0f0840c4.mp3",
+      "originalSha256": "92c6e77105b0230bff0c74491e4d84d6b7555d84e8e5e99d9a8a0a1bef6aea13",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "网民|wǎngmín": {
     "src": "./assets/speech/fdecdb867ad5008df782.mp3",
@@ -10954,7 +21372,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "王3ㄇ阴2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/fdecdb867ad5008df782.mp3",
+      "originalSha256": "a7fad9aeedede5f271e45367f27a9d68313efb3c672325060abcdc236057b3b4",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "粉丝|fěnsī": {
     "src": "./assets/speech/18c1c25639aa09127055.mp3",
@@ -10965,7 +21393,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄈㄣ3ㄙㄭ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/18c1c25639aa09127055.mp3",
+      "originalSha256": "a896a3db12d0603e123454e06544bfc782cc2393ebb9c11384fabdc44945644c",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "微信|wēixìn": {
     "src": "./assets/speech/674dd5ae631f1dcaaf82.mp3",
@@ -10976,7 +21414,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "为1ㄒ阴4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.15,
+      "originalSrc": "./assets/speech/674dd5ae631f1dcaaf82.mp3",
+      "originalSha256": "6216b4eec2744dd0a1cdd4b8e28f4876374234b34021dc39e74843dff3a6d7a8",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "微博|wēibó": {
     "src": "./assets/speech/01423bde6d0f7d6a6f84.mp3",
@@ -10987,7 +21435,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "为1ㄅㄛ2.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.075,
+      "originalSrc": "./assets/speech/01423bde6d0f7d6a6f84.mp3",
+      "originalSha256": "e6e617df185932bbf042eb9935b17d403c2d1cda3e3594b41b69408b4682c034",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "点赞|diǎnzàn": {
     "src": "./assets/speech/3502d81e9a034d335b79.mp3",
@@ -10998,7 +21456,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄉ言3ㄗㄢ4.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.125,
+      "originalSrc": "./assets/speech/3502d81e9a034d335b79.mp3",
+      "originalSha256": "adc91037b6ecabe3661be434dacc03d99a5c5193d445316fc27cb78581ad6e28",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "朋友圈|péngyouquān": {
     "src": "./assets/speech/4292c5ab0fd275a632ef.mp3",
@@ -11009,7 +21477,17 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄆㄥ2又5ㄑ元1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.575,
+      "originalSrc": "./assets/speech/4292c5ab0fd275a632ef.mp3",
+      "originalSha256": "fd91f7f990654b5d984a36bd3087b99a8b0ae919dfe332e9b0b2c42cb0498c86",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   },
   "兴趣班|xìngqùbān": {
     "src": "./assets/speech/a50d2818e9c5093a3c0a.mp3",
@@ -11020,6 +21498,16 @@ export const SPEECH_MANIFEST = {
     "model": "hexgrad/Kokoro-82M-v1.1-zh",
     "phonemes": "ㄒ应4ㄑㄩ4ㄅㄢ1.",
     "readingControlled": true,
-    "synthesisRevision": "pinyin-control-v2"
+    "synthesisRevision": "pinyin-control-v2",
+    "tailCleanup": {
+      "revision": "isolated-tail-v1",
+      "applied": false,
+      "originalDuration": 1.625,
+      "originalSrc": "./assets/speech/a50d2818e9c5093a3c0a.mp3",
+      "originalSha256": "53f83e7dc6fe0de73a0e2a12b48a85e6512b3f8e1a42cbd56f0db0139ede61f9",
+      "fadeStart": null,
+      "trimEnd": null,
+      "paddingSeconds": 0
+    }
   }
 };
