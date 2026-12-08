@@ -10,7 +10,9 @@ import {platform} from './platform.js';
 import {MandarinSpeech} from './speech.js';
 import {LocalRecorder} from './recorder.js';
 import {createPinyinApp} from './pinyin-app.js';
+import {installGameInteractionGuards} from './game-interactions.js';
 
+installGameInteractionGuards(document);
 const $ = id => document.getElementById(id);
 const cabinet=$('cabinet'), audio=new ArcadeAudio(), fx=new Effects($('fx'));
 const sprites=new SpriteAnimator();
